@@ -1,43 +1,42 @@
 ALUMINUM_ESSENCE:
   description:
-  - '&7Aluminium'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Aluminium)'
   type:
   - '&7&oMagiczny'
 ALUMINUM_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rAluminium Roślina'
+  name: 'Aluminium Roślina'
   type:
   - '&7&oMagiczny'
 APPLE_PEAR_CAKE:
-  name: '&cCiasto jabłkowo-gruszkowe'
+  name: 'Ciasto jabłkowo-gruszkowe'
   stats:
   - '&7&oPrzywraca &b&o9.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BACON:
-  name: '&rBekon'
+  name: 'Bekon'
   stats:
   - '&7&oPrzywraca &b&o1.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BACON_BURGER:
-  name: '&rBurger z bekonem'
+  name: 'Burger z bekonem'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BACON_CHEESEBURGER:
-  name: '&rCheeseburger z bekonem'
+  name: 'Cheeseburger z bekonem'
   stats:
   - '&7&oPrzywraca &b&o8.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BACON_SANDWICH:
-  name: '&rKanapka z bekonem'
+  name: 'Kanapka z bekonem'
   stats:
   - '&7&oPrzywraca &b&o9.5 &7&oGłodu'
   type:
@@ -45,13 +44,13 @@ BACON_SANDWICH:
 BACON_WRAPPED_CHEESE_FILLED_HOT_DOG:
   description:
   - '&7&o"Kiedy gotuję" - @Eyamaz'
-  name: '&rHot dog owinięty bekonem z nadzieniem serowym'
+  name: 'Hot dog owinięty bekonem z nadzieniem serowym'
   stats:
   - '&7&oPrzywraca &b&o8.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BAGEL:
-  name: '&rBajgiel'
+  name: 'Bajgiel'
   stats:
   - '&7&oPrzywraca &b&o2.0 &7&oGłodu'
   type:
@@ -59,7 +58,7 @@ BAGEL:
 BBQ_BACON_WRAPPED_HOT_DOG:
   description:
   - '&7&o"pogadamy o hot dogach?" - @Pahimar'
-  name: '&rHot dog BBQ owinięty bekonem'
+  name: 'Hot dog BBQ owinięty bekonem'
   stats:
   - '&7&oPrzywraca &b&o8.5 &7&oGłodu'
   type:
@@ -67,23 +66,23 @@ BBQ_BACON_WRAPPED_HOT_DOG:
 BBQ_DOUBLE_BACON_WRAPPED_HOT_DOG_IN_A_TORTILLA_WITH_CHEESE:
   description:
   - '&7&o"Kiedy gotuję" - @Eyamaz'
-  name: '&rHot dog BBQ z podwójnym bekonem w tortilli z serem'
+  name: 'Hot dog BBQ z podwójnym bekonem w tortilli z serem'
   stats:
   - '&7&oPrzywraca &b&o10.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BBQ_SAUCE:
-  name: '&cSos barbecue'
+  name: 'Sos barbecue'
   type:
   - '&7&oKomponent'
 BISCUIT:
-  name: '&6Herbatnik'
+  name: 'Herbatnik'
   stats:
   - '&7&oPrzywraca &b&o2.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BISCUITS_GRAVY:
-  name: '&rHerbatniki z sosem wiejskim'
+  name: 'Herbatniki z sosem wiejskim'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
@@ -92,42 +91,42 @@ BLACKBERRY:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&8Jeżyna'
+  name: 'Jeżyna'
   type:
   - '&7&oJedzenie'
 BLACKBERRY_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&8Jeżyna Krzew'
+  name: 'Jeżyna Krzew'
   type:
   - '&7&oKomponent'
 BLACKBERRY_COBBLER:
-  name: '&8Kobler jeżynowy'
+  name: 'Kobler jeżynowy'
   stats:
   - '&7&oPrzywraca &b&o6.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BLACKBERRY_JELLY_SANDWICH:
-  name: '&8Jeżyna Kanapka z dżemem'
+  name: 'Jeżyna Kanapka z dżemem'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BLACKBERRY_JUICE:
-  name: '&8Jeżyna Sok'
+  name: 'Jeżyna Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BLACKBERRY_PIE:
-  name: '&8Jeżyna Ciasto'
+  name: 'Jeżyna Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BLACKBERRY_SMOOTHIE:
-  name: '&8Jeżyna Smoothie'
+  name: 'Jeżyna Smoothie'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
@@ -136,18 +135,18 @@ BLACK_PEPPER:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&8Czarny pieprz'
+  name: 'Czarny pieprz'
   type:
   - '&7&oJedzenie'
 BLACK_PEPPER_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&8Czarny pieprz Roślina'
+  name: 'Czarny pieprz Roślina'
   type:
   - '&7&oKomponent'
 BLT:
-  name: '&rKanapka BLT'
+  name: 'Kanapka BLT'
   stats:
   - '&7&oPrzywraca &b&o9.0 &7&oGłodu'
   type:
@@ -156,70 +155,70 @@ BLUEBERRY:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&9Borówka'
+  name: 'Borówka'
   type:
   - '&7&oJedzenie'
 BLUEBERRY_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&9Borówka Krzew'
+  name: 'Borówka Krzew'
   type:
   - '&7&oKomponent'
 BLUEBERRY_CHEESECAKE:
-  name: '&9Borówka Sernik'
+  name: 'Borówka Sernik'
   stats:
   - '&7&oPrzywraca &b&o8.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BLUEBERRY_JELLY_SANDWICH:
-  name: '&9Borówka Kanapka z dżemem'
+  name: 'Borówka Kanapka z dżemem'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BLUEBERRY_JUICE:
-  name: '&9Borówka Sok'
+  name: 'Borówka Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BLUEBERRY_MUFFIN:
-  name: '&rMuffinka z borówkami'
+  name: 'Muffinka z borówkami'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BLUEBERRY_PANCAKES:
-  name: '&rNaleśniki z borówkami'
+  name: 'Naleśniki z borówkami'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BLUEBERRY_PIE:
-  name: '&9Borówka Ciasto'
+  name: 'Borówka Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BLUEBERRY_SMOOTHIE:
-  name: '&9Borówka Smoothie'
+  name: 'Borówka Smoothie'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BOSTON_CREAM_PIE:
-  name: '&rBoston cream pie'
+  name: 'Boston cream pie'
   stats:
   - '&7&oPrzywraca &b&o4.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 BROWN_SUGAR:
-  name: '&rBrązowy cukier'
+  name: 'Brązowy cukier'
   type:
   - '&7&oKomponent'
 BURRITO:
-  name: '&rBurrito'
+  name: 'Burrito'
   stats:
   - '&7&oPrzywraca &b&o9.0 &7&oGłodu'
   type:
@@ -228,30 +227,30 @@ CABBAGE:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&2Kapusta'
+  name: 'Kapusta'
   type:
   - '&7&oJedzenie'
 CABBAGE_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&2Kapusta Roślina'
+  name: 'Kapusta Roślina'
   type:
   - '&7&oKomponent'
 CARROT_CAKE:
-  name: '&rCiasto marchewkowe'
+  name: 'Ciasto marchewkowe'
   stats:
   - '&7&oPrzywraca &b&o6.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHEESEBURGER:
-  name: '&rCheeseburger'
+  name: 'Cheeseburger'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHEESECAKE:
-  name: '&rSernik'
+  name: 'Sernik'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
@@ -260,29 +259,29 @@ CHERRY:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&cWiśnia'
+  name: 'Wiśnia'
   type:
   - '&7&oJedzenie'
 CHERRY_CHEESECAKE:
-  name: '&cWiśnia Sernik'
+  name: 'Wiśnia Sernik'
   stats:
   - '&7&oPrzywraca &b&o8.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHERRY_ICED_TEA:
-  name: '&cWiśnia Mrożona herbata'
+  name: 'Wiśnia Mrożona herbata'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHERRY_JUICE:
-  name: '&cWiśnia Sok'
+  name: 'Wiśnia Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHERRY_PIE:
-  name: '&cWiśnia Ciasto'
+  name: 'Wiśnia Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
@@ -291,71 +290,71 @@ CHERRY_SAPLING:
   description:
   - '&7Posadź na ziemi, aby wyrosło drzewo owocowe.'
   - '&7Uderz bloki owoców, które rodzi, aby je zebrać.'
-  name: '&cWiśnia Sadzonka'
+  name: 'Wiśnia Sadzonka'
   type:
   - '&7&oKomponent'
 CHICKEN_BURGER:
-  name: '&rBurger z kurczakiem'
+  name: 'Burger z kurczakiem'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHICKEN_BURRITO:
-  name: '&rBurrito z kurczakiem'
+  name: 'Burrito z kurczakiem'
   stats:
   - '&7&oPrzywraca &b&o9.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHICKEN_CHEESEBURGER:
-  name: '&rCheeseburger z kurczakiem'
+  name: 'Cheeseburger z kurczakiem'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHICKEN_CURRY:
-  name: '&rCurry z kurczakiem'
+  name: 'Curry z kurczakiem'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHICKEN_POT_PIE:
-  name: '&rPlacek z kurczakiem'
+  name: 'Placek z kurczakiem'
   stats:
   - '&7&oPrzywraca &b&o8.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHICKEN_SANDWICH:
-  name: '&rKanapka z kurczakiem'
+  name: 'Kanapka z kurczakiem'
   stats:
   - '&7&oPrzywraca &b&o5.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHOCOLATE_BAR:
-  name: '&rTabliczka czekolady'
+  name: 'Tabliczka czekolady'
   stats:
   - '&7&oPrzywraca &b&o1.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHOCOLATE_CAKE:
-  name: '&rCiasto czekoladowe'
+  name: 'Ciasto czekoladowe'
   stats:
   - '&7&oPrzywraca &b&o8.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHOCOLATE_CHIP_MUFFIN:
-  name: '&rMuffinka z czekoladą'
+  name: 'Muffinka z czekoladą'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHOCOLATE_PEAR_CAKE:
-  name: '&rCiasto czekoladowo-gruszkowe'
+  name: 'Ciasto czekoladowo-gruszkowe'
   stats:
   - '&7&oPrzywraca &b&o9.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CHOCOLATE_STRAWBERRY:
-  name: '&cTruskawka w czekoladzie'
+  name: 'Truskawka w czekoladzie'
   stats:
   - '&7&oPrzywraca &b&o2.5 &7&oGłodu'
   type:
@@ -364,51 +363,50 @@ CILANTRO:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&aKolendra'
+  name: 'Kolendra'
   type:
   - '&7&oJedzenie'
 CILANTRO_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&aKolendra Roślina'
+  name: 'Kolendra Roślina'
   type:
   - '&7&oKomponent'
 CLUB_SANDWICH:
-  name: '&rKlubowa kanapka'
+  name: 'Klubowa kanapka'
   stats:
   - '&7&oPrzywraca &b&o9.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 COAL_ESSENCE:
   description:
-  - '&7Węgiel'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Węgiel)'
   type:
   - '&7&oMagiczny'
 COAL_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rWęgiel Roślina'
+  name: 'Węgiel Roślina'
   type:
   - '&7&oMagiczny'
 COCONUT:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&6Kokos'
+  name: 'Kokos'
   type:
   - '&7&oJedzenie'
 COCONUT_CHICKEN_CURRY:
-  name: '&rCurry z kurczakiem i kokosem'
+  name: 'Curry z kurczakiem i kokosem'
   stats:
   - '&7&oPrzywraca &b&o9.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 COCONUT_MILK:
-  name: '&6Kokos Mleko'
+  name: 'Kokos Mleko'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
@@ -417,85 +415,84 @@ COCONUT_SAPLING:
   description:
   - '&7Posadź na ziemi, aby wyrosło drzewo owocowe.'
   - '&7Uderz bloki owoców, które rodzi, aby je zebrać.'
-  name: '&6Kokos Sadzonka'
+  name: 'Kokos Sadzonka'
   type:
   - '&7&oKomponent'
 COPPER_ESSENCE:
   description:
-  - '&7Miedź'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Miedź)'
   type:
   - '&7&oMagiczny'
 COPPER_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rMiedź Roślina'
+  name: 'Miedź Roślina'
   type:
   - '&7&oMagiczny'
 CORN:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&6Kukurydza'
+  name: 'Kukurydza'
   type:
   - '&7&oJedzenie'
 CORNMEAL:
-  name: '&rMąka kukurydziana'
+  name: 'Mąka kukurydziana'
   type:
   - '&7&oKomponent'
 CORN_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&6Kukurydza Roślina'
+  name: 'Kukurydza Roślina'
   type:
   - '&7&oKomponent'
 CORN_ON_THE_COB:
-  name: '&6Kolba kukurydzy'
+  name: 'Kolba kukurydzy'
   stats:
   - '&7&oPrzywraca &b&o4.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 COUNTRY_GRAVY:
-  name: '&rSos wiejski'
+  name: 'Sos wiejski'
   type:
   - '&7&oKomponent'
 COWBERRY:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&cBorówka brusznica'
+  name: 'Borówka brusznica'
   type:
   - '&7&oJedzenie'
 COWBERRY_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&cBorówka brusznica Krzew'
+  name: 'Borówka brusznica Krzew'
   type:
   - '&7&oKomponent'
 COWBERRY_JELLY_SANDWICH:
-  name: '&cBorówka brusznica Kanapka z dżemem'
+  name: 'Borówka brusznica Kanapka z dżemem'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 COWBERRY_JUICE:
-  name: '&cBorówka brusznica Sok'
+  name: 'Borówka brusznica Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 COWBERRY_PIE:
-  name: '&cBorówka brusznica Ciasto'
+  name: 'Borówka brusznica Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 COWBERRY_SMOOTHIE:
-  name: '&cBorówka brusznica Smoothie'
+  name: 'Borówka brusznica Smoothie'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
@@ -504,48 +501,48 @@ CRANBERRY:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&cŻurawina'
+  name: 'Żurawina'
   type:
   - '&7&oJedzenie'
 CRANBERRY_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&cŻurawina Krzew'
+  name: 'Żurawina Krzew'
   type:
   - '&7&oKomponent'
 CRANBERRY_JELLY_SANDWICH:
-  name: '&cŻurawina Kanapka z dżemem'
+  name: 'Żurawina Kanapka z dżemem'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CRANBERRY_JUICE:
-  name: '&cŻurawina Sok'
+  name: 'Żurawina Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CRANBERRY_PIE:
-  name: '&cŻurawina Ciasto'
+  name: 'Żurawina Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CRANBERRY_SMOOTHIE:
-  name: '&cŻurawina Smoothie'
+  name: 'Żurawina Smoothie'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CREAMED_CORN:
-  name: '&rKukurydza w śmietanie'
+  name: 'Kukurydza w śmietanie'
   stats:
   - '&7&oPrzywraca &b&o4.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 CREAM_COOKIE:
-  name: '&rCiastko śmietankowe'
+  name: 'Ciastko śmietankowe'
   stats:
   - '&7&oPrzywraca &b&o6.0 &7&oGłodu'
   type:
@@ -553,7 +550,7 @@ CREAM_COOKIE:
 CROOK:
   description:
   - '&7Drewniana motyka do zbierania roślin ogrodowych.'
-  name: '&rHak'
+  name: 'Hak'
   stats:
   - '&7+ &b25% &7szansy na sadzonkę'
   type:
@@ -562,65 +559,63 @@ CURRY_LEAF:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&2Liść curry'
+  name: 'Liść curry'
   type:
   - '&7&oJedzenie'
 CURRY_LEAF_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&2Liść curry Roślina'
+  name: 'Liść curry Roślina'
   type:
   - '&7&oKomponent'
 DELUXE_CHEESEBURGER:
-  name: '&rCheeseburger deluxe'
+  name: 'Cheeseburger deluxe'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 DIAMOND_ESSENCE:
   description:
-  - '&7Diament'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Diament)'
   type:
   - '&7&oMagiczny'
 DIAMOND_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rDiament Roślina'
+  name: 'Diament Roślina'
   type:
   - '&7&oMagiczny'
 DIRT_ESSENCE:
   description:
-  - '&7Ziemia'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Ziemia)'
   type:
   - '&7&oMagiczny'
 DIRT_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rZiemia Roślina'
+  name: 'Ziemia Roślina'
   type:
   - '&7&oMagiczny'
 DRAGON_FRUIT:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&dSmoczy owoc'
+  name: 'Smoczy owoc'
   type:
   - '&7&oJedzenie'
 DRAGON_FRUIT_JUICE:
-  name: '&dSmoczy owoc Sok'
+  name: 'Smoczy owoc Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 DRAGON_FRUIT_PIE:
-  name: '&dSmoczy owoc Ciasto'
+  name: 'Smoczy owoc Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
@@ -629,11 +624,11 @@ DRAGON_FRUIT_SAPLING:
   description:
   - '&7Posadź na ziemi, aby wyrosło drzewo owocowe.'
   - '&7Uderz bloki owoców, które rodzi, aby je zebrać.'
-  name: '&dSmoczy owoc Sadzonka'
+  name: 'Smoczy owoc Sadzonka'
   type:
   - '&7&oKomponent'
 EGG_SALAD:
-  name: '&rSałatka jajeczna'
+  name: 'Sałatka jajeczna'
   stats:
   - '&7&oPrzywraca &b&o6.0 &7&oGłodu'
   type:
@@ -642,82 +637,80 @@ ELDERBERRY:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&cCzarny bez'
+  name: 'Czarny bez'
   type:
   - '&7&oJedzenie'
 ELDERBERRY_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&cCzarny bez Krzew'
+  name: 'Czarny bez Krzew'
   type:
   - '&7&oKomponent'
 ELDERBERRY_JELLY_SANDWICH:
-  name: '&cCzarny bez Kanapka z dżemem'
+  name: 'Czarny bez Kanapka z dżemem'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 ELDERBERRY_JUICE:
-  name: '&cCzarny bez Sok'
+  name: 'Czarny bez Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 ELDERBERRY_PIE:
-  name: '&cCzarny bez Ciasto'
+  name: 'Czarny bez Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 ELDERBERRY_SMOOTHIE:
-  name: '&cCzarny bez Smoothie'
+  name: 'Czarny bez Smoothie'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 EMERALD_ESSENCE:
   description:
-  - '&7Szmaragd'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Szmaragd)'
   type:
   - '&7&oMagiczny'
 EMERALD_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rSzmaragd Roślina'
+  name: 'Szmaragd Roślina'
   type:
   - '&7&oMagiczny'
 ENDER_ESSENCE:
   description:
-  - '&7Kres'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Kres)'
   type:
   - '&7&oMagiczny'
 ENDER_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rEnder Roślina'
+  name: 'Ender Roślina'
   type:
   - '&7&oMagiczny'
 FISH_SANDWICH:
-  name: '&rKanapka z rybą'
+  name: 'Kanapka z rybą'
   stats:
   - '&7&oPrzywraca &b&o5.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 FISH_TACO:
-  name: '&rTaco z rybą'
+  name: 'Taco z rybą'
   stats:
   - '&7&oPrzywraca &b&o9.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 FRIES:
-  name: '&rFrytki'
+  name: 'Frytki'
   stats:
   - '&7&oPrzywraca &b&o6.0 &7&oGłodu'
   type:
@@ -726,11 +719,11 @@ GARLIC:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&rCzosnek'
+  name: 'Czosnek'
   type:
   - '&7&oJedzenie'
 GARLIC_BREAD:
-  name: '&rChleb czosnkowy'
+  name: 'Chleb czosnkowy'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
@@ -739,83 +732,81 @@ GARLIC_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&rCzosnek Roślina'
+  name: 'Czosnek Roślina'
   type:
   - '&7&oKomponent'
 GARLIC_CHEESE_BREAD:
-  name: '&rChleb czosnkowy z serem'
+  name: 'Chleb czosnkowy z serem'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 GLOWSTONE_ESSENCE:
   description:
-  - '&7Jasnogłaz'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Jasnogłaz)'
   type:
   - '&7&oMagiczny'
 GLOWSTONE_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rJasnogłaz Roślina'
+  name: 'Jasnogłaz Roślina'
   type:
   - '&7&oMagiczny'
 GOLD_ESSENCE:
   description:
-  - '&7Złoto'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Złoto)'
   type:
   - '&7&oMagiczny'
 GOLD_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rZłoto Roślina'
+  name: 'Złoto Roślina'
   type:
   - '&7&oMagiczny'
 GRAPE:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&cWinogrono'
+  name: 'Winogrono'
   type:
   - '&7&oJedzenie'
 GRAPE_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&cWinogrono Krzew'
+  name: 'Winogrono Krzew'
   type:
   - '&7&oKomponent'
 GRAPE_JELLY_SANDWICH:
-  name: '&cWinogrono Kanapka z dżemem'
+  name: 'Winogrono Kanapka z dżemem'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 GRAPE_JUICE:
-  name: '&cWinogrono Sok'
+  name: 'Winogrono Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 GRAPE_PIE:
-  name: '&cWinogrono Ciasto'
+  name: 'Winogrono Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 GRAPE_SALAD:
-  name: '&cSałatka winogronowa'
+  name: 'Sałatka winogronowa'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 GRAPE_SMOOTHIE:
-  name: '&cWinogrono Smoothie'
+  name: 'Winogrono Smoothie'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
@@ -823,61 +814,60 @@ GRAPE_SMOOTHIE:
 GRASS_SEEDS:
   description:
   - '&7Odnawialne źródło wysokiej trawy - tnij ją po sadzonki i nasiona krzewów.'
-  name: '&rNasiona trawy'
+  name: 'Nasiona trawy'
   type:
   - '&7&oGadżet'
   usage:
   - '&7&oMożna sadzić na ziemi'
 GRILLED_SANDWICH:
-  name: '&rGrillowana kanapka'
+  name: 'Grillowana kanapka'
   stats:
   - '&7&oPrzywraca &b&o5.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 HAMBURGER:
-  name: '&rHamburger'
+  name: 'Hamburger'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 HOT_CHOCOLATE:
-  name: '&6Gorąca czekolada'
+  name: 'Gorąca czekolada'
   stats:
   - '&7&oPrzywraca &b&o4.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 HOT_DOG:
-  name: '&rHot dog'
+  name: 'Hot dog'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 ICE_CREAM:
-  name: '&rLody'
+  name: 'Lody'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 ICE_CUBE:
-  name: '&bKostka lodu'
+  name: 'Kostka lodu'
   type:
   - '&7&oKomponent'
 IRON_ESSENCE:
   description:
-  - '&7Żelazo'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Żelazo)'
   type:
   - '&7&oMagiczny'
 IRON_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rŻelazo Roślina'
+  name: 'Żelazo Roślina'
   type:
   - '&7&oMagiczny'
 JAMMY_DODGER:
-  name: '&cJammy Dodger'
+  name: 'Jammy Dodger'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
@@ -885,59 +875,57 @@ JAMMY_DODGER:
 KITCHEN:
   description:
   - '&a&oMożesz tu przyrządzić mnóstwo pyszności!'
-  name: '&eKuchnia'
+  name: 'Kuchnia'
   type:
   - '&7&oMultiblok'
   usage:
   - '&a&oWynik trafia do slotu wyjściowego Pieca'
 LAMINGTON:
-  name: '&rLamington'
+  name: 'Lamington'
   stats:
   - '&7&oPrzywraca &b&o9.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 LAPIS_ESSENCE:
   description:
-  - '&7Lazuryt'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Lazuryt)'
   type:
   - '&7&oMagiczny'
 LAPIS_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rLazuryt Roślina'
+  name: 'Lazuryt Roślina'
   type:
   - '&7&oMagiczny'
 LASAGNA:
-  name: '&rLasagna'
+  name: 'Lasagna'
   stats:
   - '&7&oPrzywraca &b&o8.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 LEAD_ESSENCE:
   description:
-  - '&7Ołów'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Ołów)'
   type:
   - '&7&oMagiczny'
 LEAD_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rOłów Roślina'
+  name: 'Ołów Roślina'
   type:
   - '&7&oMagiczny'
 LEAFY_CHICKEN_SANDWICH:
-  name: '&rKanapka z kurczakiem i sałatą'
+  name: 'Kanapka z kurczakiem i sałatą'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 LEAFY_FISH_SANDWICH:
-  name: '&rKanapka z rybą i sałatą'
+  name: 'Kanapka z rybą i sałatą'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
@@ -946,29 +934,29 @@ LEMON:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&eCytryna'
+  name: 'Cytryna'
   type:
   - '&7&oJedzenie'
 LEMONADE:
-  name: '&eLemoniada'
+  name: 'Lemoniada'
   stats:
   - '&7&oPrzywraca &b&o4.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 LEMON_ICED_TEA:
-  name: '&eCytryna Mrożona herbata'
+  name: 'Cytryna Mrożona herbata'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 LEMON_JUICE:
-  name: '&eCytryna Sok'
+  name: 'Cytryna Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 LEMON_PIE:
-  name: '&eCytryna Ciasto'
+  name: 'Cytryna Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
@@ -977,38 +965,38 @@ LEMON_SAPLING:
   description:
   - '&7Posadź na ziemi, aby wyrosło drzewo owocowe.'
   - '&7Uderz bloki owoców, które rodzi, aby je zebrać.'
-  name: '&eCytryna Sadzonka'
+  name: 'Cytryna Sadzonka'
   type:
   - '&7&oKomponent'
 LETTUCE:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&2Sałata'
+  name: 'Sałata'
   type:
   - '&7&oJedzenie'
 LETTUCE_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&2Sałata Roślina'
+  name: 'Sałata Roślina'
   type:
   - '&7&oKomponent'
 LIME:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&aLimonka'
+  name: 'Limonka'
   type:
   - '&7&oJedzenie'
 LIME_JUICE:
-  name: '&aLimonka Sok'
+  name: 'Limonka Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 LIME_PIE:
-  name: '&aLimonka Ciasto'
+  name: 'Limonka Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
@@ -1017,70 +1005,69 @@ LIME_SAPLING:
   description:
   - '&7Posadź na ziemi, aby wyrosło drzewo owocowe.'
   - '&7Uderz bloki owoców, które rodzi, aby je zebrać.'
-  name: '&aLimonka Sadzonka'
+  name: 'Limonka Sadzonka'
   type:
   - '&7&oKomponent'
 LIME_SMOOTHIE:
-  name: '&aLimonka Smoothie'
+  name: 'Limonka Smoothie'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 MAYO:
-  name: '&rMajonez'
+  name: 'Majonez'
   type:
   - '&7&oKomponent'
 MOLASSES:
-  name: '&8Melasa'
+  name: 'Melasa'
   type:
   - '&7&oKomponent'
 MUSTARD:
-  name: '&eMusztarda'
+  name: 'Musztarda'
   type:
   - '&7&oKomponent'
 MUSTARD_SEED:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&eZiarno gorczycy'
+  name: 'Ziarno gorczycy'
   type:
   - '&7&oJedzenie'
 MUSTARD_SEED_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&eZiarno gorczycy Roślina'
+  name: 'Ziarno gorczycy Roślina'
   type:
   - '&7&oKomponent'
 NETHERITE_ESSENCE:
   description:
-  - '&7Netheryt'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Netheryt)'
   type:
   - '&7&oMagiczny'
 NETHERITE_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rNetheryt Roślina'
+  name: 'Netheryt Roślina'
   type:
   - '&7&oMagiczny'
 OAK_APPLE:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&cDębowe jabłko'
+  name: 'Dębowe jabłko'
   type:
   - '&7&oJedzenie'
 OAK_APPLE_JUICE:
-  name: '&cDębowe jabłko Sok'
+  name: 'Dębowe jabłko Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 OAK_APPLE_PIE:
-  name: '&cDębowe jabłko Ciasto'
+  name: 'Dębowe jabłko Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
@@ -1089,52 +1076,51 @@ OAK_APPLE_SAPLING:
   description:
   - '&7Posadź na ziemi, aby wyrosło drzewo owocowe.'
   - '&7Uderz bloki owoców, które rodzi, aby je zebrać.'
-  name: '&cDębowe jabłko Sadzonka'
+  name: 'Dębowe jabłko Sadzonka'
   type:
   - '&7&oKomponent'
 OBSIDIAN_ESSENCE:
   description:
-  - '&7Obsydian'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Obsydian)'
   type:
   - '&7&oMagiczny'
 OBSIDIAN_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rObsydian Roślina'
+  name: 'Obsydian Roślina'
   type:
   - '&7&oMagiczny'
 ONION:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&cCebula'
+  name: 'Cebula'
   type:
   - '&7&oJedzenie'
 ONION_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&cCebula Roślina'
+  name: 'Cebula Roślina'
   type:
   - '&7&oKomponent'
 ORANGE:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&6Pomarańcza'
+  name: 'Pomarańcza'
   type:
   - '&7&oJedzenie'
 ORANGE_JUICE:
-  name: '&6Pomarańcza Sok'
+  name: 'Pomarańcza Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 ORANGE_PIE:
-  name: '&6Pomarańcza Ciasto'
+  name: 'Pomarańcza Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
@@ -1143,17 +1129,17 @@ ORANGE_SAPLING:
   description:
   - '&7Posadź na ziemi, aby wyrosło drzewo owocowe.'
   - '&7Uderz bloki owoców, które rodzi, aby je zebrać.'
-  name: '&6Pomarańcza Sadzonka'
+  name: 'Pomarańcza Sadzonka'
   type:
   - '&7&oKomponent'
 PANCAKES:
-  name: '&rNaleśniki'
+  name: 'Naleśniki'
   stats:
   - '&7&oPrzywraca &b&o6.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 PAVLOVA:
-  name: '&rPavlova'
+  name: 'Pavlova'
   stats:
   - '&7&oPrzywraca &b&o9.0 &7&oGłodu'
   type:
@@ -1162,23 +1148,23 @@ PEACH:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&5Brzoskwinia'
+  name: 'Brzoskwinia'
   type:
   - '&7&oJedzenie'
 PEACH_ICED_TEA:
-  name: '&dBrzoskwinia Mrożona herbata'
+  name: 'Brzoskwinia Mrożona herbata'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 PEACH_JUICE:
-  name: '&5Brzoskwinia Sok'
+  name: 'Brzoskwinia Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 PEACH_PIE:
-  name: '&5Brzoskwinia Ciasto'
+  name: 'Brzoskwinia Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
@@ -1187,24 +1173,24 @@ PEACH_SAPLING:
   description:
   - '&7Posadź na ziemi, aby wyrosło drzewo owocowe.'
   - '&7Uderz bloki owoców, które rodzi, aby je zebrać.'
-  name: '&5Brzoskwinia Sadzonka'
+  name: 'Brzoskwinia Sadzonka'
   type:
   - '&7&oKomponent'
 PEAR:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&aGruszka'
+  name: 'Gruszka'
   type:
   - '&7&oJedzenie'
 PEAR_JUICE:
-  name: '&aGruszka Sok'
+  name: 'Gruszka Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 PEAR_PIE:
-  name: '&aGruszka Ciasto'
+  name: 'Gruszka Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
@@ -1213,11 +1199,11 @@ PEAR_SAPLING:
   description:
   - '&7Posadź na ziemi, aby wyrosło drzewo owocowe.'
   - '&7Uderz bloki owoców, które rodzi, aby je zebrać.'
-  name: '&aGruszka Sadzonka'
+  name: 'Gruszka Sadzonka'
   type:
   - '&7&oKomponent'
 PINACOLADA:
-  name: '&6Piña colada'
+  name: 'Piña colada'
   stats:
   - '&7&oPrzywraca &b&o7.0 &7&oGłodu'
   type:
@@ -1226,24 +1212,24 @@ PINEAPPLE:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&6Ananas'
+  name: 'Ananas'
   type:
   - '&7&oJedzenie'
 PINEAPPLE_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&6Ananas Roślina'
+  name: 'Ananas Roślina'
   type:
   - '&7&oKomponent'
 PINEAPPLE_JUICE:
-  name: '&6Ananas Sok'
+  name: 'Ananas Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 PINEAPPLE_SMOOTHIE:
-  name: '&6Ananas Smoothie'
+  name: 'Ananas Smoothie'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
@@ -1252,17 +1238,17 @@ PLUM:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&5Śliwka'
+  name: 'Śliwka'
   type:
   - '&7&oJedzenie'
 PLUM_JUICE:
-  name: '&5Śliwka Sok'
+  name: 'Śliwka Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 PLUM_PIE:
-  name: '&5Śliwka Ciasto'
+  name: 'Śliwka Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
@@ -1271,24 +1257,24 @@ PLUM_SAPLING:
   description:
   - '&7Posadź na ziemi, aby wyrosło drzewo owocowe.'
   - '&7Uderz bloki owoców, które rodzi, aby je zebrać.'
-  name: '&5Śliwka Sadzonka'
+  name: 'Śliwka Sadzonka'
   type:
   - '&7&oKomponent'
 POMEGRANATE:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&4Granat'
+  name: 'Granat'
   type:
   - '&7&oJedzenie'
 POMEGRANATE_JUICE:
-  name: '&4Granat Sok'
+  name: 'Granat Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 POMEGRANATE_PIE:
-  name: '&4Granat Ciasto'
+  name: 'Granat Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
@@ -1297,253 +1283,249 @@ POMEGRANATE_SAPLING:
   description:
   - '&7Posadź na ziemi, aby wyrosło drzewo owocowe.'
   - '&7Uderz bloki owoców, które rodzi, aby je zebrać.'
-  name: '&4Granat Sadzonka'
+  name: 'Granat Sadzonka'
   type:
   - '&7&oKomponent'
 POPCORN:
-  name: '&rPopcorn'
+  name: 'Popcorn'
   stats:
   - '&7&oPrzywraca &b&o4.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 POTATO_SALAD:
-  name: '&rSałatka ziemniaczana'
+  name: 'Sałatka ziemniaczana'
   stats:
   - '&7&oPrzywraca &b&o6.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 PUMPKIN_BREAD:
-  name: '&rChleb dyniowy'
+  name: 'Chleb dyniowy'
   stats:
   - '&7&oPrzywraca &b&o4.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 PUMPKIN_CHEESECAKE:
-  name: '&6Sernik dyniowy'
+  name: 'Sernik dyniowy'
   stats:
   - '&7&oPrzywraca &b&o8.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 PUMPKIN_MUFFIN:
-  name: '&rMuffinka dyniowa'
+  name: 'Muffinka dyniowa'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 QUARTZ_ESSENCE:
   description:
-  - '&7Kwarc'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Kwarc)'
   type:
   - '&7&oMagiczny'
 QUARTZ_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rKwarc Roślina'
+  name: 'Kwarc Roślina'
   type:
   - '&7&oMagiczny'
 RASPBERRY:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&dMalina'
+  name: 'Malina'
   type:
   - '&7&oJedzenie'
 RASPBERRY_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&dMalina Krzew'
+  name: 'Malina Krzew'
   type:
   - '&7&oKomponent'
 RASPBERRY_ICED_TEA:
-  name: '&dMalina Mrożona herbata'
+  name: 'Malina Mrożona herbata'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 RASPBERRY_JELLY_SANDWICH:
-  name: '&dMalina Kanapka z dżemem'
+  name: 'Malina Kanapka z dżemem'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 RASPBERRY_JUICE:
-  name: '&dMalina Sok'
+  name: 'Malina Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 RASPBERRY_PIE:
-  name: '&dMalina Ciasto'
+  name: 'Malina Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 RASPBERRY_SMOOTHIE:
-  name: '&dMalina Smoothie'
+  name: 'Malina Smoothie'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 REDSTONE_ESSENCE:
   description:
-  - '&7Czerwony kamień'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Czerwony kamień)'
   type:
   - '&7&oMagiczny'
 REDSTONE_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rCzerwony kamień Roślina'
+  name: 'Czerwony kamień Roślina'
   type:
   - '&7&oMagiczny'
 RED_BELL_PEPPER:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&cCzerwona papryka'
+  name: 'Czerwona papryka'
   type:
   - '&7&oJedzenie'
 RED_BELL_PEPPER_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&cCzerwona papryka Roślina'
+  name: 'Czerwona papryka Roślina'
   type:
   - '&7&oKomponent'
 SALTY_POPCORN:
-  name: '&rPopcorn &7(Słony)'
+  name: 'Popcorn (Słony)'
   stats:
   - '&7&oPrzywraca &b&o6.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 SANDWICH:
-  name: '&rKanapka'
+  name: 'Kanapka'
   stats:
   - '&7&oPrzywraca &b&o9.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 SHEPARDS_PIE:
-  name: '&rPasterski placek'
+  name: 'Pasterski placek'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 SILVER_ESSENCE:
   description:
-  - '&7Srebro'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Srebro)'
   type:
   - '&7&oMagiczny'
 SILVER_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rSrebro Roślina'
+  name: 'Srebro Roślina'
   type:
   - '&7&oMagiczny'
 SLIME_ESSENCE:
   description:
-  - '&7Szlam'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Szlam)'
   type:
   - '&7&oMagiczny'
 SLIME_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rSzlam Roślina'
+  name: 'Szlam Roślina'
   type:
   - '&7&oMagiczny'
 STRAWBERRY:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&4Truskawka'
+  name: 'Truskawka'
   type:
   - '&7&oJedzenie'
 STRAWBERRY_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&4Truskawka Krzew'
+  name: 'Truskawka Krzew'
   type:
   - '&7&oKomponent'
 STRAWBERRY_ICED_TEA:
-  name: '&4Truskawka Mrożona herbata'
+  name: 'Truskawka Mrożona herbata'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 STRAWBERRY_JELLY_SANDWICH:
-  name: '&4Truskawka Kanapka z dżemem'
+  name: 'Truskawka Kanapka z dżemem'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 STRAWBERRY_JUICE:
-  name: '&4Truskawka Sok'
+  name: 'Truskawka Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 STRAWBERRY_PIE:
-  name: '&4Truskawka Ciasto'
+  name: 'Truskawka Ciasto'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 STRAWBERRY_SALAD:
-  name: '&cSałatka truskawkowa'
+  name: 'Sałatka truskawkowa'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 STRAWBERRY_SMOOTHIE:
-  name: '&4Truskawka Smoothie'
+  name: 'Truskawka Smoothie'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 STREET_TACO:
-  name: '&rUliczne taco'
+  name: 'Uliczne taco'
   stats:
   - '&7&oPrzywraca &b&o9.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 STUFFED_RED_BELL_PEPPER:
-  name: '&cFaszerowana czerwona papryka'
+  name: 'Faszerowana czerwona papryka'
   stats:
   - '&7&oPrzywraca &b&o7.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 SWEETENED_PEAR_CHEESECAKE:
-  name: '&6Słodki sernik gruszkowy'
+  name: 'Słodki sernik gruszkowy'
   stats:
   - '&7&oPrzywraca &b&o9.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 SWEETENED_TEA:
-  name: '&aSłodzona herbata'
+  name: 'Słodzona herbata'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 SWEET_BERRY_PANCAKES:
-  name: '&rNaleśniki ze słodkimi jagodami'
+  name: 'Naleśniki ze słodkimi jagodami'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 SWEET_POPCORN:
-  name: '&rPopcorn &7(Słodki)'
+  name: 'Popcorn (Słodki)'
   stats:
   - '&7&oPrzywraca &b&o6.0 &7&oGłodu'
   type:
@@ -1552,24 +1534,24 @@ SWEET_POTATO:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&6Batat'
+  name: 'Batat'
   type:
   - '&7&oJedzenie'
 SWEET_POTATO_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&6Batat Roślina'
+  name: 'Batat Roślina'
   type:
   - '&7&oKomponent'
 SWEET_POTATO_PIE:
-  name: '&rPlacek z batatów'
+  name: 'Placek z batatów'
   stats:
   - '&7&oPrzywraca &b&o6.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 TACO:
-  name: '&rTaco'
+  name: 'Taco'
   stats:
   - '&7&oPrzywraca &b&o9.0 &7&oGłodu'
   type:
@@ -1578,56 +1560,55 @@ TEA_LEAF:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&aLiść herbaty'
+  name: 'Liść herbaty'
   type:
   - '&7&oJedzenie'
 TEA_LEAF_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&aLiść herbaty Roślina'
+  name: 'Liść herbaty Roślina'
   type:
   - '&7&oKomponent'
 THAI_TEA:
-  name: '&6Tajska herbata'
+  name: 'Tajska herbata'
   stats:
   - '&7&oPrzywraca &b&o7.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 TIN_ESSENCE:
   description:
-  - '&7Cyna'
   - '&7Wytwórz z niej pasującą Roślinę, aby uprawiać ten surowiec.'
-  name: '&rMagiczna esencja'
+  name: 'Magiczna esencja (Cyna)'
   type:
   - '&7&oMagiczny'
 TIN_PLANT:
   description:
   - '&7Magiczna uprawa. Posadź na ziemi, pozwól jej rosnąć, a potem zbierz jej surowiec.'
   - '&7Wyższe poziomy wymagają w przepisie rośliny poprzedniego poziomu.'
-  name: '&rCyna Roślina'
+  name: 'Cyna Roślina'
   type:
   - '&7&oMagiczny'
 TIRAMISU:
-  name: '&rTiramisu'
+  name: 'Tiramisu'
   stats:
   - '&7&oPrzywraca &b&o8.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 TIRAMISU_WITH_BLACKBERRIES:
-  name: '&rTiramisu z jeżynami'
+  name: 'Tiramisu z jeżynami'
   stats:
   - '&7&oPrzywraca &b&o9.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 TIRAMISU_WITH_RASPBERRIES:
-  name: '&rTiramisu z malinami'
+  name: 'Tiramisu z malinami'
   stats:
   - '&7&oPrzywraca &b&o9.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 TIRAMISU_WITH_STRAWBERRIES:
-  name: '&rTiramisu z truskawkami'
+  name: 'Tiramisu z truskawkami'
   stats:
   - '&7&oPrzywraca &b&o9.0 &7&oGłodu'
   type:
@@ -1636,45 +1617,45 @@ TOMATO:
   description:
   - '&7Świeże zbiory z Egzotycznego Ogrodu.'
   - '&7Zjedz na surowo, zrób sok albo ugotuj danie.'
-  name: '&4Pomidor'
+  name: 'Pomidor'
   type:
   - '&7&oJedzenie'
 TOMATO_BUSH:
   description:
   - '&7Posadź na ziemi, a powoli dojrzeje.'
   - '&7Kliknij prawym, gdy dojrzeje, aby zebrać bez niszczenia.'
-  name: '&4Pomidor Roślina'
+  name: 'Pomidor Roślina'
   type:
   - '&7&oKomponent'
 TOMATO_JUICE:
-  name: '&4Pomidor Sok'
+  name: 'Pomidor Sok'
   stats:
   - '&7&oPrzywraca &b&o3.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 TOMATO_SOUP:
-  name: '&4Zupa pomidorowa'
+  name: 'Zupa pomidorowa'
   stats:
   - '&7&oPrzywraca &b&o5.5 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 VEGETABLE_OIL:
-  name: '&rOlej roślinny'
+  name: 'Olej roślinny'
   type:
   - '&7&oKomponent'
 WAFFLES:
-  name: '&rGofry'
+  name: 'Gofry'
   stats:
   - '&7&oPrzywraca &b&o6.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 WINE:
-  name: '&cWino'
+  name: 'Wino'
   stats:
   - '&7&oPrzywraca &b&o5.0 &7&oGłodu'
   type:
   - '&7&oJedzenie'
 YEAST:
-  name: '&rDrożdże'
+  name: 'Drożdże'
   type:
   - '&7&oKomponent'

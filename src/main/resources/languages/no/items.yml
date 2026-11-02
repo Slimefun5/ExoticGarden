@@ -1,43 +1,42 @@
 ALUMINUM_ESSENCE:
   description:
-  - '&7Aluminium'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Aluminium)'
   type:
   - '&7&oMagisk'
 ALUMINUM_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rAluminiumsplante'
+  name: 'Aluminiumsplante'
   type:
   - '&7&oMagisk'
 APPLE_PEAR_CAKE:
-  name: '&cEple- og pærekake'
+  name: 'Eple- og pærekake'
   stats:
   - '&7&oGjenoppretter &b&o9.0 &7&osult'
   type:
   - '&7&oMat'
 BACON:
-  name: '&rBacon'
+  name: 'Bacon'
   stats:
   - '&7&oGjenoppretter &b&o1.5 &7&osult'
   type:
   - '&7&oMat'
 BACON_BURGER:
-  name: '&rBaconburger'
+  name: 'Baconburger'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
   - '&7&oMat'
 BACON_CHEESEBURGER:
-  name: '&rBaconosteburger'
+  name: 'Baconosteburger'
   stats:
   - '&7&oGjenoppretter &b&o8.5 &7&osult'
   type:
   - '&7&oMat'
 BACON_SANDWICH:
-  name: '&rBaconsmørbrød'
+  name: 'Baconsmørbrød'
   stats:
   - '&7&oGjenoppretter &b&o9.5 &7&osult'
   type:
@@ -45,13 +44,13 @@ BACON_SANDWICH:
 BACON_WRAPPED_CHEESE_FILLED_HOT_DOG:
   description:
   - '&7&o"Når jeg kokkelerer" - @Eyamaz'
-  name: '&rBaconsurret pølse i brød med ostefyll'
+  name: 'Baconsurret pølse i brød med ostefyll'
   stats:
   - '&7&oGjenoppretter &b&o8.5 &7&osult'
   type:
   - '&7&oMat'
 BAGEL:
-  name: '&rBagel'
+  name: 'Bagel'
   stats:
   - '&7&oGjenoppretter &b&o2.0 &7&osult'
   type:
@@ -59,7 +58,7 @@ BAGEL:
 BBQ_BACON_WRAPPED_HOT_DOG:
   description:
   - '&7&o"vil du snakke om pølser?" - @Pahimar'
-  name: '&rBaconsurret BBQ-pølse i brød'
+  name: 'Baconsurret BBQ-pølse i brød'
   stats:
   - '&7&oGjenoppretter &b&o8.5 &7&osult'
   type:
@@ -67,23 +66,23 @@ BBQ_BACON_WRAPPED_HOT_DOG:
 BBQ_DOUBLE_BACON_WRAPPED_HOT_DOG_IN_A_TORTILLA_WITH_CHEESE:
   description:
   - '&7&o"Når jeg kokkelerer" - @Eyamaz'
-  name: '&rDobbelt baconsurret BBQ-pølse i tortilla med ost'
+  name: 'Dobbelt baconsurret BBQ-pølse i tortilla med ost'
   stats:
   - '&7&oGjenoppretter &b&o10.0 &7&osult'
   type:
   - '&7&oMat'
 BBQ_SAUCE:
-  name: '&cBBQ-saus'
+  name: 'BBQ-saus'
   type:
   - '&7&oKomponent'
 BISCUIT:
-  name: '&6Scone'
+  name: 'Scone'
   stats:
   - '&7&oGjenoppretter &b&o2.0 &7&osult'
   type:
   - '&7&oMat'
 BISCUITS_GRAVY:
-  name: '&rScones med bondesaus'
+  name: 'Scones med bondesaus'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
@@ -92,42 +91,42 @@ BLACKBERRY:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&8Bjørnebær'
+  name: 'Bjørnebær'
   type:
   - '&7&oMat'
 BLACKBERRY_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&8Bjørnebærbusk'
+  name: 'Bjørnebærbusk'
   type:
   - '&7&oKomponent'
 BLACKBERRY_COBBLER:
-  name: '&8Bjørnebærsmuldrepai'
+  name: 'Bjørnebærsmuldrepai'
   stats:
   - '&7&oGjenoppretter &b&o6.0 &7&osult'
   type:
   - '&7&oMat'
 BLACKBERRY_JELLY_SANDWICH:
-  name: '&8Bjørnebærgelésmørbrød'
+  name: 'Bjørnebærgelésmørbrød'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
   - '&7&oMat'
 BLACKBERRY_JUICE:
-  name: '&8Bjørnebærjuice'
+  name: 'Bjørnebærjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 BLACKBERRY_PIE:
-  name: '&8Bjørnebærpai'
+  name: 'Bjørnebærpai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 BLACKBERRY_SMOOTHIE:
-  name: '&8Bjørnebærsmoothie'
+  name: 'Bjørnebærsmoothie'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
@@ -136,18 +135,18 @@ BLACK_PEPPER:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&8Svart pepper'
+  name: 'Svart pepper'
   type:
   - '&7&oMat'
 BLACK_PEPPER_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&8Svartpepperplante'
+  name: 'Svartpepperplante'
   type:
   - '&7&oKomponent'
 BLT:
-  name: '&rBLT-sandwich'
+  name: 'BLT-sandwich'
   stats:
   - '&7&oGjenoppretter &b&o9.0 &7&osult'
   type:
@@ -156,70 +155,70 @@ BLUEBERRY:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&9Blåbær'
+  name: 'Blåbær'
   type:
   - '&7&oMat'
 BLUEBERRY_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&9Blåbærbusk'
+  name: 'Blåbærbusk'
   type:
   - '&7&oKomponent'
 BLUEBERRY_CHEESECAKE:
-  name: '&9Blåbærostekake'
+  name: 'Blåbærostekake'
   stats:
   - '&7&oGjenoppretter &b&o8.5 &7&osult'
   type:
   - '&7&oMat'
 BLUEBERRY_JELLY_SANDWICH:
-  name: '&9Blåbærgelésmørbrød'
+  name: 'Blåbærgelésmørbrød'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
   - '&7&oMat'
 BLUEBERRY_JUICE:
-  name: '&9Blåbærjuice'
+  name: 'Blåbærjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 BLUEBERRY_MUFFIN:
-  name: '&rBlåbærmuffins'
+  name: 'Blåbærmuffins'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 BLUEBERRY_PANCAKES:
-  name: '&rBlåbærpannekaker'
+  name: 'Blåbærpannekaker'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 BLUEBERRY_PIE:
-  name: '&9Blåbærpai'
+  name: 'Blåbærpai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 BLUEBERRY_SMOOTHIE:
-  name: '&9Blåbærsmoothie'
+  name: 'Blåbærsmoothie'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
   - '&7&oMat'
 BOSTON_CREAM_PIE:
-  name: '&rBostonkremkake'
+  name: 'Bostonkremkake'
   stats:
   - '&7&oGjenoppretter &b&o4.5 &7&osult'
   type:
   - '&7&oMat'
 BROWN_SUGAR:
-  name: '&rBrunt sukker'
+  name: 'Brunt sukker'
   type:
   - '&7&oKomponent'
 BURRITO:
-  name: '&rBurrito'
+  name: 'Burrito'
   stats:
   - '&7&oGjenoppretter &b&o9.0 &7&osult'
   type:
@@ -228,30 +227,30 @@ CABBAGE:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&2Kål'
+  name: 'Kål'
   type:
   - '&7&oMat'
 CABBAGE_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&2Kålplante'
+  name: 'Kålplante'
   type:
   - '&7&oKomponent'
 CARROT_CAKE:
-  name: '&rGulrotkake'
+  name: 'Gulrotkake'
   stats:
   - '&7&oGjenoppretter &b&o6.0 &7&osult'
   type:
   - '&7&oMat'
 CHEESEBURGER:
-  name: '&rOsteburger'
+  name: 'Osteburger'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 CHEESECAKE:
-  name: '&rOstekake'
+  name: 'Ostekake'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
@@ -260,29 +259,29 @@ CHERRY:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&cKirsebær'
+  name: 'Kirsebær'
   type:
   - '&7&oMat'
 CHERRY_CHEESECAKE:
-  name: '&cKirsebærostekake'
+  name: 'Kirsebærostekake'
   stats:
   - '&7&oGjenoppretter &b&o8.5 &7&osult'
   type:
   - '&7&oMat'
 CHERRY_ICED_TEA:
-  name: '&cKirsebæriste'
+  name: 'Kirsebæriste'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 CHERRY_JUICE:
-  name: '&cKirsebærjuice'
+  name: 'Kirsebærjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 CHERRY_PIE:
-  name: '&cKirsebærpai'
+  name: 'Kirsebærpai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
@@ -291,71 +290,71 @@ CHERRY_SAPLING:
   description:
   - '&7Plant på jord for å dyrke et frukttre.'
   - '&7Slå på fruktblokkene den bærer for å høste.'
-  name: '&cKirsebærspire'
+  name: 'Kirsebærspire'
   type:
   - '&7&oKomponent'
 CHICKEN_BURGER:
-  name: '&rKyllingburger'
+  name: 'Kyllingburger'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
   - '&7&oMat'
 CHICKEN_BURRITO:
-  name: '&rKyllingburrito'
+  name: 'Kyllingburrito'
   stats:
   - '&7&oGjenoppretter &b&o9.0 &7&osult'
   type:
   - '&7&oMat'
 CHICKEN_CHEESEBURGER:
-  name: '&rKyllingosteburger'
+  name: 'Kyllingosteburger'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 CHICKEN_CURRY:
-  name: '&rKyllingkarri'
+  name: 'Kyllingkarri'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
   - '&7&oMat'
 CHICKEN_POT_PIE:
-  name: '&rKyllingpai'
+  name: 'Kyllingpai'
   stats:
   - '&7&oGjenoppretter &b&o8.5 &7&osult'
   type:
   - '&7&oMat'
 CHICKEN_SANDWICH:
-  name: '&rKyllingsmørbrød'
+  name: 'Kyllingsmørbrød'
   stats:
   - '&7&oGjenoppretter &b&o5.5 &7&osult'
   type:
   - '&7&oMat'
 CHOCOLATE_BAR:
-  name: '&rSjokoladeplate'
+  name: 'Sjokoladeplate'
   stats:
   - '&7&oGjenoppretter &b&o1.5 &7&osult'
   type:
   - '&7&oMat'
 CHOCOLATE_CAKE:
-  name: '&rSjokoladekake'
+  name: 'Sjokoladekake'
   stats:
   - '&7&oGjenoppretter &b&o8.5 &7&osult'
   type:
   - '&7&oMat'
 CHOCOLATE_CHIP_MUFFIN:
-  name: '&rSjokoladebitmuffins'
+  name: 'Sjokoladebitmuffins'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 CHOCOLATE_PEAR_CAKE:
-  name: '&rSjokolade- og pærekake'
+  name: 'Sjokolade- og pærekake'
   stats:
   - '&7&oGjenoppretter &b&o9.5 &7&osult'
   type:
   - '&7&oMat'
 CHOCOLATE_STRAWBERRY:
-  name: '&cSjokoladetrukket jordbær'
+  name: 'Sjokoladetrukket jordbær'
   stats:
   - '&7&oGjenoppretter &b&o2.5 &7&osult'
   type:
@@ -364,51 +363,50 @@ CILANTRO:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&aKoriander'
+  name: 'Koriander'
   type:
   - '&7&oMat'
 CILANTRO_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&aKorianderplante'
+  name: 'Korianderplante'
   type:
   - '&7&oKomponent'
 CLUB_SANDWICH:
-  name: '&rKlubbsmørbrød'
+  name: 'Klubbsmørbrød'
   stats:
   - '&7&oGjenoppretter &b&o9.5 &7&osult'
   type:
   - '&7&oMat'
 COAL_ESSENCE:
   description:
-  - '&7Kull'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Kull)'
   type:
   - '&7&oMagisk'
 COAL_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rKullplante'
+  name: 'Kullplante'
   type:
   - '&7&oMagisk'
 COCONUT:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&6Kokosnøtt'
+  name: 'Kokosnøtt'
   type:
   - '&7&oMat'
 COCONUT_CHICKEN_CURRY:
-  name: '&rKokoskyllingkarri'
+  name: 'Kokoskyllingkarri'
   stats:
   - '&7&oGjenoppretter &b&o9.5 &7&osult'
   type:
   - '&7&oMat'
 COCONUT_MILK:
-  name: '&6Kokosmelk'
+  name: 'Kokosmelk'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
@@ -417,85 +415,84 @@ COCONUT_SAPLING:
   description:
   - '&7Plant på jord for å dyrke et frukttre.'
   - '&7Slå på fruktblokkene den bærer for å høste.'
-  name: '&6Kokosnøttspire'
+  name: 'Kokosnøttspire'
   type:
   - '&7&oKomponent'
 COPPER_ESSENCE:
   description:
-  - '&7Kobber'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Kobber)'
   type:
   - '&7&oMagisk'
 COPPER_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rKobberplante'
+  name: 'Kobberplante'
   type:
   - '&7&oMagisk'
 CORN:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&6Mais'
+  name: 'Mais'
   type:
   - '&7&oMat'
 CORNMEAL:
-  name: '&rMaismel'
+  name: 'Maismel'
   type:
   - '&7&oKomponent'
 CORN_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&6Maisplante'
+  name: 'Maisplante'
   type:
   - '&7&oKomponent'
 CORN_ON_THE_COB:
-  name: '&6Maiskolbe'
+  name: 'Maiskolbe'
   stats:
   - '&7&oGjenoppretter &b&o4.5 &7&osult'
   type:
   - '&7&oMat'
 COUNTRY_GRAVY:
-  name: '&rBondesaus'
+  name: 'Bondesaus'
   type:
   - '&7&oKomponent'
 COWBERRY:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&cTyttebær'
+  name: 'Tyttebær'
   type:
   - '&7&oMat'
 COWBERRY_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&cTyttebærbusk'
+  name: 'Tyttebærbusk'
   type:
   - '&7&oKomponent'
 COWBERRY_JELLY_SANDWICH:
-  name: '&cTyttebærgelésmørbrød'
+  name: 'Tyttebærgelésmørbrød'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
   - '&7&oMat'
 COWBERRY_JUICE:
-  name: '&cTyttebærjuice'
+  name: 'Tyttebærjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 COWBERRY_PIE:
-  name: '&cTyttebærpai'
+  name: 'Tyttebærpai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 COWBERRY_SMOOTHIE:
-  name: '&cTyttebærsmoothie'
+  name: 'Tyttebærsmoothie'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
@@ -504,48 +501,48 @@ CRANBERRY:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&cTranebær'
+  name: 'Tranebær'
   type:
   - '&7&oMat'
 CRANBERRY_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&cTranebærbusk'
+  name: 'Tranebærbusk'
   type:
   - '&7&oKomponent'
 CRANBERRY_JELLY_SANDWICH:
-  name: '&cTranebærgelésmørbrød'
+  name: 'Tranebærgelésmørbrød'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
   - '&7&oMat'
 CRANBERRY_JUICE:
-  name: '&cTranebærjuice'
+  name: 'Tranebærjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 CRANBERRY_PIE:
-  name: '&cTranebærpai'
+  name: 'Tranebærpai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 CRANBERRY_SMOOTHIE:
-  name: '&cTranebærsmoothie'
+  name: 'Tranebærsmoothie'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
   - '&7&oMat'
 CREAMED_CORN:
-  name: '&rMais i fløtesaus'
+  name: 'Mais i fløtesaus'
   stats:
   - '&7&oGjenoppretter &b&o4.0 &7&osult'
   type:
   - '&7&oMat'
 CREAM_COOKIE:
-  name: '&rKremkjeks'
+  name: 'Kremkjeks'
   stats:
   - '&7&oGjenoppretter &b&o6.0 &7&osult'
   type:
@@ -553,7 +550,7 @@ CREAM_COOKIE:
 CROOK:
   description:
   - '&7En åkerhakke av tre som brukes til å høste hageplanter.'
-  name: '&rKrok'
+  name: 'Krok'
   stats:
   - '&7+ &b25% &7Spirefallrate'
   type:
@@ -562,65 +559,63 @@ CURRY_LEAF:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&2Karriblad'
+  name: 'Karriblad'
   type:
   - '&7&oMat'
 CURRY_LEAF_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&2Karribladplante'
+  name: 'Karribladplante'
   type:
   - '&7&oKomponent'
 DELUXE_CHEESEBURGER:
-  name: '&rLuksusosteburger'
+  name: 'Luksusosteburger'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
   - '&7&oMat'
 DIAMOND_ESSENCE:
   description:
-  - '&7Diamant'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Diamant)'
   type:
   - '&7&oMagisk'
 DIAMOND_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rDiamantplante'
+  name: 'Diamantplante'
   type:
   - '&7&oMagisk'
 DIRT_ESSENCE:
   description:
-  - '&7Jord'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Jord)'
   type:
   - '&7&oMagisk'
 DIRT_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rJordplante'
+  name: 'Jordplante'
   type:
   - '&7&oMagisk'
 DRAGON_FRUIT:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&dDragefrukt'
+  name: 'Dragefrukt'
   type:
   - '&7&oMat'
 DRAGON_FRUIT_JUICE:
-  name: '&dDragefruktjuice'
+  name: 'Dragefruktjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 DRAGON_FRUIT_PIE:
-  name: '&dDragefruktpai'
+  name: 'Dragefruktpai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
@@ -629,11 +624,11 @@ DRAGON_FRUIT_SAPLING:
   description:
   - '&7Plant på jord for å dyrke et frukttre.'
   - '&7Slå på fruktblokkene den bærer for å høste.'
-  name: '&dDragefruktspire'
+  name: 'Dragefruktspire'
   type:
   - '&7&oKomponent'
 EGG_SALAD:
-  name: '&rEggesalat'
+  name: 'Eggesalat'
   stats:
   - '&7&oGjenoppretter &b&o6.0 &7&osult'
   type:
@@ -642,82 +637,80 @@ ELDERBERRY:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&cHyllebær'
+  name: 'Hyllebær'
   type:
   - '&7&oMat'
 ELDERBERRY_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&cHyllebærbusk'
+  name: 'Hyllebærbusk'
   type:
   - '&7&oKomponent'
 ELDERBERRY_JELLY_SANDWICH:
-  name: '&cHyllebærgelésmørbrød'
+  name: 'Hyllebærgelésmørbrød'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
   - '&7&oMat'
 ELDERBERRY_JUICE:
-  name: '&cHyllebærjuice'
+  name: 'Hyllebærjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 ELDERBERRY_PIE:
-  name: '&cHyllebærpai'
+  name: 'Hyllebærpai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 ELDERBERRY_SMOOTHIE:
-  name: '&cHyllebærsmoothie'
+  name: 'Hyllebærsmoothie'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
   - '&7&oMat'
 EMERALD_ESSENCE:
   description:
-  - '&7Smaragd'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Smaragd)'
   type:
   - '&7&oMagisk'
 EMERALD_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rSmaragdplante'
+  name: 'Smaragdplante'
   type:
   - '&7&oMagisk'
 ENDER_ESSENCE:
   description:
-  - '&7Ender'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Ender)'
   type:
   - '&7&oMagisk'
 ENDER_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rEnderplante'
+  name: 'Enderplante'
   type:
   - '&7&oMagisk'
 FISH_SANDWICH:
-  name: '&rFiskesmørbrød'
+  name: 'Fiskesmørbrød'
   stats:
   - '&7&oGjenoppretter &b&o5.5 &7&osult'
   type:
   - '&7&oMat'
 FISH_TACO:
-  name: '&rFisketaco'
+  name: 'Fisketaco'
   stats:
   - '&7&oGjenoppretter &b&o9.0 &7&osult'
   type:
   - '&7&oMat'
 FRIES:
-  name: '&rPommes frites'
+  name: 'Pommes frites'
   stats:
   - '&7&oGjenoppretter &b&o6.0 &7&osult'
   type:
@@ -726,11 +719,11 @@ GARLIC:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&rHvitløk'
+  name: 'Hvitløk'
   type:
   - '&7&oMat'
 GARLIC_BREAD:
-  name: '&rHvitløksbrød'
+  name: 'Hvitløksbrød'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
@@ -739,83 +732,81 @@ GARLIC_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&rHvitløkplante'
+  name: 'Hvitløkplante'
   type:
   - '&7&oKomponent'
 GARLIC_CHEESE_BREAD:
-  name: '&rHvitløksbrød med ost'
+  name: 'Hvitløksbrød med ost'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 GLOWSTONE_ESSENCE:
   description:
-  - '&7Lysstein'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Lysstein)'
   type:
   - '&7&oMagisk'
 GLOWSTONE_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rLyssteinplante'
+  name: 'Lyssteinplante'
   type:
   - '&7&oMagisk'
 GOLD_ESSENCE:
   description:
-  - '&7Gull'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Gull)'
   type:
   - '&7&oMagisk'
 GOLD_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rGullplante'
+  name: 'Gullplante'
   type:
   - '&7&oMagisk'
 GRAPE:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&cDrue'
+  name: 'Drue'
   type:
   - '&7&oMat'
 GRAPE_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&cDruebusk'
+  name: 'Druebusk'
   type:
   - '&7&oKomponent'
 GRAPE_JELLY_SANDWICH:
-  name: '&cDruegelésmørbrød'
+  name: 'Druegelésmørbrød'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
   - '&7&oMat'
 GRAPE_JUICE:
-  name: '&cDruejuice'
+  name: 'Druejuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 GRAPE_PIE:
-  name: '&cDruepai'
+  name: 'Druepai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 GRAPE_SALAD:
-  name: '&cDruesalat'
+  name: 'Druesalat'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
   - '&7&oMat'
 GRAPE_SMOOTHIE:
-  name: '&cDruesmoothie'
+  name: 'Druesmoothie'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
@@ -823,61 +814,60 @@ GRAPE_SMOOTHIE:
 GRASS_SEEDS:
   description:
   - '&7En fornybar kilde til høyt gress - kutt det for spirer og buskfrø.'
-  name: '&rGressfrø'
+  name: 'Gressfrø'
   type:
   - '&7&oDings'
   usage:
   - '&7&oKan plantes på jord'
 GRILLED_SANDWICH:
-  name: '&rGrillet smørbrød'
+  name: 'Grillet smørbrød'
   stats:
   - '&7&oGjenoppretter &b&o5.5 &7&osult'
   type:
   - '&7&oMat'
 HAMBURGER:
-  name: '&rHamburger'
+  name: 'Hamburger'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
   - '&7&oMat'
 HOT_CHOCOLATE:
-  name: '&6Varm sjokolade'
+  name: 'Varm sjokolade'
   stats:
   - '&7&oGjenoppretter &b&o4.0 &7&osult'
   type:
   - '&7&oMat'
 HOT_DOG:
-  name: '&rPølse i brød'
+  name: 'Pølse i brød'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
   - '&7&oMat'
 ICE_CREAM:
-  name: '&rIskrem'
+  name: 'Iskrem'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
   - '&7&oMat'
 ICE_CUBE:
-  name: '&bIsbit'
+  name: 'Isbit'
   type:
   - '&7&oKomponent'
 IRON_ESSENCE:
   description:
-  - '&7Jern'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Jern)'
   type:
   - '&7&oMagisk'
 IRON_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rJernplante'
+  name: 'Jernplante'
   type:
   - '&7&oMagisk'
 JAMMY_DODGER:
-  name: '&cSyltetøykjeks'
+  name: 'Syltetøykjeks'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
@@ -885,59 +875,57 @@ JAMMY_DODGER:
 KITCHEN:
   description:
   - '&a&oHer kan du lage en haug med forskjellige godsaker!'
-  name: '&eKjøkken'
+  name: 'Kjøkken'
   type:
   - '&7&oMultiblokk'
   usage:
   - '&a&oResultatet havner i utgangssporet på ovnen'
 LAMINGTON:
-  name: '&rLamington'
+  name: 'Lamington'
   stats:
   - '&7&oGjenoppretter &b&o9.0 &7&osult'
   type:
   - '&7&oMat'
 LAPIS_ESSENCE:
   description:
-  - '&7Lapis'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Lapis)'
   type:
   - '&7&oMagisk'
 LAPIS_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rLapisplante'
+  name: 'Lapisplante'
   type:
   - '&7&oMagisk'
 LASAGNA:
-  name: '&rLasagne'
+  name: 'Lasagne'
   stats:
   - '&7&oGjenoppretter &b&o8.5 &7&osult'
   type:
   - '&7&oMat'
 LEAD_ESSENCE:
   description:
-  - '&7Bly'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Bly)'
   type:
   - '&7&oMagisk'
 LEAD_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rBlyplante'
+  name: 'Blyplante'
   type:
   - '&7&oMagisk'
 LEAFY_CHICKEN_SANDWICH:
-  name: '&rKyllingsmørbrød med salat'
+  name: 'Kyllingsmørbrød med salat'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 LEAFY_FISH_SANDWICH:
-  name: '&rFiskesmørbrød med salat'
+  name: 'Fiskesmørbrød med salat'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
@@ -946,29 +934,29 @@ LEMON:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&eSitron'
+  name: 'Sitron'
   type:
   - '&7&oMat'
 LEMONADE:
-  name: '&eLimonade'
+  name: 'Limonade'
   stats:
   - '&7&oGjenoppretter &b&o4.0 &7&osult'
   type:
   - '&7&oMat'
 LEMON_ICED_TEA:
-  name: '&eSitroniste'
+  name: 'Sitroniste'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 LEMON_JUICE:
-  name: '&eSitronjuice'
+  name: 'Sitronjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 LEMON_PIE:
-  name: '&eSitronpai'
+  name: 'Sitronpai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
@@ -977,38 +965,38 @@ LEMON_SAPLING:
   description:
   - '&7Plant på jord for å dyrke et frukttre.'
   - '&7Slå på fruktblokkene den bærer for å høste.'
-  name: '&eSitronspire'
+  name: 'Sitronspire'
   type:
   - '&7&oKomponent'
 LETTUCE:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&2Salat'
+  name: 'Salat'
   type:
   - '&7&oMat'
 LETTUCE_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&2Salatplante'
+  name: 'Salatplante'
   type:
   - '&7&oKomponent'
 LIME:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&aLime'
+  name: 'Lime'
   type:
   - '&7&oMat'
 LIME_JUICE:
-  name: '&aLimejuice'
+  name: 'Limejuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 LIME_PIE:
-  name: '&aLimepai'
+  name: 'Limepai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
@@ -1017,70 +1005,69 @@ LIME_SAPLING:
   description:
   - '&7Plant på jord for å dyrke et frukttre.'
   - '&7Slå på fruktblokkene den bærer for å høste.'
-  name: '&aLimespire'
+  name: 'Limespire'
   type:
   - '&7&oKomponent'
 LIME_SMOOTHIE:
-  name: '&aLimesmoothie'
+  name: 'Limesmoothie'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
   - '&7&oMat'
 MAYO:
-  name: '&rMajones'
+  name: 'Majones'
   type:
   - '&7&oKomponent'
 MOLASSES:
-  name: '&8Melasse'
+  name: 'Melasse'
   type:
   - '&7&oKomponent'
 MUSTARD:
-  name: '&eSennep'
+  name: 'Sennep'
   type:
   - '&7&oKomponent'
 MUSTARD_SEED:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&eSennepsfrø'
+  name: 'Sennepsfrø'
   type:
   - '&7&oMat'
 MUSTARD_SEED_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&eSennepsfrøplante'
+  name: 'Sennepsfrøplante'
   type:
   - '&7&oKomponent'
 NETHERITE_ESSENCE:
   description:
-  - '&7Netherite'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Netherite)'
   type:
   - '&7&oMagisk'
 NETHERITE_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rNetheriteplante'
+  name: 'Netheriteplante'
   type:
   - '&7&oMagisk'
 OAK_APPLE:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&cEikeeple'
+  name: 'Eikeeple'
   type:
   - '&7&oMat'
 OAK_APPLE_JUICE:
-  name: '&cEikeeplejuice'
+  name: 'Eikeeplejuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 OAK_APPLE_PIE:
-  name: '&cEikeeplepai'
+  name: 'Eikeeplepai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
@@ -1089,52 +1076,51 @@ OAK_APPLE_SAPLING:
   description:
   - '&7Plant på jord for å dyrke et frukttre.'
   - '&7Slå på fruktblokkene den bærer for å høste.'
-  name: '&cEikeeplespire'
+  name: 'Eikeeplespire'
   type:
   - '&7&oKomponent'
 OBSIDIAN_ESSENCE:
   description:
-  - '&7Obsidian'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Obsidian)'
   type:
   - '&7&oMagisk'
 OBSIDIAN_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rObsidianplante'
+  name: 'Obsidianplante'
   type:
   - '&7&oMagisk'
 ONION:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&cLøk'
+  name: 'Løk'
   type:
   - '&7&oMat'
 ONION_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&cLøkplante'
+  name: 'Løkplante'
   type:
   - '&7&oKomponent'
 ORANGE:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&6Appelsin'
+  name: 'Appelsin'
   type:
   - '&7&oMat'
 ORANGE_JUICE:
-  name: '&6Appelsinjuice'
+  name: 'Appelsinjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 ORANGE_PIE:
-  name: '&6Appelsinpai'
+  name: 'Appelsinpai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
@@ -1143,17 +1129,17 @@ ORANGE_SAPLING:
   description:
   - '&7Plant på jord for å dyrke et frukttre.'
   - '&7Slå på fruktblokkene den bærer for å høste.'
-  name: '&6Appelsinspire'
+  name: 'Appelsinspire'
   type:
   - '&7&oKomponent'
 PANCAKES:
-  name: '&rPannekaker'
+  name: 'Pannekaker'
   stats:
   - '&7&oGjenoppretter &b&o6.0 &7&osult'
   type:
   - '&7&oMat'
 PAVLOVA:
-  name: '&rPavlova'
+  name: 'Pavlova'
   stats:
   - '&7&oGjenoppretter &b&o9.0 &7&osult'
   type:
@@ -1162,23 +1148,23 @@ PEACH:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&5Fersken'
+  name: 'Fersken'
   type:
   - '&7&oMat'
 PEACH_ICED_TEA:
-  name: '&dFerskeniste'
+  name: 'Ferskeniste'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 PEACH_JUICE:
-  name: '&5Ferskenjuice'
+  name: 'Ferskenjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 PEACH_PIE:
-  name: '&5Ferskenpai'
+  name: 'Ferskenpai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
@@ -1187,24 +1173,24 @@ PEACH_SAPLING:
   description:
   - '&7Plant på jord for å dyrke et frukttre.'
   - '&7Slå på fruktblokkene den bærer for å høste.'
-  name: '&5Ferskenspire'
+  name: 'Ferskenspire'
   type:
   - '&7&oKomponent'
 PEAR:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&aPære'
+  name: 'Pære'
   type:
   - '&7&oMat'
 PEAR_JUICE:
-  name: '&aPærejuice'
+  name: 'Pærejuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 PEAR_PIE:
-  name: '&aPærepai'
+  name: 'Pærepai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
@@ -1213,11 +1199,11 @@ PEAR_SAPLING:
   description:
   - '&7Plant på jord for å dyrke et frukttre.'
   - '&7Slå på fruktblokkene den bærer for å høste.'
-  name: '&aPærespire'
+  name: 'Pærespire'
   type:
   - '&7&oKomponent'
 PINACOLADA:
-  name: '&6Pinacolada'
+  name: 'Pinacolada'
   stats:
   - '&7&oGjenoppretter &b&o7.0 &7&osult'
   type:
@@ -1226,24 +1212,24 @@ PINEAPPLE:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&6Ananas'
+  name: 'Ananas'
   type:
   - '&7&oMat'
 PINEAPPLE_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&6Ananasplante'
+  name: 'Ananasplante'
   type:
   - '&7&oKomponent'
 PINEAPPLE_JUICE:
-  name: '&6Ananasjuice'
+  name: 'Ananasjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 PINEAPPLE_SMOOTHIE:
-  name: '&6Ananassmoothie'
+  name: 'Ananassmoothie'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
@@ -1252,17 +1238,17 @@ PLUM:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&5Plomme'
+  name: 'Plomme'
   type:
   - '&7&oMat'
 PLUM_JUICE:
-  name: '&5Plommejuice'
+  name: 'Plommejuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 PLUM_PIE:
-  name: '&5Plommepai'
+  name: 'Plommepai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
@@ -1271,24 +1257,24 @@ PLUM_SAPLING:
   description:
   - '&7Plant på jord for å dyrke et frukttre.'
   - '&7Slå på fruktblokkene den bærer for å høste.'
-  name: '&5Plommespire'
+  name: 'Plommespire'
   type:
   - '&7&oKomponent'
 POMEGRANATE:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&4Granateple'
+  name: 'Granateple'
   type:
   - '&7&oMat'
 POMEGRANATE_JUICE:
-  name: '&4Granateplejuice'
+  name: 'Granateplejuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 POMEGRANATE_PIE:
-  name: '&4Granateplepai'
+  name: 'Granateplepai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
@@ -1297,253 +1283,249 @@ POMEGRANATE_SAPLING:
   description:
   - '&7Plant på jord for å dyrke et frukttre.'
   - '&7Slå på fruktblokkene den bærer for å høste.'
-  name: '&4Granateplespire'
+  name: 'Granateplespire'
   type:
   - '&7&oKomponent'
 POPCORN:
-  name: '&rPopkorn'
+  name: 'Popkorn'
   stats:
   - '&7&oGjenoppretter &b&o4.0 &7&osult'
   type:
   - '&7&oMat'
 POTATO_SALAD:
-  name: '&rPotetsalat'
+  name: 'Potetsalat'
   stats:
   - '&7&oGjenoppretter &b&o6.0 &7&osult'
   type:
   - '&7&oMat'
 PUMPKIN_BREAD:
-  name: '&rGresskarbrød'
+  name: 'Gresskarbrød'
   stats:
   - '&7&oGjenoppretter &b&o4.0 &7&osult'
   type:
   - '&7&oMat'
 PUMPKIN_CHEESECAKE:
-  name: '&6Gresskarostekake'
+  name: 'Gresskarostekake'
   stats:
   - '&7&oGjenoppretter &b&o8.5 &7&osult'
   type:
   - '&7&oMat'
 PUMPKIN_MUFFIN:
-  name: '&rGresskarmuffins'
+  name: 'Gresskarmuffins'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 QUARTZ_ESSENCE:
   description:
-  - '&7Kvarts'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Kvarts)'
   type:
   - '&7&oMagisk'
 QUARTZ_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rKvartsplante'
+  name: 'Kvartsplante'
   type:
   - '&7&oMagisk'
 RASPBERRY:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&dBringebær'
+  name: 'Bringebær'
   type:
   - '&7&oMat'
 RASPBERRY_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&dBringebærbusk'
+  name: 'Bringebærbusk'
   type:
   - '&7&oKomponent'
 RASPBERRY_ICED_TEA:
-  name: '&dBringebæriste'
+  name: 'Bringebæriste'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 RASPBERRY_JELLY_SANDWICH:
-  name: '&dBringebærgelésmørbrød'
+  name: 'Bringebærgelésmørbrød'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
   - '&7&oMat'
 RASPBERRY_JUICE:
-  name: '&dBringebærjuice'
+  name: 'Bringebærjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 RASPBERRY_PIE:
-  name: '&dBringebærpai'
+  name: 'Bringebærpai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 RASPBERRY_SMOOTHIE:
-  name: '&dBringebærsmoothie'
+  name: 'Bringebærsmoothie'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
   - '&7&oMat'
 REDSTONE_ESSENCE:
   description:
-  - '&7Redstone'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Redstone)'
   type:
   - '&7&oMagisk'
 REDSTONE_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rRedstoneplante'
+  name: 'Redstoneplante'
   type:
   - '&7&oMagisk'
 RED_BELL_PEPPER:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&cRød paprika'
+  name: 'Rød paprika'
   type:
   - '&7&oMat'
 RED_BELL_PEPPER_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&cRød paprikaplante'
+  name: 'Rød paprikaplante'
   type:
   - '&7&oKomponent'
 SALTY_POPCORN:
-  name: '&rPopkorn &7(Salt)'
+  name: 'Popkorn (Salt)'
   stats:
   - '&7&oGjenoppretter &b&o6.0 &7&osult'
   type:
   - '&7&oMat'
 SANDWICH:
-  name: '&rSmørbrød'
+  name: 'Smørbrød'
   stats:
   - '&7&oGjenoppretter &b&o9.5 &7&osult'
   type:
   - '&7&oMat'
 SHEPARDS_PIE:
-  name: '&rGjeterpai'
+  name: 'Gjeterpai'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
   - '&7&oMat'
 SILVER_ESSENCE:
   description:
-  - '&7Sølv'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Sølv)'
   type:
   - '&7&oMagisk'
 SILVER_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rSølvplante'
+  name: 'Sølvplante'
   type:
   - '&7&oMagisk'
 SLIME_ESSENCE:
   description:
-  - '&7Slim'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Slim)'
   type:
   - '&7&oMagisk'
 SLIME_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rSlimplante'
+  name: 'Slimplante'
   type:
   - '&7&oMagisk'
 STRAWBERRY:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&4Jordbær'
+  name: 'Jordbær'
   type:
   - '&7&oMat'
 STRAWBERRY_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&4Jordbærbusk'
+  name: 'Jordbærbusk'
   type:
   - '&7&oKomponent'
 STRAWBERRY_ICED_TEA:
-  name: '&4Jordbæriste'
+  name: 'Jordbæriste'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 STRAWBERRY_JELLY_SANDWICH:
-  name: '&4Jordbærgelésmørbrød'
+  name: 'Jordbærgelésmørbrød'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
   - '&7&oMat'
 STRAWBERRY_JUICE:
-  name: '&4Jordbærjuice'
+  name: 'Jordbærjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 STRAWBERRY_PIE:
-  name: '&4Jordbærpai'
+  name: 'Jordbærpai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 STRAWBERRY_SALAD:
-  name: '&cJordbærsalat'
+  name: 'Jordbærsalat'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
   - '&7&oMat'
 STRAWBERRY_SMOOTHIE:
-  name: '&4Jordbærsmoothie'
+  name: 'Jordbærsmoothie'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
   - '&7&oMat'
 STREET_TACO:
-  name: '&rGatetaco'
+  name: 'Gatetaco'
   stats:
   - '&7&oGjenoppretter &b&o9.0 &7&osult'
   type:
   - '&7&oMat'
 STUFFED_RED_BELL_PEPPER:
-  name: '&cFylt rød paprika'
+  name: 'Fylt rød paprika'
   stats:
   - '&7&oGjenoppretter &b&o7.0 &7&osult'
   type:
   - '&7&oMat'
 SWEETENED_PEAR_CHEESECAKE:
-  name: '&6Søtet pæreostekake'
+  name: 'Søtet pæreostekake'
   stats:
   - '&7&oGjenoppretter &b&o9.0 &7&osult'
   type:
   - '&7&oMat'
 SWEETENED_TEA:
-  name: '&aSøtet te'
+  name: 'Søtet te'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 SWEET_BERRY_PANCAKES:
-  name: '&rSøtbærpannekaker'
+  name: 'Søtbærpannekaker'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 SWEET_POPCORN:
-  name: '&rPopkorn &7(Søtt)'
+  name: 'Popkorn (Søtt)'
   stats:
   - '&7&oGjenoppretter &b&o6.0 &7&osult'
   type:
@@ -1552,24 +1534,24 @@ SWEET_POTATO:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&6Søtpotet'
+  name: 'Søtpotet'
   type:
   - '&7&oMat'
 SWEET_POTATO_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&6Søtpotetplante'
+  name: 'Søtpotetplante'
   type:
   - '&7&oKomponent'
 SWEET_POTATO_PIE:
-  name: '&rSøtpotetpai'
+  name: 'Søtpotetpai'
   stats:
   - '&7&oGjenoppretter &b&o6.5 &7&osult'
   type:
   - '&7&oMat'
 TACO:
-  name: '&rTaco'
+  name: 'Taco'
   stats:
   - '&7&oGjenoppretter &b&o9.0 &7&osult'
   type:
@@ -1578,56 +1560,55 @@ TEA_LEAF:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&aTeblad'
+  name: 'Teblad'
   type:
   - '&7&oMat'
 TEA_LEAF_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&aTebladplante'
+  name: 'Tebladplante'
   type:
   - '&7&oKomponent'
 THAI_TEA:
-  name: '&6Thailandsk te'
+  name: 'Thailandsk te'
   stats:
   - '&7&oGjenoppretter &b&o7.0 &7&osult'
   type:
   - '&7&oMat'
 TIN_ESSENCE:
   description:
-  - '&7Tinn'
   - '&7Lag den om til tilsvarende plante for å dyrke ressursen.'
-  name: '&rMagisk essens'
+  name: 'Magisk essens (Tinn)'
   type:
   - '&7&oMagisk'
 TIN_PLANT:
   description:
   - '&7En magisk avling. Plant på jord og la den vokse, høst den så for ressursen.'
   - '&7Høyere nivåer trenger forrige nivås plante i oppskriften.'
-  name: '&rTinnplante'
+  name: 'Tinnplante'
   type:
   - '&7&oMagisk'
 TIRAMISU:
-  name: '&rTiramisu'
+  name: 'Tiramisu'
   stats:
   - '&7&oGjenoppretter &b&o8.0 &7&osult'
   type:
   - '&7&oMat'
 TIRAMISU_WITH_BLACKBERRIES:
-  name: '&rTiramisu med bjørnebær'
+  name: 'Tiramisu med bjørnebær'
   stats:
   - '&7&oGjenoppretter &b&o9.0 &7&osult'
   type:
   - '&7&oMat'
 TIRAMISU_WITH_RASPBERRIES:
-  name: '&rTiramisu med bringebær'
+  name: 'Tiramisu med bringebær'
   stats:
   - '&7&oGjenoppretter &b&o9.0 &7&osult'
   type:
   - '&7&oMat'
 TIRAMISU_WITH_STRAWBERRIES:
-  name: '&rTiramisu med jordbær'
+  name: 'Tiramisu med jordbær'
   stats:
   - '&7&oGjenoppretter &b&o9.0 &7&osult'
   type:
@@ -1636,45 +1617,45 @@ TOMATO:
   description:
   - '&7En fersk eksotisk hagehøst.'
   - '&7Spis den rå, lag juice av den, eller kok den til en rett.'
-  name: '&4Tomat'
+  name: 'Tomat'
   type:
   - '&7&oMat'
 TOMATO_BUSH:
   description:
   - '&7Plant på jord, så modnes den sakte.'
   - '&7Høyreklikk når den er moden for å høste uten å ødelegge den.'
-  name: '&4Tomatplante'
+  name: 'Tomatplante'
   type:
   - '&7&oKomponent'
 TOMATO_JUICE:
-  name: '&4Tomatjuice'
+  name: 'Tomatjuice'
   stats:
   - '&7&oGjenoppretter &b&o3.0 &7&osult'
   type:
   - '&7&oMat'
 TOMATO_SOUP:
-  name: '&4Tomatsuppe'
+  name: 'Tomatsuppe'
   stats:
   - '&7&oGjenoppretter &b&o5.5 &7&osult'
   type:
   - '&7&oMat'
 VEGETABLE_OIL:
-  name: '&rPlanteolje'
+  name: 'Planteolje'
   type:
   - '&7&oKomponent'
 WAFFLES:
-  name: '&rVafler'
+  name: 'Vafler'
   stats:
   - '&7&oGjenoppretter &b&o6.0 &7&osult'
   type:
   - '&7&oMat'
 WINE:
-  name: '&cVin'
+  name: 'Vin'
   stats:
   - '&7&oGjenoppretter &b&o5.0 &7&osult'
   type:
   - '&7&oMat'
 YEAST:
-  name: '&rGjær'
+  name: 'Gjær'
   type:
   - '&7&oKomponent'

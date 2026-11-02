@@ -1,43 +1,42 @@
 ALUMINUM_ESSENCE:
   description:
-  - '&7Alumínio'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Alumínio)'
   type:
   - '&7&oMágico'
 ALUMINUM_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Alumínio'
+  name: 'Planta de Alumínio'
   type:
   - '&7&oMágico'
 APPLE_PEAR_CAKE:
-  name: '&cBolo de Maçã e Pera'
+  name: 'Bolo de Maçã e Pera'
   stats:
   - '&7&oRestaura &b&o9.0 &7&ode Fome'
   type:
   - '&7&oComida'
 BACON:
-  name: '&rBacon'
+  name: 'Bacon'
   stats:
   - '&7&oRestaura &b&o1.5 &7&ode Fome'
   type:
   - '&7&oComida'
 BACON_BURGER:
-  name: '&rHambúrguer de Bacon'
+  name: 'Hambúrguer de Bacon'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
   - '&7&oComida'
 BACON_CHEESEBURGER:
-  name: '&rHambúrguer com Queijo e Bacon'
+  name: 'Hambúrguer com Queijo e Bacon'
   stats:
   - '&7&oRestaura &b&o8.5 &7&ode Fome'
   type:
   - '&7&oComida'
 BACON_SANDWICH:
-  name: '&rSandes de Bacon'
+  name: 'Sandes de Bacon'
   stats:
   - '&7&oRestaura &b&o9.5 &7&ode Fome'
   type:
@@ -45,13 +44,13 @@ BACON_SANDWICH:
 BACON_WRAPPED_CHEESE_FILLED_HOT_DOG:
   description:
   - '&7&o"Quando eu cozinho" - @Eyamaz'
-  name: '&rCachorro-quente Recheado com Queijo e Envolto em Bacon'
+  name: 'Cachorro-quente Recheado com Queijo e Envolto em Bacon'
   stats:
   - '&7&oRestaura &b&o8.5 &7&ode Fome'
   type:
   - '&7&oComida'
 BAGEL:
-  name: '&rBagel'
+  name: 'Bagel'
   stats:
   - '&7&oRestaura &b&o2.0 &7&ode Fome'
   type:
@@ -59,7 +58,7 @@ BAGEL:
 BBQ_BACON_WRAPPED_HOT_DOG:
   description:
   - '&7&o"queres falar de cachorros-quentes?" - @Pahimar'
-  name: '&rCachorro-quente BBQ Envolto em Bacon'
+  name: 'Cachorro-quente BBQ Envolto em Bacon'
   stats:
   - '&7&oRestaura &b&o8.5 &7&ode Fome'
   type:
@@ -67,23 +66,23 @@ BBQ_BACON_WRAPPED_HOT_DOG:
 BBQ_DOUBLE_BACON_WRAPPED_HOT_DOG_IN_A_TORTILLA_WITH_CHEESE:
   description:
   - '&7&o"Quando eu cozinho" - @Eyamaz'
-  name: '&rCachorro-quente BBQ Envolto em Bacon Duplo numa Tortilha com Queijo'
+  name: 'Cachorro-quente BBQ Envolto em Bacon Duplo numa Tortilha com Queijo'
   stats:
   - '&7&oRestaura &b&o10.0 &7&ode Fome'
   type:
   - '&7&oComida'
 BBQ_SAUCE:
-  name: '&cMolho BBQ'
+  name: 'Molho BBQ'
   type:
   - '&7&oComponente'
 BISCUIT:
-  name: '&6Pãozinho'
+  name: 'Pãozinho'
   stats:
   - '&7&oRestaura &b&o2.0 &7&ode Fome'
   type:
   - '&7&oComida'
 BISCUITS_GRAVY:
-  name: '&rPãezinhos com Molho Rústico'
+  name: 'Pãezinhos com Molho Rústico'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
@@ -92,42 +91,42 @@ BLACKBERRY:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&8Amora'
+  name: 'Amora'
   type:
   - '&7&oComida'
 BLACKBERRY_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&8Arbusto de Amora'
+  name: 'Arbusto de Amora'
   type:
   - '&7&oComponente'
 BLACKBERRY_COBBLER:
-  name: '&8Crumble de Amora'
+  name: 'Crumble de Amora'
   stats:
   - '&7&oRestaura &b&o6.0 &7&ode Fome'
   type:
   - '&7&oComida'
 BLACKBERRY_JELLY_SANDWICH:
-  name: '&8Sandes de Geleia de Amora'
+  name: 'Sandes de Geleia de Amora'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
   - '&7&oComida'
 BLACKBERRY_JUICE:
-  name: '&8Sumo de Amora'
+  name: 'Sumo de Amora'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 BLACKBERRY_PIE:
-  name: '&8Tarte de Amora'
+  name: 'Tarte de Amora'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 BLACKBERRY_SMOOTHIE:
-  name: '&8Batido de Amora'
+  name: 'Batido de Amora'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
@@ -136,18 +135,18 @@ BLACK_PEPPER:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&8Pimenta-preta'
+  name: 'Pimenta-preta'
   type:
   - '&7&oComida'
 BLACK_PEPPER_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&8Planta de Pimenta-preta'
+  name: 'Planta de Pimenta-preta'
   type:
   - '&7&oComponente'
 BLT:
-  name: '&rSandes BLT'
+  name: 'Sandes BLT'
   stats:
   - '&7&oRestaura &b&o9.0 &7&ode Fome'
   type:
@@ -156,70 +155,70 @@ BLUEBERRY:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&9Mirtilo'
+  name: 'Mirtilo'
   type:
   - '&7&oComida'
 BLUEBERRY_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&9Arbusto de Mirtilo'
+  name: 'Arbusto de Mirtilo'
   type:
   - '&7&oComponente'
 BLUEBERRY_CHEESECAKE:
-  name: '&9Tarte de Queijo com Mirtilo'
+  name: 'Tarte de Queijo com Mirtilo'
   stats:
   - '&7&oRestaura &b&o8.5 &7&ode Fome'
   type:
   - '&7&oComida'
 BLUEBERRY_JELLY_SANDWICH:
-  name: '&9Sandes de Geleia de Mirtilo'
+  name: 'Sandes de Geleia de Mirtilo'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
   - '&7&oComida'
 BLUEBERRY_JUICE:
-  name: '&9Sumo de Mirtilo'
+  name: 'Sumo de Mirtilo'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 BLUEBERRY_MUFFIN:
-  name: '&rQueque de Mirtilo'
+  name: 'Queque de Mirtilo'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 BLUEBERRY_PANCAKES:
-  name: '&rPanquecas de Mirtilo'
+  name: 'Panquecas de Mirtilo'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 BLUEBERRY_PIE:
-  name: '&9Tarte de Mirtilo'
+  name: 'Tarte de Mirtilo'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 BLUEBERRY_SMOOTHIE:
-  name: '&9Batido de Mirtilo'
+  name: 'Batido de Mirtilo'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
   - '&7&oComida'
 BOSTON_CREAM_PIE:
-  name: '&rBolo de Creme de Boston'
+  name: 'Bolo de Creme de Boston'
   stats:
   - '&7&oRestaura &b&o4.5 &7&ode Fome'
   type:
   - '&7&oComida'
 BROWN_SUGAR:
-  name: '&rAçúcar Mascavado'
+  name: 'Açúcar Mascavado'
   type:
   - '&7&oComponente'
 BURRITO:
-  name: '&rBurrito'
+  name: 'Burrito'
   stats:
   - '&7&oRestaura &b&o9.0 &7&ode Fome'
   type:
@@ -228,30 +227,30 @@ CABBAGE:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&2Couve'
+  name: 'Couve'
   type:
   - '&7&oComida'
 CABBAGE_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&2Planta de Couve'
+  name: 'Planta de Couve'
   type:
   - '&7&oComponente'
 CARROT_CAKE:
-  name: '&rBolo de Cenoura'
+  name: 'Bolo de Cenoura'
   stats:
   - '&7&oRestaura &b&o6.0 &7&ode Fome'
   type:
   - '&7&oComida'
 CHEESEBURGER:
-  name: '&rHambúrguer com Queijo'
+  name: 'Hambúrguer com Queijo'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 CHEESECAKE:
-  name: '&rTarte de Queijo'
+  name: 'Tarte de Queijo'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
@@ -260,29 +259,29 @@ CHERRY:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&cCereja'
+  name: 'Cereja'
   type:
   - '&7&oComida'
 CHERRY_CHEESECAKE:
-  name: '&cTarte de Queijo com Cereja'
+  name: 'Tarte de Queijo com Cereja'
   stats:
   - '&7&oRestaura &b&o8.5 &7&ode Fome'
   type:
   - '&7&oComida'
 CHERRY_ICED_TEA:
-  name: '&cChá Gelado de Cereja'
+  name: 'Chá Gelado de Cereja'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 CHERRY_JUICE:
-  name: '&cSumo de Cereja'
+  name: 'Sumo de Cereja'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 CHERRY_PIE:
-  name: '&cTarte de Cereja'
+  name: 'Tarte de Cereja'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
@@ -291,71 +290,71 @@ CHERRY_SAPLING:
   description:
   - '&7Planta em terra para cultivar uma árvore de fruto.'
   - '&7Bate nos blocos de fruta que ela dá para colher.'
-  name: '&cRebento de Cereja'
+  name: 'Rebento de Cereja'
   type:
   - '&7&oComponente'
 CHICKEN_BURGER:
-  name: '&rHambúrguer de Frango'
+  name: 'Hambúrguer de Frango'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
   - '&7&oComida'
 CHICKEN_BURRITO:
-  name: '&rBurrito de Frango'
+  name: 'Burrito de Frango'
   stats:
   - '&7&oRestaura &b&o9.0 &7&ode Fome'
   type:
   - '&7&oComida'
 CHICKEN_CHEESEBURGER:
-  name: '&rHambúrguer de Frango com Queijo'
+  name: 'Hambúrguer de Frango com Queijo'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 CHICKEN_CURRY:
-  name: '&rCaril de Frango'
+  name: 'Caril de Frango'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
   - '&7&oComida'
 CHICKEN_POT_PIE:
-  name: '&rEmpadão de Frango'
+  name: 'Empadão de Frango'
   stats:
   - '&7&oRestaura &b&o8.5 &7&ode Fome'
   type:
   - '&7&oComida'
 CHICKEN_SANDWICH:
-  name: '&rSandes de Frango'
+  name: 'Sandes de Frango'
   stats:
   - '&7&oRestaura &b&o5.5 &7&ode Fome'
   type:
   - '&7&oComida'
 CHOCOLATE_BAR:
-  name: '&rBarra de Chocolate'
+  name: 'Barra de Chocolate'
   stats:
   - '&7&oRestaura &b&o1.5 &7&ode Fome'
   type:
   - '&7&oComida'
 CHOCOLATE_CAKE:
-  name: '&rBolo de Chocolate'
+  name: 'Bolo de Chocolate'
   stats:
   - '&7&oRestaura &b&o8.5 &7&ode Fome'
   type:
   - '&7&oComida'
 CHOCOLATE_CHIP_MUFFIN:
-  name: '&rQueque de Pepitas de Chocolate'
+  name: 'Queque de Pepitas de Chocolate'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 CHOCOLATE_PEAR_CAKE:
-  name: '&rBolo de Pera com Chocolate'
+  name: 'Bolo de Pera com Chocolate'
   stats:
   - '&7&oRestaura &b&o9.5 &7&ode Fome'
   type:
   - '&7&oComida'
 CHOCOLATE_STRAWBERRY:
-  name: '&cMorango com Chocolate'
+  name: 'Morango com Chocolate'
   stats:
   - '&7&oRestaura &b&o2.5 &7&ode Fome'
   type:
@@ -364,51 +363,50 @@ CILANTRO:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&aCoentro'
+  name: 'Coentro'
   type:
   - '&7&oComida'
 CILANTRO_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&aPlanta de Coentro'
+  name: 'Planta de Coentro'
   type:
   - '&7&oComponente'
 CLUB_SANDWICH:
-  name: '&rSandes Club'
+  name: 'Sandes Club'
   stats:
   - '&7&oRestaura &b&o9.5 &7&ode Fome'
   type:
   - '&7&oComida'
 COAL_ESSENCE:
   description:
-  - '&7Carvão'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Carvão)'
   type:
   - '&7&oMágico'
 COAL_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Carvão'
+  name: 'Planta de Carvão'
   type:
   - '&7&oMágico'
 COCONUT:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&6Coco'
+  name: 'Coco'
   type:
   - '&7&oComida'
 COCONUT_CHICKEN_CURRY:
-  name: '&rCaril de Frango com Coco'
+  name: 'Caril de Frango com Coco'
   stats:
   - '&7&oRestaura &b&o9.5 &7&ode Fome'
   type:
   - '&7&oComida'
 COCONUT_MILK:
-  name: '&6Leite de Coco'
+  name: 'Leite de Coco'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
@@ -417,85 +415,84 @@ COCONUT_SAPLING:
   description:
   - '&7Planta em terra para cultivar uma árvore de fruto.'
   - '&7Bate nos blocos de fruta que ela dá para colher.'
-  name: '&6Rebento de Coco'
+  name: 'Rebento de Coco'
   type:
   - '&7&oComponente'
 COPPER_ESSENCE:
   description:
-  - '&7Cobre'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Cobre)'
   type:
   - '&7&oMágico'
 COPPER_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Cobre'
+  name: 'Planta de Cobre'
   type:
   - '&7&oMágico'
 CORN:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&6Milho'
+  name: 'Milho'
   type:
   - '&7&oComida'
 CORNMEAL:
-  name: '&rFarinha de Milho'
+  name: 'Farinha de Milho'
   type:
   - '&7&oComponente'
 CORN_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&6Planta de Milho'
+  name: 'Planta de Milho'
   type:
   - '&7&oComponente'
 CORN_ON_THE_COB:
-  name: '&6Espiga de Milho'
+  name: 'Espiga de Milho'
   stats:
   - '&7&oRestaura &b&o4.5 &7&ode Fome'
   type:
   - '&7&oComida'
 COUNTRY_GRAVY:
-  name: '&rMolho Rústico'
+  name: 'Molho Rústico'
   type:
   - '&7&oComponente'
 COWBERRY:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&cAirela'
+  name: 'Airela'
   type:
   - '&7&oComida'
 COWBERRY_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&cArbusto de Airela'
+  name: 'Arbusto de Airela'
   type:
   - '&7&oComponente'
 COWBERRY_JELLY_SANDWICH:
-  name: '&cSandes de Geleia de Airela'
+  name: 'Sandes de Geleia de Airela'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
   - '&7&oComida'
 COWBERRY_JUICE:
-  name: '&cSumo de Airela'
+  name: 'Sumo de Airela'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 COWBERRY_PIE:
-  name: '&cTarte de Airela'
+  name: 'Tarte de Airela'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 COWBERRY_SMOOTHIE:
-  name: '&cBatido de Airela'
+  name: 'Batido de Airela'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
@@ -504,48 +501,48 @@ CRANBERRY:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&cArando'
+  name: 'Arando'
   type:
   - '&7&oComida'
 CRANBERRY_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&cArbusto de Arando'
+  name: 'Arbusto de Arando'
   type:
   - '&7&oComponente'
 CRANBERRY_JELLY_SANDWICH:
-  name: '&cSandes de Geleia de Arando'
+  name: 'Sandes de Geleia de Arando'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
   - '&7&oComida'
 CRANBERRY_JUICE:
-  name: '&cSumo de Arando'
+  name: 'Sumo de Arando'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 CRANBERRY_PIE:
-  name: '&cTarte de Arando'
+  name: 'Tarte de Arando'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 CRANBERRY_SMOOTHIE:
-  name: '&cBatido de Arando'
+  name: 'Batido de Arando'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
   - '&7&oComida'
 CREAMED_CORN:
-  name: '&rMilho com Natas'
+  name: 'Milho com Natas'
   stats:
   - '&7&oRestaura &b&o4.0 &7&ode Fome'
   type:
   - '&7&oComida'
 CREAM_COOKIE:
-  name: '&rBolacha de Creme'
+  name: 'Bolacha de Creme'
   stats:
   - '&7&oRestaura &b&o6.0 &7&ode Fome'
   type:
@@ -553,7 +550,7 @@ CREAM_COOKIE:
 CROOK:
   description:
   - '&7Uma enxada de madeira usada para colher plantas do jardim.'
-  name: '&rCajado'
+  name: 'Cajado'
   stats:
   - '&7+ &b25% &7Taxa de Queda de Rebentos'
   type:
@@ -562,65 +559,63 @@ CURRY_LEAF:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&2Folha de Caril'
+  name: 'Folha de Caril'
   type:
   - '&7&oComida'
 CURRY_LEAF_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&2Planta de Folha de Caril'
+  name: 'Planta de Folha de Caril'
   type:
   - '&7&oComponente'
 DELUXE_CHEESEBURGER:
-  name: '&rHambúrguer com Queijo de Luxo'
+  name: 'Hambúrguer com Queijo de Luxo'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
   - '&7&oComida'
 DIAMOND_ESSENCE:
   description:
-  - '&7Diamante'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Diamante)'
   type:
   - '&7&oMágico'
 DIAMOND_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Diamante'
+  name: 'Planta de Diamante'
   type:
   - '&7&oMágico'
 DIRT_ESSENCE:
   description:
-  - '&7Terra'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Terra)'
   type:
   - '&7&oMágico'
 DIRT_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Terra'
+  name: 'Planta de Terra'
   type:
   - '&7&oMágico'
 DRAGON_FRUIT:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&dFruta do Dragão'
+  name: 'Fruta do Dragão'
   type:
   - '&7&oComida'
 DRAGON_FRUIT_JUICE:
-  name: '&dSumo de Fruta do Dragão'
+  name: 'Sumo de Fruta do Dragão'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 DRAGON_FRUIT_PIE:
-  name: '&dTarte de Fruta do Dragão'
+  name: 'Tarte de Fruta do Dragão'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
@@ -629,11 +624,11 @@ DRAGON_FRUIT_SAPLING:
   description:
   - '&7Planta em terra para cultivar uma árvore de fruto.'
   - '&7Bate nos blocos de fruta que ela dá para colher.'
-  name: '&dRebento de Fruta do Dragão'
+  name: 'Rebento de Fruta do Dragão'
   type:
   - '&7&oComponente'
 EGG_SALAD:
-  name: '&rSalada de Ovo'
+  name: 'Salada de Ovo'
   stats:
   - '&7&oRestaura &b&o6.0 &7&ode Fome'
   type:
@@ -642,82 +637,80 @@ ELDERBERRY:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&cBaga de Sabugueiro'
+  name: 'Baga de Sabugueiro'
   type:
   - '&7&oComida'
 ELDERBERRY_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&cArbusto de Sabugueiro'
+  name: 'Arbusto de Sabugueiro'
   type:
   - '&7&oComponente'
 ELDERBERRY_JELLY_SANDWICH:
-  name: '&cSandes de Geleia de Sabugueiro'
+  name: 'Sandes de Geleia de Sabugueiro'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
   - '&7&oComida'
 ELDERBERRY_JUICE:
-  name: '&cSumo de Sabugueiro'
+  name: 'Sumo de Sabugueiro'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 ELDERBERRY_PIE:
-  name: '&cTarte de Sabugueiro'
+  name: 'Tarte de Sabugueiro'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 ELDERBERRY_SMOOTHIE:
-  name: '&cBatido de Sabugueiro'
+  name: 'Batido de Sabugueiro'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
   - '&7&oComida'
 EMERALD_ESSENCE:
   description:
-  - '&7Esmeralda'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Esmeralda)'
   type:
   - '&7&oMágico'
 EMERALD_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Esmeralda'
+  name: 'Planta de Esmeralda'
   type:
   - '&7&oMágico'
 ENDER_ESSENCE:
   description:
-  - '&7Ender'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Ender)'
   type:
   - '&7&oMágico'
 ENDER_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Ender'
+  name: 'Planta de Ender'
   type:
   - '&7&oMágico'
 FISH_SANDWICH:
-  name: '&rSandes de Peixe'
+  name: 'Sandes de Peixe'
   stats:
   - '&7&oRestaura &b&o5.5 &7&ode Fome'
   type:
   - '&7&oComida'
 FISH_TACO:
-  name: '&rTaco de Peixe'
+  name: 'Taco de Peixe'
   stats:
   - '&7&oRestaura &b&o9.0 &7&ode Fome'
   type:
   - '&7&oComida'
 FRIES:
-  name: '&rBatatas Fritas'
+  name: 'Batatas Fritas'
   stats:
   - '&7&oRestaura &b&o6.0 &7&ode Fome'
   type:
@@ -726,11 +719,11 @@ GARLIC:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&rAlho'
+  name: 'Alho'
   type:
   - '&7&oComida'
 GARLIC_BREAD:
-  name: '&rPão de Alho'
+  name: 'Pão de Alho'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
@@ -739,83 +732,81 @@ GARLIC_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&rPlanta de Alho'
+  name: 'Planta de Alho'
   type:
   - '&7&oComponente'
 GARLIC_CHEESE_BREAD:
-  name: '&rPão de Alho com Queijo'
+  name: 'Pão de Alho com Queijo'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 GLOWSTONE_ESSENCE:
   description:
-  - '&7Pedra Luminosa'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Pedra Luminosa)'
   type:
   - '&7&oMágico'
 GLOWSTONE_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Pedra Luminosa'
+  name: 'Planta de Pedra Luminosa'
   type:
   - '&7&oMágico'
 GOLD_ESSENCE:
   description:
-  - '&7Ouro'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Ouro)'
   type:
   - '&7&oMágico'
 GOLD_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Ouro'
+  name: 'Planta de Ouro'
   type:
   - '&7&oMágico'
 GRAPE:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&cUva'
+  name: 'Uva'
   type:
   - '&7&oComida'
 GRAPE_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&cArbusto de Uva'
+  name: 'Arbusto de Uva'
   type:
   - '&7&oComponente'
 GRAPE_JELLY_SANDWICH:
-  name: '&cSandes de Geleia de Uva'
+  name: 'Sandes de Geleia de Uva'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
   - '&7&oComida'
 GRAPE_JUICE:
-  name: '&cSumo de Uva'
+  name: 'Sumo de Uva'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 GRAPE_PIE:
-  name: '&cTarte de Uva'
+  name: 'Tarte de Uva'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 GRAPE_SALAD:
-  name: '&cSalada de Uva'
+  name: 'Salada de Uva'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
   - '&7&oComida'
 GRAPE_SMOOTHIE:
-  name: '&cBatido de Uva'
+  name: 'Batido de Uva'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
@@ -823,61 +814,60 @@ GRAPE_SMOOTHIE:
 GRASS_SEEDS:
   description:
   - '&7Uma fonte renovável de erva alta - corta-a para obter rebentos e sementes de arbustos.'
-  name: '&rSementes de Erva'
+  name: 'Sementes de Erva'
   type:
   - '&7&oAcessório'
   usage:
   - '&7&oPode ser plantada em terra'
 GRILLED_SANDWICH:
-  name: '&rSandes Grelhada'
+  name: 'Sandes Grelhada'
   stats:
   - '&7&oRestaura &b&o5.5 &7&ode Fome'
   type:
   - '&7&oComida'
 HAMBURGER:
-  name: '&rHambúrguer'
+  name: 'Hambúrguer'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
   - '&7&oComida'
 HOT_CHOCOLATE:
-  name: '&6Chocolate Quente'
+  name: 'Chocolate Quente'
   stats:
   - '&7&oRestaura &b&o4.0 &7&ode Fome'
   type:
   - '&7&oComida'
 HOT_DOG:
-  name: '&rCachorro-quente'
+  name: 'Cachorro-quente'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
   - '&7&oComida'
 ICE_CREAM:
-  name: '&rGelado'
+  name: 'Gelado'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
   - '&7&oComida'
 ICE_CUBE:
-  name: '&bCubo de Gelo'
+  name: 'Cubo de Gelo'
   type:
   - '&7&oComponente'
 IRON_ESSENCE:
   description:
-  - '&7Ferro'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Ferro)'
   type:
   - '&7&oMágico'
 IRON_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Ferro'
+  name: 'Planta de Ferro'
   type:
   - '&7&oMágico'
 JAMMY_DODGER:
-  name: '&cBolacha de Doce'
+  name: 'Bolacha de Doce'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
@@ -885,59 +875,57 @@ JAMMY_DODGER:
 KITCHEN:
   description:
   - '&a&oPodes fazer aqui montes de petiscos diferentes!'
-  name: '&eCozinha'
+  name: 'Cozinha'
   type:
   - '&7&oMultibloco'
   usage:
   - '&a&oO resultado vai para o espaço de saída da Fornalha'
 LAMINGTON:
-  name: '&rLamington'
+  name: 'Lamington'
   stats:
   - '&7&oRestaura &b&o9.0 &7&ode Fome'
   type:
   - '&7&oComida'
 LAPIS_ESSENCE:
   description:
-  - '&7Lápis-lazúli'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Lápis-lazúli)'
   type:
   - '&7&oMágico'
 LAPIS_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Lápis-lazúli'
+  name: 'Planta de Lápis-lazúli'
   type:
   - '&7&oMágico'
 LASAGNA:
-  name: '&rLasanha'
+  name: 'Lasanha'
   stats:
   - '&7&oRestaura &b&o8.5 &7&ode Fome'
   type:
   - '&7&oComida'
 LEAD_ESSENCE:
   description:
-  - '&7Chumbo'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Chumbo)'
   type:
   - '&7&oMágico'
 LEAD_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Chumbo'
+  name: 'Planta de Chumbo'
   type:
   - '&7&oMágico'
 LEAFY_CHICKEN_SANDWICH:
-  name: '&rSandes de Frango com Alface'
+  name: 'Sandes de Frango com Alface'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 LEAFY_FISH_SANDWICH:
-  name: '&rSandes de Peixe com Alface'
+  name: 'Sandes de Peixe com Alface'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
@@ -946,29 +934,29 @@ LEMON:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&eLimão'
+  name: 'Limão'
   type:
   - '&7&oComida'
 LEMONADE:
-  name: '&eLimonada'
+  name: 'Limonada'
   stats:
   - '&7&oRestaura &b&o4.0 &7&ode Fome'
   type:
   - '&7&oComida'
 LEMON_ICED_TEA:
-  name: '&eChá Gelado de Limão'
+  name: 'Chá Gelado de Limão'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 LEMON_JUICE:
-  name: '&eSumo de Limão'
+  name: 'Sumo de Limão'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 LEMON_PIE:
-  name: '&eTarte de Limão'
+  name: 'Tarte de Limão'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
@@ -977,38 +965,38 @@ LEMON_SAPLING:
   description:
   - '&7Planta em terra para cultivar uma árvore de fruto.'
   - '&7Bate nos blocos de fruta que ela dá para colher.'
-  name: '&eRebento de Limão'
+  name: 'Rebento de Limão'
   type:
   - '&7&oComponente'
 LETTUCE:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&2Alface'
+  name: 'Alface'
   type:
   - '&7&oComida'
 LETTUCE_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&2Planta de Alface'
+  name: 'Planta de Alface'
   type:
   - '&7&oComponente'
 LIME:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&aLima'
+  name: 'Lima'
   type:
   - '&7&oComida'
 LIME_JUICE:
-  name: '&aSumo de Lima'
+  name: 'Sumo de Lima'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 LIME_PIE:
-  name: '&aTarte de Lima'
+  name: 'Tarte de Lima'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
@@ -1017,70 +1005,69 @@ LIME_SAPLING:
   description:
   - '&7Planta em terra para cultivar uma árvore de fruto.'
   - '&7Bate nos blocos de fruta que ela dá para colher.'
-  name: '&aRebento de Lima'
+  name: 'Rebento de Lima'
   type:
   - '&7&oComponente'
 LIME_SMOOTHIE:
-  name: '&aBatido de Lima'
+  name: 'Batido de Lima'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
   - '&7&oComida'
 MAYO:
-  name: '&rMaionese'
+  name: 'Maionese'
   type:
   - '&7&oComponente'
 MOLASSES:
-  name: '&8Melaço'
+  name: 'Melaço'
   type:
   - '&7&oComponente'
 MUSTARD:
-  name: '&eMostarda'
+  name: 'Mostarda'
   type:
   - '&7&oComponente'
 MUSTARD_SEED:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&eSemente de Mostarda'
+  name: 'Semente de Mostarda'
   type:
   - '&7&oComida'
 MUSTARD_SEED_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&ePlanta de Semente de Mostarda'
+  name: 'Planta de Semente de Mostarda'
   type:
   - '&7&oComponente'
 NETHERITE_ESSENCE:
   description:
-  - '&7Netherite'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Netherite)'
   type:
   - '&7&oMágico'
 NETHERITE_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Netherite'
+  name: 'Planta de Netherite'
   type:
   - '&7&oMágico'
 OAK_APPLE:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&cMaçã de Carvalho'
+  name: 'Maçã de Carvalho'
   type:
   - '&7&oComida'
 OAK_APPLE_JUICE:
-  name: '&cSumo de Maçã de Carvalho'
+  name: 'Sumo de Maçã de Carvalho'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 OAK_APPLE_PIE:
-  name: '&cTarte de Maçã de Carvalho'
+  name: 'Tarte de Maçã de Carvalho'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
@@ -1089,52 +1076,51 @@ OAK_APPLE_SAPLING:
   description:
   - '&7Planta em terra para cultivar uma árvore de fruto.'
   - '&7Bate nos blocos de fruta que ela dá para colher.'
-  name: '&cRebento de Maçã de Carvalho'
+  name: 'Rebento de Maçã de Carvalho'
   type:
   - '&7&oComponente'
 OBSIDIAN_ESSENCE:
   description:
-  - '&7Obsidiana'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Obsidiana)'
   type:
   - '&7&oMágico'
 OBSIDIAN_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Obsidiana'
+  name: 'Planta de Obsidiana'
   type:
   - '&7&oMágico'
 ONION:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&cCebola'
+  name: 'Cebola'
   type:
   - '&7&oComida'
 ONION_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&cPlanta de Cebola'
+  name: 'Planta de Cebola'
   type:
   - '&7&oComponente'
 ORANGE:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&6Laranja'
+  name: 'Laranja'
   type:
   - '&7&oComida'
 ORANGE_JUICE:
-  name: '&6Sumo de Laranja'
+  name: 'Sumo de Laranja'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 ORANGE_PIE:
-  name: '&6Tarte de Laranja'
+  name: 'Tarte de Laranja'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
@@ -1143,17 +1129,17 @@ ORANGE_SAPLING:
   description:
   - '&7Planta em terra para cultivar uma árvore de fruto.'
   - '&7Bate nos blocos de fruta que ela dá para colher.'
-  name: '&6Rebento de Laranja'
+  name: 'Rebento de Laranja'
   type:
   - '&7&oComponente'
 PANCAKES:
-  name: '&rPanquecas'
+  name: 'Panquecas'
   stats:
   - '&7&oRestaura &b&o6.0 &7&ode Fome'
   type:
   - '&7&oComida'
 PAVLOVA:
-  name: '&rPavlova'
+  name: 'Pavlova'
   stats:
   - '&7&oRestaura &b&o9.0 &7&ode Fome'
   type:
@@ -1162,23 +1148,23 @@ PEACH:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&5Pêssego'
+  name: 'Pêssego'
   type:
   - '&7&oComida'
 PEACH_ICED_TEA:
-  name: '&dChá Gelado de Pêssego'
+  name: 'Chá Gelado de Pêssego'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 PEACH_JUICE:
-  name: '&5Sumo de Pêssego'
+  name: 'Sumo de Pêssego'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 PEACH_PIE:
-  name: '&5Tarte de Pêssego'
+  name: 'Tarte de Pêssego'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
@@ -1187,24 +1173,24 @@ PEACH_SAPLING:
   description:
   - '&7Planta em terra para cultivar uma árvore de fruto.'
   - '&7Bate nos blocos de fruta que ela dá para colher.'
-  name: '&5Rebento de Pêssego'
+  name: 'Rebento de Pêssego'
   type:
   - '&7&oComponente'
 PEAR:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&aPera'
+  name: 'Pera'
   type:
   - '&7&oComida'
 PEAR_JUICE:
-  name: '&aSumo de Pera'
+  name: 'Sumo de Pera'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 PEAR_PIE:
-  name: '&aTarte de Pera'
+  name: 'Tarte de Pera'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
@@ -1213,11 +1199,11 @@ PEAR_SAPLING:
   description:
   - '&7Planta em terra para cultivar uma árvore de fruto.'
   - '&7Bate nos blocos de fruta que ela dá para colher.'
-  name: '&aRebento de Pera'
+  name: 'Rebento de Pera'
   type:
   - '&7&oComponente'
 PINACOLADA:
-  name: '&6Pinacolada'
+  name: 'Pinacolada'
   stats:
   - '&7&oRestaura &b&o7.0 &7&ode Fome'
   type:
@@ -1226,24 +1212,24 @@ PINEAPPLE:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&6Ananás'
+  name: 'Ananás'
   type:
   - '&7&oComida'
 PINEAPPLE_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&6Planta de Ananás'
+  name: 'Planta de Ananás'
   type:
   - '&7&oComponente'
 PINEAPPLE_JUICE:
-  name: '&6Sumo de Ananás'
+  name: 'Sumo de Ananás'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 PINEAPPLE_SMOOTHIE:
-  name: '&6Batido de Ananás'
+  name: 'Batido de Ananás'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
@@ -1252,17 +1238,17 @@ PLUM:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&5Ameixa'
+  name: 'Ameixa'
   type:
   - '&7&oComida'
 PLUM_JUICE:
-  name: '&5Sumo de Ameixa'
+  name: 'Sumo de Ameixa'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 PLUM_PIE:
-  name: '&5Tarte de Ameixa'
+  name: 'Tarte de Ameixa'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
@@ -1271,24 +1257,24 @@ PLUM_SAPLING:
   description:
   - '&7Planta em terra para cultivar uma árvore de fruto.'
   - '&7Bate nos blocos de fruta que ela dá para colher.'
-  name: '&5Rebento de Ameixa'
+  name: 'Rebento de Ameixa'
   type:
   - '&7&oComponente'
 POMEGRANATE:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&4Romã'
+  name: 'Romã'
   type:
   - '&7&oComida'
 POMEGRANATE_JUICE:
-  name: '&4Sumo de Romã'
+  name: 'Sumo de Romã'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 POMEGRANATE_PIE:
-  name: '&4Tarte de Romã'
+  name: 'Tarte de Romã'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
@@ -1297,253 +1283,249 @@ POMEGRANATE_SAPLING:
   description:
   - '&7Planta em terra para cultivar uma árvore de fruto.'
   - '&7Bate nos blocos de fruta que ela dá para colher.'
-  name: '&4Rebento de Romã'
+  name: 'Rebento de Romã'
   type:
   - '&7&oComponente'
 POPCORN:
-  name: '&rPipocas'
+  name: 'Pipocas'
   stats:
   - '&7&oRestaura &b&o4.0 &7&ode Fome'
   type:
   - '&7&oComida'
 POTATO_SALAD:
-  name: '&rSalada de Batata'
+  name: 'Salada de Batata'
   stats:
   - '&7&oRestaura &b&o6.0 &7&ode Fome'
   type:
   - '&7&oComida'
 PUMPKIN_BREAD:
-  name: '&rPão de Abóbora'
+  name: 'Pão de Abóbora'
   stats:
   - '&7&oRestaura &b&o4.0 &7&ode Fome'
   type:
   - '&7&oComida'
 PUMPKIN_CHEESECAKE:
-  name: '&6Tarte de Queijo com Abóbora'
+  name: 'Tarte de Queijo com Abóbora'
   stats:
   - '&7&oRestaura &b&o8.5 &7&ode Fome'
   type:
   - '&7&oComida'
 PUMPKIN_MUFFIN:
-  name: '&rQueque de Abóbora'
+  name: 'Queque de Abóbora'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 QUARTZ_ESSENCE:
   description:
-  - '&7Quartzo'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Quartzo)'
   type:
   - '&7&oMágico'
 QUARTZ_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Quartzo'
+  name: 'Planta de Quartzo'
   type:
   - '&7&oMágico'
 RASPBERRY:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&dFramboesa'
+  name: 'Framboesa'
   type:
   - '&7&oComida'
 RASPBERRY_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&dArbusto de Framboesa'
+  name: 'Arbusto de Framboesa'
   type:
   - '&7&oComponente'
 RASPBERRY_ICED_TEA:
-  name: '&dChá Gelado de Framboesa'
+  name: 'Chá Gelado de Framboesa'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 RASPBERRY_JELLY_SANDWICH:
-  name: '&dSandes de Geleia de Framboesa'
+  name: 'Sandes de Geleia de Framboesa'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
   - '&7&oComida'
 RASPBERRY_JUICE:
-  name: '&dSumo de Framboesa'
+  name: 'Sumo de Framboesa'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 RASPBERRY_PIE:
-  name: '&dTarte de Framboesa'
+  name: 'Tarte de Framboesa'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 RASPBERRY_SMOOTHIE:
-  name: '&dBatido de Framboesa'
+  name: 'Batido de Framboesa'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
   - '&7&oComida'
 REDSTONE_ESSENCE:
   description:
-  - '&7Redstone'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Redstone)'
   type:
   - '&7&oMágico'
 REDSTONE_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Redstone'
+  name: 'Planta de Redstone'
   type:
   - '&7&oMágico'
 RED_BELL_PEPPER:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&cPimento Vermelho'
+  name: 'Pimento Vermelho'
   type:
   - '&7&oComida'
 RED_BELL_PEPPER_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&cPlanta de Pimento Vermelho'
+  name: 'Planta de Pimento Vermelho'
   type:
   - '&7&oComponente'
 SALTY_POPCORN:
-  name: '&rPipocas &7(Salgadas)'
+  name: 'Pipocas (Salgadas)'
   stats:
   - '&7&oRestaura &b&o6.0 &7&ode Fome'
   type:
   - '&7&oComida'
 SANDWICH:
-  name: '&rSandes'
+  name: 'Sandes'
   stats:
   - '&7&oRestaura &b&o9.5 &7&ode Fome'
   type:
   - '&7&oComida'
 SHEPARDS_PIE:
-  name: '&rEmpadão de Carne'
+  name: 'Empadão de Carne'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
   - '&7&oComida'
 SILVER_ESSENCE:
   description:
-  - '&7Prata'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Prata)'
   type:
   - '&7&oMágico'
 SILVER_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Prata'
+  name: 'Planta de Prata'
   type:
   - '&7&oMágico'
 SLIME_ESSENCE:
   description:
-  - '&7Slime'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Slime)'
   type:
   - '&7&oMágico'
 SLIME_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Slime'
+  name: 'Planta de Slime'
   type:
   - '&7&oMágico'
 STRAWBERRY:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&4Morango'
+  name: 'Morango'
   type:
   - '&7&oComida'
 STRAWBERRY_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&4Arbusto de Morango'
+  name: 'Arbusto de Morango'
   type:
   - '&7&oComponente'
 STRAWBERRY_ICED_TEA:
-  name: '&4Chá Gelado de Morango'
+  name: 'Chá Gelado de Morango'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 STRAWBERRY_JELLY_SANDWICH:
-  name: '&4Sandes de Geleia de Morango'
+  name: 'Sandes de Geleia de Morango'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
   - '&7&oComida'
 STRAWBERRY_JUICE:
-  name: '&4Sumo de Morango'
+  name: 'Sumo de Morango'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 STRAWBERRY_PIE:
-  name: '&4Tarte de Morango'
+  name: 'Tarte de Morango'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 STRAWBERRY_SALAD:
-  name: '&cSalada de Morango'
+  name: 'Salada de Morango'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
   - '&7&oComida'
 STRAWBERRY_SMOOTHIE:
-  name: '&4Batido de Morango'
+  name: 'Batido de Morango'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
   - '&7&oComida'
 STREET_TACO:
-  name: '&rTaco de Rua'
+  name: 'Taco de Rua'
   stats:
   - '&7&oRestaura &b&o9.0 &7&ode Fome'
   type:
   - '&7&oComida'
 STUFFED_RED_BELL_PEPPER:
-  name: '&cPimento Vermelho Recheado'
+  name: 'Pimento Vermelho Recheado'
   stats:
   - '&7&oRestaura &b&o7.0 &7&ode Fome'
   type:
   - '&7&oComida'
 SWEETENED_PEAR_CHEESECAKE:
-  name: '&6Tarte de Queijo com Pera Adoçada'
+  name: 'Tarte de Queijo com Pera Adoçada'
   stats:
   - '&7&oRestaura &b&o9.0 &7&ode Fome'
   type:
   - '&7&oComida'
 SWEETENED_TEA:
-  name: '&aChá Adoçado'
+  name: 'Chá Adoçado'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 SWEET_BERRY_PANCAKES:
-  name: '&rPanquecas de Bagas Doces'
+  name: 'Panquecas de Bagas Doces'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 SWEET_POPCORN:
-  name: '&rPipocas &7(Doces)'
+  name: 'Pipocas (Doces)'
   stats:
   - '&7&oRestaura &b&o6.0 &7&ode Fome'
   type:
@@ -1552,24 +1534,24 @@ SWEET_POTATO:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&6Batata-doce'
+  name: 'Batata-doce'
   type:
   - '&7&oComida'
 SWEET_POTATO_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&6Planta de Batata-doce'
+  name: 'Planta de Batata-doce'
   type:
   - '&7&oComponente'
 SWEET_POTATO_PIE:
-  name: '&rTarte de Batata-doce'
+  name: 'Tarte de Batata-doce'
   stats:
   - '&7&oRestaura &b&o6.5 &7&ode Fome'
   type:
   - '&7&oComida'
 TACO:
-  name: '&rTaco'
+  name: 'Taco'
   stats:
   - '&7&oRestaura &b&o9.0 &7&ode Fome'
   type:
@@ -1578,56 +1560,55 @@ TEA_LEAF:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&aFolha de Chá'
+  name: 'Folha de Chá'
   type:
   - '&7&oComida'
 TEA_LEAF_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&aPlanta de Folha de Chá'
+  name: 'Planta de Folha de Chá'
   type:
   - '&7&oComponente'
 THAI_TEA:
-  name: '&6Chá Tailandês'
+  name: 'Chá Tailandês'
   stats:
   - '&7&oRestaura &b&o7.0 &7&ode Fome'
   type:
   - '&7&oComida'
 TIN_ESSENCE:
   description:
-  - '&7Estanho'
   - '&7Fabrica-a na Planta correspondente para cultivar o recurso.'
-  name: '&rEssência Mágica'
+  name: 'Essência Mágica (Estanho)'
   type:
   - '&7&oMágico'
 TIN_PLANT:
   description:
   - '&7Uma cultura mágica. Planta em terra e deixa-a crescer, depois colhe para obter o recurso.'
   - '&7Níveis superiores precisam da planta do nível anterior na receita.'
-  name: '&rPlanta de Estanho'
+  name: 'Planta de Estanho'
   type:
   - '&7&oMágico'
 TIRAMISU:
-  name: '&rTiramisu'
+  name: 'Tiramisu'
   stats:
   - '&7&oRestaura &b&o8.0 &7&ode Fome'
   type:
   - '&7&oComida'
 TIRAMISU_WITH_BLACKBERRIES:
-  name: '&rTiramisu com Amoras'
+  name: 'Tiramisu com Amoras'
   stats:
   - '&7&oRestaura &b&o9.0 &7&ode Fome'
   type:
   - '&7&oComida'
 TIRAMISU_WITH_RASPBERRIES:
-  name: '&rTiramisu com Framboesas'
+  name: 'Tiramisu com Framboesas'
   stats:
   - '&7&oRestaura &b&o9.0 &7&ode Fome'
   type:
   - '&7&oComida'
 TIRAMISU_WITH_STRAWBERRIES:
-  name: '&rTiramisu com Morangos'
+  name: 'Tiramisu com Morangos'
   stats:
   - '&7&oRestaura &b&o9.0 &7&ode Fome'
   type:
@@ -1636,45 +1617,45 @@ TOMATO:
   description:
   - '&7Uma colheita fresca do Jardim Exótico.'
   - '&7Come-a crua, faz sumo ou cozinha-a num prato.'
-  name: '&4Tomate'
+  name: 'Tomate'
   type:
   - '&7&oComida'
 TOMATO_BUSH:
   description:
   - '&7Planta em terra e amadurece lentamente.'
   - '&7Clique direito quando maduro para colher sem o destruir.'
-  name: '&4Planta de Tomate'
+  name: 'Planta de Tomate'
   type:
   - '&7&oComponente'
 TOMATO_JUICE:
-  name: '&4Sumo de Tomate'
+  name: 'Sumo de Tomate'
   stats:
   - '&7&oRestaura &b&o3.0 &7&ode Fome'
   type:
   - '&7&oComida'
 TOMATO_SOUP:
-  name: '&4Sopa de Tomate'
+  name: 'Sopa de Tomate'
   stats:
   - '&7&oRestaura &b&o5.5 &7&ode Fome'
   type:
   - '&7&oComida'
 VEGETABLE_OIL:
-  name: '&rÓleo Vegetal'
+  name: 'Óleo Vegetal'
   type:
   - '&7&oComponente'
 WAFFLES:
-  name: '&rWaffles'
+  name: 'Waffles'
   stats:
   - '&7&oRestaura &b&o6.0 &7&ode Fome'
   type:
   - '&7&oComida'
 WINE:
-  name: '&cVinho'
+  name: 'Vinho'
   stats:
   - '&7&oRestaura &b&o5.0 &7&ode Fome'
   type:
   - '&7&oComida'
 YEAST:
-  name: '&rFermento'
+  name: 'Fermento'
   type:
   - '&7&oComponente'

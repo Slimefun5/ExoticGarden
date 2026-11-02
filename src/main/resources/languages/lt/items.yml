@@ -1,43 +1,42 @@
 ALUMINUM_ESSENCE:
   description:
-  - '&7Aliuminis'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Aliuminis)'
   type:
   - '&7&oMagiškas'
 ALUMINUM_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rAliuminio augalas'
+  name: 'Aliuminio augalas'
   type:
   - '&7&oMagiškas'
 APPLE_PEAR_CAKE:
-  name: '&cObuolių ir kriaušių tortas'
+  name: 'Obuolių ir kriaušių tortas'
   stats:
   - '&7&oAtstato &b&o9.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BACON:
-  name: '&rŠoninė'
+  name: 'Šoninė'
   stats:
   - '&7&oAtstato &b&o1.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BACON_BURGER:
-  name: '&rŠoninės mėsainis'
+  name: 'Šoninės mėsainis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BACON_CHEESEBURGER:
-  name: '&rŠoninės ir sūrio mėsainis'
+  name: 'Šoninės ir sūrio mėsainis'
   stats:
   - '&7&oAtstato &b&o8.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BACON_SANDWICH:
-  name: '&rSumuštinis su šonine'
+  name: 'Sumuštinis su šonine'
   stats:
   - '&7&oAtstato &b&o9.5 &7&oalkio taškų'
   type:
@@ -45,13 +44,13 @@ BACON_SANDWICH:
 BACON_WRAPPED_CHEESE_FILLED_HOT_DOG:
   description:
   - '&7&o"Kai aš gaminu" - @Eyamaz'
-  name: '&rŠonine apvyniotas dešrainis su sūrio įdaru'
+  name: 'Šonine apvyniotas dešrainis su sūrio įdaru'
   stats:
   - '&7&oAtstato &b&o8.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BAGEL:
-  name: '&rBeigelis'
+  name: 'Beigelis'
   stats:
   - '&7&oAtstato &b&o2.0 &7&oalkio taškų'
   type:
@@ -59,7 +58,7 @@ BAGEL:
 BBQ_BACON_WRAPPED_HOT_DOG:
   description:
   - '&7&o"nori pakalbėti apie dešrainius?" - @Pahimar'
-  name: '&rBBQ šonine apvyniotas dešrainis'
+  name: 'BBQ šonine apvyniotas dešrainis'
   stats:
   - '&7&oAtstato &b&o8.5 &7&oalkio taškų'
   type:
@@ -67,23 +66,23 @@ BBQ_BACON_WRAPPED_HOT_DOG:
 BBQ_DOUBLE_BACON_WRAPPED_HOT_DOG_IN_A_TORTILLA_WITH_CHEESE:
   description:
   - '&7&o"Kai aš gaminu" - @Eyamaz'
-  name: '&rBBQ dviguba šonine apvyniotas dešrainis tortilijoje su sūriu'
+  name: 'BBQ dviguba šonine apvyniotas dešrainis tortilijoje su sūriu'
   stats:
   - '&7&oAtstato &b&o10.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BBQ_SAUCE:
-  name: '&cBBQ padažas'
+  name: 'BBQ padažas'
   type:
   - '&7&oKomponentas'
 BISCUIT:
-  name: '&6Sausainis'
+  name: 'Sausainis'
   stats:
   - '&7&oAtstato &b&o2.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BISCUITS_GRAVY:
-  name: '&rSausainiai su kaimišku padažu'
+  name: 'Sausainiai su kaimišku padažu'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
@@ -92,42 +91,42 @@ BLACKBERRY:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&8Gervuogė'
+  name: 'Gervuogė'
   type:
   - '&7&oMaistas'
 BLACKBERRY_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&8Gervuogių krūmas'
+  name: 'Gervuogių krūmas'
   type:
   - '&7&oKomponentas'
 BLACKBERRY_COBBLER:
-  name: '&8Gervuogių apkepas'
+  name: 'Gervuogių apkepas'
   stats:
   - '&7&oAtstato &b&o6.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BLACKBERRY_JELLY_SANDWICH:
-  name: '&8Gervuogių džemo sumuštinis'
+  name: 'Gervuogių džemo sumuštinis'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BLACKBERRY_JUICE:
-  name: '&8Gervuogių sultys'
+  name: 'Gervuogių sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BLACKBERRY_PIE:
-  name: '&8Gervuogių pyragas'
+  name: 'Gervuogių pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BLACKBERRY_SMOOTHIE:
-  name: '&8Gervuogių kokteilis'
+  name: 'Gervuogių kokteilis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
@@ -136,18 +135,18 @@ BLACK_PEPPER:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&8Juodieji pipirai'
+  name: 'Juodieji pipirai'
   type:
   - '&7&oMaistas'
 BLACK_PEPPER_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&8Juodųjų pipirų augalas'
+  name: 'Juodųjų pipirų augalas'
   type:
   - '&7&oKomponentas'
 BLT:
-  name: '&rBLT sumuštinis'
+  name: 'BLT sumuštinis'
   stats:
   - '&7&oAtstato &b&o9.0 &7&oalkio taškų'
   type:
@@ -156,70 +155,70 @@ BLUEBERRY:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&9Mėlynė'
+  name: 'Mėlynė'
   type:
   - '&7&oMaistas'
 BLUEBERRY_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&9Mėlynių krūmas'
+  name: 'Mėlynių krūmas'
   type:
   - '&7&oKomponentas'
 BLUEBERRY_CHEESECAKE:
-  name: '&9Mėlynių varškės pyragas'
+  name: 'Mėlynių varškės pyragas'
   stats:
   - '&7&oAtstato &b&o8.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BLUEBERRY_JELLY_SANDWICH:
-  name: '&9Mėlynių džemo sumuštinis'
+  name: 'Mėlynių džemo sumuštinis'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BLUEBERRY_JUICE:
-  name: '&9Mėlynių sultys'
+  name: 'Mėlynių sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BLUEBERRY_MUFFIN:
-  name: '&rMėlynių keksiukas'
+  name: 'Mėlynių keksiukas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BLUEBERRY_PANCAKES:
-  name: '&rMėlynių blynai'
+  name: 'Mėlynių blynai'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BLUEBERRY_PIE:
-  name: '&9Mėlynių pyragas'
+  name: 'Mėlynių pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BLUEBERRY_SMOOTHIE:
-  name: '&9Mėlynių kokteilis'
+  name: 'Mėlynių kokteilis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BOSTON_CREAM_PIE:
-  name: '&rBostoniškas grietinėlės pyragas'
+  name: 'Bostoniškas grietinėlės pyragas'
   stats:
   - '&7&oAtstato &b&o4.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 BROWN_SUGAR:
-  name: '&rRudasis cukrus'
+  name: 'Rudasis cukrus'
   type:
   - '&7&oKomponentas'
 BURRITO:
-  name: '&rBuritas'
+  name: 'Buritas'
   stats:
   - '&7&oAtstato &b&o9.0 &7&oalkio taškų'
   type:
@@ -228,30 +227,30 @@ CABBAGE:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&2Kopūstas'
+  name: 'Kopūstas'
   type:
   - '&7&oMaistas'
 CABBAGE_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&2Kopūstų augalas'
+  name: 'Kopūstų augalas'
   type:
   - '&7&oKomponentas'
 CARROT_CAKE:
-  name: '&rMorkų pyragas'
+  name: 'Morkų pyragas'
   stats:
   - '&7&oAtstato &b&o6.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHEESEBURGER:
-  name: '&rSūrio mėsainis'
+  name: 'Sūrio mėsainis'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHEESECAKE:
-  name: '&rVarškės pyragas'
+  name: 'Varškės pyragas'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
@@ -260,29 +259,29 @@ CHERRY:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&cVyšnia'
+  name: 'Vyšnia'
   type:
   - '&7&oMaistas'
 CHERRY_CHEESECAKE:
-  name: '&cVyšnių varškės pyragas'
+  name: 'Vyšnių varškės pyragas'
   stats:
   - '&7&oAtstato &b&o8.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHERRY_ICED_TEA:
-  name: '&cŠaltoji vyšnių arbata'
+  name: 'Šaltoji vyšnių arbata'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHERRY_JUICE:
-  name: '&cVyšnių sultys'
+  name: 'Vyšnių sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHERRY_PIE:
-  name: '&cVyšnių pyragas'
+  name: 'Vyšnių pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
@@ -291,71 +290,71 @@ CHERRY_SAPLING:
   description:
   - '&7Pasodinkite ant žemės, kad užaugtų vaismedis.'
   - '&7Trenkite į jo nešamus vaisių blokus, kad nuimtumėte derlių.'
-  name: '&cVyšnios daigas'
+  name: 'Vyšnios daigas'
   type:
   - '&7&oKomponentas'
 CHICKEN_BURGER:
-  name: '&rVištienos mėsainis'
+  name: 'Vištienos mėsainis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHICKEN_BURRITO:
-  name: '&rVištienos buritas'
+  name: 'Vištienos buritas'
   stats:
   - '&7&oAtstato &b&o9.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHICKEN_CHEESEBURGER:
-  name: '&rVištienos sūrio mėsainis'
+  name: 'Vištienos sūrio mėsainis'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHICKEN_CURRY:
-  name: '&rVištiena su kariu'
+  name: 'Vištiena su kariu'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHICKEN_POT_PIE:
-  name: '&rVištienos apkepas'
+  name: 'Vištienos apkepas'
   stats:
   - '&7&oAtstato &b&o8.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHICKEN_SANDWICH:
-  name: '&rSumuštinis su vištiena'
+  name: 'Sumuštinis su vištiena'
   stats:
   - '&7&oAtstato &b&o5.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHOCOLATE_BAR:
-  name: '&rŠokolado plytelė'
+  name: 'Šokolado plytelė'
   stats:
   - '&7&oAtstato &b&o1.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHOCOLATE_CAKE:
-  name: '&rŠokoladinis tortas'
+  name: 'Šokoladinis tortas'
   stats:
   - '&7&oAtstato &b&o8.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHOCOLATE_CHIP_MUFFIN:
-  name: '&rŠokolado gabaliukų keksiukas'
+  name: 'Šokolado gabaliukų keksiukas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHOCOLATE_PEAR_CAKE:
-  name: '&rŠokoladinis kriaušių tortas'
+  name: 'Šokoladinis kriaušių tortas'
   stats:
   - '&7&oAtstato &b&o9.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CHOCOLATE_STRAWBERRY:
-  name: '&cŠokoladinė braškė'
+  name: 'Šokoladinė braškė'
   stats:
   - '&7&oAtstato &b&o2.5 &7&oalkio taškų'
   type:
@@ -364,51 +363,50 @@ CILANTRO:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&aKalendra'
+  name: 'Kalendra'
   type:
   - '&7&oMaistas'
 CILANTRO_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&aKalendrų augalas'
+  name: 'Kalendrų augalas'
   type:
   - '&7&oKomponentas'
 CLUB_SANDWICH:
-  name: '&rKlubinis sumuštinis'
+  name: 'Klubinis sumuštinis'
   stats:
   - '&7&oAtstato &b&o9.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 COAL_ESSENCE:
   description:
-  - '&7Anglis'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Anglis)'
   type:
   - '&7&oMagiškas'
 COAL_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rAnglies augalas'
+  name: 'Anglies augalas'
   type:
   - '&7&oMagiškas'
 COCONUT:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&6Kokosas'
+  name: 'Kokosas'
   type:
   - '&7&oMaistas'
 COCONUT_CHICKEN_CURRY:
-  name: '&rVištiena su kariu ir kokosu'
+  name: 'Vištiena su kariu ir kokosu'
   stats:
   - '&7&oAtstato &b&o9.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 COCONUT_MILK:
-  name: '&6Kokoso pienas'
+  name: 'Kokoso pienas'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
@@ -417,85 +415,84 @@ COCONUT_SAPLING:
   description:
   - '&7Pasodinkite ant žemės, kad užaugtų vaismedis.'
   - '&7Trenkite į jo nešamus vaisių blokus, kad nuimtumėte derlių.'
-  name: '&6Kokoso daigas'
+  name: 'Kokoso daigas'
   type:
   - '&7&oKomponentas'
 COPPER_ESSENCE:
   description:
-  - '&7Varis'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Varis)'
   type:
   - '&7&oMagiškas'
 COPPER_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rVario augalas'
+  name: 'Vario augalas'
   type:
   - '&7&oMagiškas'
 CORN:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&6Kukurūzas'
+  name: 'Kukurūzas'
   type:
   - '&7&oMaistas'
 CORNMEAL:
-  name: '&rKukurūzų miltai'
+  name: 'Kukurūzų miltai'
   type:
   - '&7&oKomponentas'
 CORN_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&6Kukurūzų augalas'
+  name: 'Kukurūzų augalas'
   type:
   - '&7&oKomponentas'
 CORN_ON_THE_COB:
-  name: '&6Kukurūzo burbuolė'
+  name: 'Kukurūzo burbuolė'
   stats:
   - '&7&oAtstato &b&o4.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 COUNTRY_GRAVY:
-  name: '&rKaimiškas padažas'
+  name: 'Kaimiškas padažas'
   type:
   - '&7&oKomponentas'
 COWBERRY:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&cBruknė'
+  name: 'Bruknė'
   type:
   - '&7&oMaistas'
 COWBERRY_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&cBruknių krūmas'
+  name: 'Bruknių krūmas'
   type:
   - '&7&oKomponentas'
 COWBERRY_JELLY_SANDWICH:
-  name: '&cBruknių džemo sumuštinis'
+  name: 'Bruknių džemo sumuštinis'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 COWBERRY_JUICE:
-  name: '&cBruknių sultys'
+  name: 'Bruknių sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 COWBERRY_PIE:
-  name: '&cBruknių pyragas'
+  name: 'Bruknių pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 COWBERRY_SMOOTHIE:
-  name: '&cBruknių kokteilis'
+  name: 'Bruknių kokteilis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
@@ -504,48 +501,48 @@ CRANBERRY:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&cSpanguolė'
+  name: 'Spanguolė'
   type:
   - '&7&oMaistas'
 CRANBERRY_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&cSpanguolių krūmas'
+  name: 'Spanguolių krūmas'
   type:
   - '&7&oKomponentas'
 CRANBERRY_JELLY_SANDWICH:
-  name: '&cSpanguolių džemo sumuštinis'
+  name: 'Spanguolių džemo sumuštinis'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CRANBERRY_JUICE:
-  name: '&cSpanguolių sultys'
+  name: 'Spanguolių sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CRANBERRY_PIE:
-  name: '&cSpanguolių pyragas'
+  name: 'Spanguolių pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CRANBERRY_SMOOTHIE:
-  name: '&cSpanguolių kokteilis'
+  name: 'Spanguolių kokteilis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CREAMED_CORN:
-  name: '&rKukurūzai su grietinėle'
+  name: 'Kukurūzai su grietinėle'
   stats:
   - '&7&oAtstato &b&o4.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 CREAM_COOKIE:
-  name: '&rSausainis su kremu'
+  name: 'Sausainis su kremu'
   stats:
   - '&7&oAtstato &b&o6.0 &7&oalkio taškų'
   type:
@@ -553,7 +550,7 @@ CREAM_COOKIE:
 CROOK:
   description:
   - '&7Medinis kaplys, naudojamas sodo augalų derliui nuimti.'
-  name: '&rKablys'
+  name: 'Kablys'
   stats:
   - '&7+ &b25% &7Daigų iškritimo tikimybė'
   type:
@@ -562,65 +559,63 @@ CURRY_LEAF:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&2Kario lapas'
+  name: 'Kario lapas'
   type:
   - '&7&oMaistas'
 CURRY_LEAF_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&2Kario lapų augalas'
+  name: 'Kario lapų augalas'
   type:
   - '&7&oKomponentas'
 DELUXE_CHEESEBURGER:
-  name: '&rPrabangus sūrio mėsainis'
+  name: 'Prabangus sūrio mėsainis'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 DIAMOND_ESSENCE:
   description:
-  - '&7Deimantas'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Deimantas)'
   type:
   - '&7&oMagiškas'
 DIAMOND_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rDeimanto augalas'
+  name: 'Deimanto augalas'
   type:
   - '&7&oMagiškas'
 DIRT_ESSENCE:
   description:
-  - '&7Žemė'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Žemė)'
   type:
   - '&7&oMagiškas'
 DIRT_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rŽemės augalas'
+  name: 'Žemės augalas'
   type:
   - '&7&oMagiškas'
 DRAGON_FRUIT:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&dDrakono vaisius'
+  name: 'Drakono vaisius'
   type:
   - '&7&oMaistas'
 DRAGON_FRUIT_JUICE:
-  name: '&dDrakono vaisiaus sultys'
+  name: 'Drakono vaisiaus sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 DRAGON_FRUIT_PIE:
-  name: '&dDrakono vaisiaus pyragas'
+  name: 'Drakono vaisiaus pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
@@ -629,11 +624,11 @@ DRAGON_FRUIT_SAPLING:
   description:
   - '&7Pasodinkite ant žemės, kad užaugtų vaismedis.'
   - '&7Trenkite į jo nešamus vaisių blokus, kad nuimtumėte derlių.'
-  name: '&dDrakono vaisiaus daigas'
+  name: 'Drakono vaisiaus daigas'
   type:
   - '&7&oKomponentas'
 EGG_SALAD:
-  name: '&rKiaušinių salotos'
+  name: 'Kiaušinių salotos'
   stats:
   - '&7&oAtstato &b&o6.0 &7&oalkio taškų'
   type:
@@ -642,82 +637,80 @@ ELDERBERRY:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&cŠeivamedžio uoga'
+  name: 'Šeivamedžio uoga'
   type:
   - '&7&oMaistas'
 ELDERBERRY_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&cŠeivamedžio krūmas'
+  name: 'Šeivamedžio krūmas'
   type:
   - '&7&oKomponentas'
 ELDERBERRY_JELLY_SANDWICH:
-  name: '&cŠeivamedžio uogų džemo sumuštinis'
+  name: 'Šeivamedžio uogų džemo sumuštinis'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 ELDERBERRY_JUICE:
-  name: '&cŠeivamedžio uogų sultys'
+  name: 'Šeivamedžio uogų sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 ELDERBERRY_PIE:
-  name: '&cŠeivamedžio uogų pyragas'
+  name: 'Šeivamedžio uogų pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 ELDERBERRY_SMOOTHIE:
-  name: '&cŠeivamedžio uogų kokteilis'
+  name: 'Šeivamedžio uogų kokteilis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 EMERALD_ESSENCE:
   description:
-  - '&7Smaragdas'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Smaragdas)'
   type:
   - '&7&oMagiškas'
 EMERALD_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rSmaragdo augalas'
+  name: 'Smaragdo augalas'
   type:
   - '&7&oMagiškas'
 ENDER_ESSENCE:
   description:
-  - '&7Ender'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Ender)'
   type:
   - '&7&oMagiškas'
 ENDER_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rEnder augalas'
+  name: 'Ender augalas'
   type:
   - '&7&oMagiškas'
 FISH_SANDWICH:
-  name: '&rSumuštinis su žuvimi'
+  name: 'Sumuštinis su žuvimi'
   stats:
   - '&7&oAtstato &b&o5.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 FISH_TACO:
-  name: '&rŽuvies takosas'
+  name: 'Žuvies takosas'
   stats:
   - '&7&oAtstato &b&o9.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 FRIES:
-  name: '&rBulvytės'
+  name: 'Bulvytės'
   stats:
   - '&7&oAtstato &b&o6.0 &7&oalkio taškų'
   type:
@@ -726,11 +719,11 @@ GARLIC:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&rČesnakas'
+  name: 'Česnakas'
   type:
   - '&7&oMaistas'
 GARLIC_BREAD:
-  name: '&rČesnakinė duona'
+  name: 'Česnakinė duona'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
@@ -739,83 +732,81 @@ GARLIC_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&rČesnakų augalas'
+  name: 'Česnakų augalas'
   type:
   - '&7&oKomponentas'
 GARLIC_CHEESE_BREAD:
-  name: '&rČesnakinė duona su sūriu'
+  name: 'Česnakinė duona su sūriu'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 GLOWSTONE_ESSENCE:
   description:
-  - '&7Šviesakmenis'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Šviesakmenis)'
   type:
   - '&7&oMagiškas'
 GLOWSTONE_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rŠviesakmenio augalas'
+  name: 'Šviesakmenio augalas'
   type:
   - '&7&oMagiškas'
 GOLD_ESSENCE:
   description:
-  - '&7Auksas'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Auksas)'
   type:
   - '&7&oMagiškas'
 GOLD_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rAukso augalas'
+  name: 'Aukso augalas'
   type:
   - '&7&oMagiškas'
 GRAPE:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&cVynuogė'
+  name: 'Vynuogė'
   type:
   - '&7&oMaistas'
 GRAPE_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&cVynuogių krūmas'
+  name: 'Vynuogių krūmas'
   type:
   - '&7&oKomponentas'
 GRAPE_JELLY_SANDWICH:
-  name: '&cVynuogių džemo sumuštinis'
+  name: 'Vynuogių džemo sumuštinis'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 GRAPE_JUICE:
-  name: '&cVynuogių sultys'
+  name: 'Vynuogių sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 GRAPE_PIE:
-  name: '&cVynuogių pyragas'
+  name: 'Vynuogių pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 GRAPE_SALAD:
-  name: '&cVynuogių salotos'
+  name: 'Vynuogių salotos'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 GRAPE_SMOOTHIE:
-  name: '&cVynuogių kokteilis'
+  name: 'Vynuogių kokteilis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
@@ -823,61 +814,60 @@ GRAPE_SMOOTHIE:
 GRASS_SEEDS:
   description:
   - '&7Atsinaujinantis aukštos žolės šaltinis - kirskite ją, kad gautumėte daigų ir krūmų sėklų.'
-  name: '&rŽolės sėklos'
+  name: 'Žolės sėklos'
   type:
   - '&7&oĮtaisas'
   usage:
   - '&7&oGalima sodinti ant žemės'
 GRILLED_SANDWICH:
-  name: '&rKeptas sumuštinis'
+  name: 'Keptas sumuštinis'
   stats:
   - '&7&oAtstato &b&o5.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 HAMBURGER:
-  name: '&rMėsainis'
+  name: 'Mėsainis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 HOT_CHOCOLATE:
-  name: '&6Karštas šokoladas'
+  name: 'Karštas šokoladas'
   stats:
   - '&7&oAtstato &b&o4.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 HOT_DOG:
-  name: '&rDešrainis'
+  name: 'Dešrainis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 ICE_CREAM:
-  name: '&rLedai'
+  name: 'Ledai'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 ICE_CUBE:
-  name: '&bLedo kubelis'
+  name: 'Ledo kubelis'
   type:
   - '&7&oKomponentas'
 IRON_ESSENCE:
   description:
-  - '&7Geležis'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Geležis)'
   type:
   - '&7&oMagiškas'
 IRON_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rGeležies augalas'
+  name: 'Geležies augalas'
   type:
   - '&7&oMagiškas'
 JAMMY_DODGER:
-  name: '&cSausainis su uogiene'
+  name: 'Sausainis su uogiene'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
@@ -885,59 +875,57 @@ JAMMY_DODGER:
 KITCHEN:
   description:
   - '&a&oČia gali pagaminti daugybę įvairių skanėstų!'
-  name: '&eVirtuvė'
+  name: 'Virtuvė'
   type:
   - '&7&oDaugiablokis'
   usage:
   - '&a&oRezultatas atsiranda krosnies išvesties langelyje'
 LAMINGTON:
-  name: '&rLamingtonas'
+  name: 'Lamingtonas'
   stats:
   - '&7&oAtstato &b&o9.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 LAPIS_ESSENCE:
   description:
-  - '&7Lazuritas'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Lazuritas)'
   type:
   - '&7&oMagiškas'
 LAPIS_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rLazurito augalas'
+  name: 'Lazurito augalas'
   type:
   - '&7&oMagiškas'
 LASAGNA:
-  name: '&rLazanija'
+  name: 'Lazanija'
   stats:
   - '&7&oAtstato &b&o8.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 LEAD_ESSENCE:
   description:
-  - '&7Švinas'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Švinas)'
   type:
   - '&7&oMagiškas'
 LEAD_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rŠvino augalas'
+  name: 'Švino augalas'
   type:
   - '&7&oMagiškas'
 LEAFY_CHICKEN_SANDWICH:
-  name: '&rSumuštinis su vištiena ir salotomis'
+  name: 'Sumuštinis su vištiena ir salotomis'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 LEAFY_FISH_SANDWICH:
-  name: '&rSumuštinis su žuvimi ir salotomis'
+  name: 'Sumuštinis su žuvimi ir salotomis'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
@@ -946,29 +934,29 @@ LEMON:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&eCitrina'
+  name: 'Citrina'
   type:
   - '&7&oMaistas'
 LEMONADE:
-  name: '&eLimonadas'
+  name: 'Limonadas'
   stats:
   - '&7&oAtstato &b&o4.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 LEMON_ICED_TEA:
-  name: '&eŠaltoji citrinų arbata'
+  name: 'Šaltoji citrinų arbata'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 LEMON_JUICE:
-  name: '&eCitrinų sultys'
+  name: 'Citrinų sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 LEMON_PIE:
-  name: '&eCitrinų pyragas'
+  name: 'Citrinų pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
@@ -977,38 +965,38 @@ LEMON_SAPLING:
   description:
   - '&7Pasodinkite ant žemės, kad užaugtų vaismedis.'
   - '&7Trenkite į jo nešamus vaisių blokus, kad nuimtumėte derlių.'
-  name: '&eCitrinos daigas'
+  name: 'Citrinos daigas'
   type:
   - '&7&oKomponentas'
 LETTUCE:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&2Salotos'
+  name: 'Salotos'
   type:
   - '&7&oMaistas'
 LETTUCE_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&2Salotų augalas'
+  name: 'Salotų augalas'
   type:
   - '&7&oKomponentas'
 LIME:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&aLaimas'
+  name: 'Laimas'
   type:
   - '&7&oMaistas'
 LIME_JUICE:
-  name: '&aLaimų sultys'
+  name: 'Laimų sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 LIME_PIE:
-  name: '&aLaimų pyragas'
+  name: 'Laimų pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
@@ -1017,70 +1005,69 @@ LIME_SAPLING:
   description:
   - '&7Pasodinkite ant žemės, kad užaugtų vaismedis.'
   - '&7Trenkite į jo nešamus vaisių blokus, kad nuimtumėte derlių.'
-  name: '&aLaimo daigas'
+  name: 'Laimo daigas'
   type:
   - '&7&oKomponentas'
 LIME_SMOOTHIE:
-  name: '&aLaimų kokteilis'
+  name: 'Laimų kokteilis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 MAYO:
-  name: '&rMajonezas'
+  name: 'Majonezas'
   type:
   - '&7&oKomponentas'
 MOLASSES:
-  name: '&8Melasa'
+  name: 'Melasa'
   type:
   - '&7&oKomponentas'
 MUSTARD:
-  name: '&eGarstyčios'
+  name: 'Garstyčios'
   type:
   - '&7&oKomponentas'
 MUSTARD_SEED:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&eGarstyčių sėkla'
+  name: 'Garstyčių sėkla'
   type:
   - '&7&oMaistas'
 MUSTARD_SEED_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&eGarstyčių augalas'
+  name: 'Garstyčių augalas'
   type:
   - '&7&oKomponentas'
 NETHERITE_ESSENCE:
   description:
-  - '&7Netheritas'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Netheritas)'
   type:
   - '&7&oMagiškas'
 NETHERITE_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rNetherito augalas'
+  name: 'Netherito augalas'
   type:
   - '&7&oMagiškas'
 OAK_APPLE:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&cĄžuolo obuolys'
+  name: 'Ąžuolo obuolys'
   type:
   - '&7&oMaistas'
 OAK_APPLE_JUICE:
-  name: '&cĄžuolo obuolių sultys'
+  name: 'Ąžuolo obuolių sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 OAK_APPLE_PIE:
-  name: '&cĄžuolo obuolių pyragas'
+  name: 'Ąžuolo obuolių pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
@@ -1089,52 +1076,51 @@ OAK_APPLE_SAPLING:
   description:
   - '&7Pasodinkite ant žemės, kad užaugtų vaismedis.'
   - '&7Trenkite į jo nešamus vaisių blokus, kad nuimtumėte derlių.'
-  name: '&cĄžuolo obuolio daigas'
+  name: 'Ąžuolo obuolio daigas'
   type:
   - '&7&oKomponentas'
 OBSIDIAN_ESSENCE:
   description:
-  - '&7Obsidianas'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Obsidianas)'
   type:
   - '&7&oMagiškas'
 OBSIDIAN_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rObsidiano augalas'
+  name: 'Obsidiano augalas'
   type:
   - '&7&oMagiškas'
 ONION:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&cSvogūnas'
+  name: 'Svogūnas'
   type:
   - '&7&oMaistas'
 ONION_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&cSvogūnų augalas'
+  name: 'Svogūnų augalas'
   type:
   - '&7&oKomponentas'
 ORANGE:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&6Apelsinas'
+  name: 'Apelsinas'
   type:
   - '&7&oMaistas'
 ORANGE_JUICE:
-  name: '&6Apelsinų sultys'
+  name: 'Apelsinų sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 ORANGE_PIE:
-  name: '&6Apelsinų pyragas'
+  name: 'Apelsinų pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
@@ -1143,17 +1129,17 @@ ORANGE_SAPLING:
   description:
   - '&7Pasodinkite ant žemės, kad užaugtų vaismedis.'
   - '&7Trenkite į jo nešamus vaisių blokus, kad nuimtumėte derlių.'
-  name: '&6Apelsino daigas'
+  name: 'Apelsino daigas'
   type:
   - '&7&oKomponentas'
 PANCAKES:
-  name: '&rBlynai'
+  name: 'Blynai'
   stats:
   - '&7&oAtstato &b&o6.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 PAVLOVA:
-  name: '&rPavlova'
+  name: 'Pavlova'
   stats:
   - '&7&oAtstato &b&o9.0 &7&oalkio taškų'
   type:
@@ -1162,23 +1148,23 @@ PEACH:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&5Persikas'
+  name: 'Persikas'
   type:
   - '&7&oMaistas'
 PEACH_ICED_TEA:
-  name: '&dŠaltoji persikų arbata'
+  name: 'Šaltoji persikų arbata'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 PEACH_JUICE:
-  name: '&5Persikų sultys'
+  name: 'Persikų sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 PEACH_PIE:
-  name: '&5Persikų pyragas'
+  name: 'Persikų pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
@@ -1187,24 +1173,24 @@ PEACH_SAPLING:
   description:
   - '&7Pasodinkite ant žemės, kad užaugtų vaismedis.'
   - '&7Trenkite į jo nešamus vaisių blokus, kad nuimtumėte derlių.'
-  name: '&5Persiko daigas'
+  name: 'Persiko daigas'
   type:
   - '&7&oKomponentas'
 PEAR:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&aKriaušė'
+  name: 'Kriaušė'
   type:
   - '&7&oMaistas'
 PEAR_JUICE:
-  name: '&aKriaušių sultys'
+  name: 'Kriaušių sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 PEAR_PIE:
-  name: '&aKriaušių pyragas'
+  name: 'Kriaušių pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
@@ -1213,11 +1199,11 @@ PEAR_SAPLING:
   description:
   - '&7Pasodinkite ant žemės, kad užaugtų vaismedis.'
   - '&7Trenkite į jo nešamus vaisių blokus, kad nuimtumėte derlių.'
-  name: '&aKriaušės daigas'
+  name: 'Kriaušės daigas'
   type:
   - '&7&oKomponentas'
 PINACOLADA:
-  name: '&6Pina kolada'
+  name: 'Pina kolada'
   stats:
   - '&7&oAtstato &b&o7.0 &7&oalkio taškų'
   type:
@@ -1226,24 +1212,24 @@ PINEAPPLE:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&6Ananasas'
+  name: 'Ananasas'
   type:
   - '&7&oMaistas'
 PINEAPPLE_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&6Ananasų augalas'
+  name: 'Ananasų augalas'
   type:
   - '&7&oKomponentas'
 PINEAPPLE_JUICE:
-  name: '&6Ananasų sultys'
+  name: 'Ananasų sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 PINEAPPLE_SMOOTHIE:
-  name: '&6Ananasų kokteilis'
+  name: 'Ananasų kokteilis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
@@ -1252,17 +1238,17 @@ PLUM:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&5Slyva'
+  name: 'Slyva'
   type:
   - '&7&oMaistas'
 PLUM_JUICE:
-  name: '&5Slyvų sultys'
+  name: 'Slyvų sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 PLUM_PIE:
-  name: '&5Slyvų pyragas'
+  name: 'Slyvų pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
@@ -1271,24 +1257,24 @@ PLUM_SAPLING:
   description:
   - '&7Pasodinkite ant žemės, kad užaugtų vaismedis.'
   - '&7Trenkite į jo nešamus vaisių blokus, kad nuimtumėte derlių.'
-  name: '&5Slyvos daigas'
+  name: 'Slyvos daigas'
   type:
   - '&7&oKomponentas'
 POMEGRANATE:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&4Granatas'
+  name: 'Granatas'
   type:
   - '&7&oMaistas'
 POMEGRANATE_JUICE:
-  name: '&4Granatų sultys'
+  name: 'Granatų sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 POMEGRANATE_PIE:
-  name: '&4Granatų pyragas'
+  name: 'Granatų pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
@@ -1297,253 +1283,249 @@ POMEGRANATE_SAPLING:
   description:
   - '&7Pasodinkite ant žemės, kad užaugtų vaismedis.'
   - '&7Trenkite į jo nešamus vaisių blokus, kad nuimtumėte derlių.'
-  name: '&4Granato daigas'
+  name: 'Granato daigas'
   type:
   - '&7&oKomponentas'
 POPCORN:
-  name: '&rSpragėsiai'
+  name: 'Spragėsiai'
   stats:
   - '&7&oAtstato &b&o4.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 POTATO_SALAD:
-  name: '&rBulvių salotos'
+  name: 'Bulvių salotos'
   stats:
   - '&7&oAtstato &b&o6.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 PUMPKIN_BREAD:
-  name: '&rMoliūgų duona'
+  name: 'Moliūgų duona'
   stats:
   - '&7&oAtstato &b&o4.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 PUMPKIN_CHEESECAKE:
-  name: '&6Moliūgų varškės pyragas'
+  name: 'Moliūgų varškės pyragas'
   stats:
   - '&7&oAtstato &b&o8.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 PUMPKIN_MUFFIN:
-  name: '&rMoliūgų keksiukas'
+  name: 'Moliūgų keksiukas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 QUARTZ_ESSENCE:
   description:
-  - '&7Kvarcas'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Kvarcas)'
   type:
   - '&7&oMagiškas'
 QUARTZ_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rKvarco augalas'
+  name: 'Kvarco augalas'
   type:
   - '&7&oMagiškas'
 RASPBERRY:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&dAvietė'
+  name: 'Avietė'
   type:
   - '&7&oMaistas'
 RASPBERRY_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&dAviečių krūmas'
+  name: 'Aviečių krūmas'
   type:
   - '&7&oKomponentas'
 RASPBERRY_ICED_TEA:
-  name: '&dŠaltoji aviečių arbata'
+  name: 'Šaltoji aviečių arbata'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 RASPBERRY_JELLY_SANDWICH:
-  name: '&dAviečių džemo sumuštinis'
+  name: 'Aviečių džemo sumuštinis'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 RASPBERRY_JUICE:
-  name: '&dAviečių sultys'
+  name: 'Aviečių sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 RASPBERRY_PIE:
-  name: '&dAviečių pyragas'
+  name: 'Aviečių pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 RASPBERRY_SMOOTHIE:
-  name: '&dAviečių kokteilis'
+  name: 'Aviečių kokteilis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 REDSTONE_ESSENCE:
   description:
-  - '&7Raudonakmenis'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Raudonakmenis)'
   type:
   - '&7&oMagiškas'
 REDSTONE_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rRaudonakmenio augalas'
+  name: 'Raudonakmenio augalas'
   type:
   - '&7&oMagiškas'
 RED_BELL_PEPPER:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&cRaudonoji paprika'
+  name: 'Raudonoji paprika'
   type:
   - '&7&oMaistas'
 RED_BELL_PEPPER_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&cRaudonųjų paprikų augalas'
+  name: 'Raudonųjų paprikų augalas'
   type:
   - '&7&oKomponentas'
 SALTY_POPCORN:
-  name: '&rSpragėsiai &7(sūrūs)'
+  name: 'Spragėsiai (sūrūs)'
   stats:
   - '&7&oAtstato &b&o6.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 SANDWICH:
-  name: '&rSumuštinis'
+  name: 'Sumuštinis'
   stats:
   - '&7&oAtstato &b&o9.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 SHEPARDS_PIE:
-  name: '&rPiemens pyragas'
+  name: 'Piemens pyragas'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 SILVER_ESSENCE:
   description:
-  - '&7Sidabras'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Sidabras)'
   type:
   - '&7&oMagiškas'
 SILVER_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rSidabro augalas'
+  name: 'Sidabro augalas'
   type:
   - '&7&oMagiškas'
 SLIME_ESSENCE:
   description:
-  - '&7Gleivės'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Gleivės)'
   type:
   - '&7&oMagiškas'
 SLIME_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rGleivių augalas'
+  name: 'Gleivių augalas'
   type:
   - '&7&oMagiškas'
 STRAWBERRY:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&4Braškė'
+  name: 'Braškė'
   type:
   - '&7&oMaistas'
 STRAWBERRY_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&4Braškių krūmas'
+  name: 'Braškių krūmas'
   type:
   - '&7&oKomponentas'
 STRAWBERRY_ICED_TEA:
-  name: '&4Šaltoji braškių arbata'
+  name: 'Šaltoji braškių arbata'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 STRAWBERRY_JELLY_SANDWICH:
-  name: '&4Braškių džemo sumuštinis'
+  name: 'Braškių džemo sumuštinis'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 STRAWBERRY_JUICE:
-  name: '&4Braškių sultys'
+  name: 'Braškių sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 STRAWBERRY_PIE:
-  name: '&4Braškių pyragas'
+  name: 'Braškių pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 STRAWBERRY_SALAD:
-  name: '&cBraškių salotos'
+  name: 'Braškių salotos'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 STRAWBERRY_SMOOTHIE:
-  name: '&4Braškių kokteilis'
+  name: 'Braškių kokteilis'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 STREET_TACO:
-  name: '&rGatvės takosas'
+  name: 'Gatvės takosas'
   stats:
   - '&7&oAtstato &b&o9.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 STUFFED_RED_BELL_PEPPER:
-  name: '&cĮdaryta raudonoji paprika'
+  name: 'Įdaryta raudonoji paprika'
   stats:
   - '&7&oAtstato &b&o7.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 SWEETENED_PEAR_CHEESECAKE:
-  name: '&6Saldintas kriaušių varškės pyragas'
+  name: 'Saldintas kriaušių varškės pyragas'
   stats:
   - '&7&oAtstato &b&o9.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 SWEETENED_TEA:
-  name: '&aSaldinta arbata'
+  name: 'Saldinta arbata'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 SWEET_BERRY_PANCAKES:
-  name: '&rSaldžiųjų uogų blynai'
+  name: 'Saldžiųjų uogų blynai'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 SWEET_POPCORN:
-  name: '&rSpragėsiai &7(saldūs)'
+  name: 'Spragėsiai (saldūs)'
   stats:
   - '&7&oAtstato &b&o6.0 &7&oalkio taškų'
   type:
@@ -1552,24 +1534,24 @@ SWEET_POTATO:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&6Saldžioji bulvė'
+  name: 'Saldžioji bulvė'
   type:
   - '&7&oMaistas'
 SWEET_POTATO_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&6Saldžiųjų bulvių augalas'
+  name: 'Saldžiųjų bulvių augalas'
   type:
   - '&7&oKomponentas'
 SWEET_POTATO_PIE:
-  name: '&rSaldžiųjų bulvių pyragas'
+  name: 'Saldžiųjų bulvių pyragas'
   stats:
   - '&7&oAtstato &b&o6.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 TACO:
-  name: '&rTakosas'
+  name: 'Takosas'
   stats:
   - '&7&oAtstato &b&o9.0 &7&oalkio taškų'
   type:
@@ -1578,56 +1560,55 @@ TEA_LEAF:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&aArbatos lapas'
+  name: 'Arbatos lapas'
   type:
   - '&7&oMaistas'
 TEA_LEAF_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&aArbatos augalas'
+  name: 'Arbatos augalas'
   type:
   - '&7&oKomponentas'
 THAI_TEA:
-  name: '&6Tailandietiška arbata'
+  name: 'Tailandietiška arbata'
   stats:
   - '&7&oAtstato &b&o7.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 TIN_ESSENCE:
   description:
-  - '&7Alavas'
   - '&7Pagaminkite iš jos atitinkamą augalą, kad užsiaugintumėte išteklių.'
-  name: '&rMagiška esencija'
+  name: 'Magiška esencija (Alavas)'
   type:
   - '&7&oMagiškas'
 TIN_PLANT:
   description:
   - '&7Magiškas pasėlis. Pasodinkite ant žemės, leiskite užaugti ir nuimkite jo išteklių.'
   - '&7Aukštesnėms pakopoms recepte reikia ankstesnės pakopos augalo.'
-  name: '&rAlavo augalas'
+  name: 'Alavo augalas'
   type:
   - '&7&oMagiškas'
 TIRAMISU:
-  name: '&rTiramisu'
+  name: 'Tiramisu'
   stats:
   - '&7&oAtstato &b&o8.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 TIRAMISU_WITH_BLACKBERRIES:
-  name: '&rTiramisu su gervuogėmis'
+  name: 'Tiramisu su gervuogėmis'
   stats:
   - '&7&oAtstato &b&o9.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 TIRAMISU_WITH_RASPBERRIES:
-  name: '&rTiramisu su avietėmis'
+  name: 'Tiramisu su avietėmis'
   stats:
   - '&7&oAtstato &b&o9.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 TIRAMISU_WITH_STRAWBERRIES:
-  name: '&rTiramisu su braškėmis'
+  name: 'Tiramisu su braškėmis'
   stats:
   - '&7&oAtstato &b&o9.0 &7&oalkio taškų'
   type:
@@ -1636,45 +1617,45 @@ TOMATO:
   description:
   - '&7Šviežias egzotiško sodo derlius.'
   - '&7Valgykite žalią, spauskite sultis arba išvirkite patiekalą.'
-  name: '&4Pomidoras'
+  name: 'Pomidoras'
   type:
   - '&7&oMaistas'
 TOMATO_BUSH:
   description:
   - '&7Pasodinkite ant žemės ir jis lėtai noksta.'
   - '&7Prinokusį spustelėkite dešiniu, kad nuimtumėte derlių jo nesunaikindami.'
-  name: '&4Pomidorų augalas'
+  name: 'Pomidorų augalas'
   type:
   - '&7&oKomponentas'
 TOMATO_JUICE:
-  name: '&4Pomidorų sultys'
+  name: 'Pomidorų sultys'
   stats:
   - '&7&oAtstato &b&o3.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 TOMATO_SOUP:
-  name: '&4Pomidorų sriuba'
+  name: 'Pomidorų sriuba'
   stats:
   - '&7&oAtstato &b&o5.5 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 VEGETABLE_OIL:
-  name: '&rAugalinis aliejus'
+  name: 'Augalinis aliejus'
   type:
   - '&7&oKomponentas'
 WAFFLES:
-  name: '&rVafliai'
+  name: 'Vafliai'
   stats:
   - '&7&oAtstato &b&o6.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 WINE:
-  name: '&cVynas'
+  name: 'Vynas'
   stats:
   - '&7&oAtstato &b&o5.0 &7&oalkio taškų'
   type:
   - '&7&oMaistas'
 YEAST:
-  name: '&rMielės'
+  name: 'Mielės'
   type:
   - '&7&oKomponentas'

@@ -1,43 +1,42 @@
 ALUMINUM_ESSENCE:
   description:
-  - '&7Aluminium'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Aluminium)'
   type:
   - '&7&oMagies'
 ALUMINUM_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rAluminiumplant'
+  name: 'Aluminiumplant'
   type:
   - '&7&oMagies'
 APPLE_PEAR_CAKE:
-  name: '&cAppel-peerkoek'
+  name: 'Appel-peerkoek'
   stats:
   - '&7&oHerstel &b&o9.0 &7&oHonger'
   type:
   - '&7&oKos'
 BACON:
-  name: '&rSpek'
+  name: 'Spek'
   stats:
   - '&7&oHerstel &b&o1.5 &7&oHonger'
   type:
   - '&7&oKos'
 BACON_BURGER:
-  name: '&rSpekburger'
+  name: 'Spekburger'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
   - '&7&oKos'
 BACON_CHEESEBURGER:
-  name: '&rSpekkaasburger'
+  name: 'Spekkaasburger'
   stats:
   - '&7&oHerstel &b&o8.5 &7&oHonger'
   type:
   - '&7&oKos'
 BACON_SANDWICH:
-  name: '&rSpektoebroodjie'
+  name: 'Spektoebroodjie'
   stats:
   - '&7&oHerstel &b&o9.5 &7&oHonger'
   type:
@@ -45,13 +44,13 @@ BACON_SANDWICH:
 BACON_WRAPPED_CHEESE_FILLED_HOT_DOG:
   description:
   - '&7&o"Wanneer ek kok speel" - @Eyamaz'
-  name: '&rSpekgewikkelde kaasgevulde Worsbroodjie'
+  name: 'Spekgewikkelde kaasgevulde Worsbroodjie'
   stats:
   - '&7&oHerstel &b&o8.5 &7&oHonger'
   type:
   - '&7&oKos'
 BAGEL:
-  name: '&rBagel'
+  name: 'Bagel'
   stats:
   - '&7&oHerstel &b&o2.0 &7&oHonger'
   type:
@@ -59,7 +58,7 @@ BAGEL:
 BBQ_BACON_WRAPPED_HOT_DOG:
   description:
   - '&7&o"wil jy oor worsbroodjies gesels?" - @Pahimar'
-  name: '&rBBQ-spekgewikkelde Worsbroodjie'
+  name: 'BBQ-spekgewikkelde Worsbroodjie'
   stats:
   - '&7&oHerstel &b&o8.5 &7&oHonger'
   type:
@@ -67,23 +66,23 @@ BBQ_BACON_WRAPPED_HOT_DOG:
 BBQ_DOUBLE_BACON_WRAPPED_HOT_DOG_IN_A_TORTILLA_WITH_CHEESE:
   description:
   - '&7&o"Wanneer ek kok speel" - @Eyamaz'
-  name: '&rBBQ dubbelspekgewikkelde Worsbroodjie in ''n Tortilla met Kaas'
+  name: 'BBQ dubbelspekgewikkelde Worsbroodjie in ''n Tortilla met Kaas'
   stats:
   - '&7&oHerstel &b&o10.0 &7&oHonger'
   type:
   - '&7&oKos'
 BBQ_SAUCE:
-  name: '&cBBQ-sous'
+  name: 'BBQ-sous'
   type:
   - '&7&oKomponent'
 BISCUIT:
-  name: '&6Skon'
+  name: 'Skon'
   stats:
   - '&7&oHerstel &b&o2.0 &7&oHonger'
   type:
   - '&7&oKos'
 BISCUITS_GRAVY:
-  name: '&rSkons en Plaassous'
+  name: 'Skons en Plaassous'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
@@ -92,42 +91,42 @@ BLACKBERRY:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&8Braambessie'
+  name: 'Braambessie'
   type:
   - '&7&oKos'
 BLACKBERRY_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&8Braambessiestruik'
+  name: 'Braambessiestruik'
   type:
   - '&7&oKomponent'
 BLACKBERRY_COBBLER:
-  name: '&8Braambessiekruimelpoeding'
+  name: 'Braambessiekruimelpoeding'
   stats:
   - '&7&oHerstel &b&o6.0 &7&oHonger'
   type:
   - '&7&oKos'
 BLACKBERRY_JELLY_SANDWICH:
-  name: '&8Braambessiejellie-toebroodjie'
+  name: 'Braambessiejellie-toebroodjie'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
   - '&7&oKos'
 BLACKBERRY_JUICE:
-  name: '&8Braambessiesap'
+  name: 'Braambessiesap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 BLACKBERRY_PIE:
-  name: '&8Braambessiepastei'
+  name: 'Braambessiepastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 BLACKBERRY_SMOOTHIE:
-  name: '&8Braambessie-smoothie'
+  name: 'Braambessie-smoothie'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
@@ -136,18 +135,18 @@ BLACK_PEPPER:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&8Swartpeper'
+  name: 'Swartpeper'
   type:
   - '&7&oKos'
 BLACK_PEPPER_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&8Swartpeperplant'
+  name: 'Swartpeperplant'
   type:
   - '&7&oKomponent'
 BLT:
-  name: '&rSBT'
+  name: 'SBT'
   stats:
   - '&7&oHerstel &b&o9.0 &7&oHonger'
   type:
@@ -156,70 +155,70 @@ BLUEBERRY:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&9Bloubessie'
+  name: 'Bloubessie'
   type:
   - '&7&oKos'
 BLUEBERRY_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&9Bloubessiestruik'
+  name: 'Bloubessiestruik'
   type:
   - '&7&oKomponent'
 BLUEBERRY_CHEESECAKE:
-  name: '&9Bloubessiekaaskoek'
+  name: 'Bloubessiekaaskoek'
   stats:
   - '&7&oHerstel &b&o8.5 &7&oHonger'
   type:
   - '&7&oKos'
 BLUEBERRY_JELLY_SANDWICH:
-  name: '&9Bloubessiejellie-toebroodjie'
+  name: 'Bloubessiejellie-toebroodjie'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
   - '&7&oKos'
 BLUEBERRY_JUICE:
-  name: '&9Bloubessiesap'
+  name: 'Bloubessiesap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 BLUEBERRY_MUFFIN:
-  name: '&rBloubessiemuffin'
+  name: 'Bloubessiemuffin'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 BLUEBERRY_PANCAKES:
-  name: '&rBloubessiepannekoeke'
+  name: 'Bloubessiepannekoeke'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 BLUEBERRY_PIE:
-  name: '&9Bloubessiepastei'
+  name: 'Bloubessiepastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 BLUEBERRY_SMOOTHIE:
-  name: '&9Bloubessie-smoothie'
+  name: 'Bloubessie-smoothie'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
   - '&7&oKos'
 BOSTON_CREAM_PIE:
-  name: '&rBoston-roompastei'
+  name: 'Boston-roompastei'
   stats:
   - '&7&oHerstel &b&o4.5 &7&oHonger'
   type:
   - '&7&oKos'
 BROWN_SUGAR:
-  name: '&rBruinsuiker'
+  name: 'Bruinsuiker'
   type:
   - '&7&oKomponent'
 BURRITO:
-  name: '&rBurrito'
+  name: 'Burrito'
   stats:
   - '&7&oHerstel &b&o9.0 &7&oHonger'
   type:
@@ -228,30 +227,30 @@ CABBAGE:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&2Kool'
+  name: 'Kool'
   type:
   - '&7&oKos'
 CABBAGE_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&2Koolplant'
+  name: 'Koolplant'
   type:
   - '&7&oKomponent'
 CARROT_CAKE:
-  name: '&rWortelkoek'
+  name: 'Wortelkoek'
   stats:
   - '&7&oHerstel &b&o6.0 &7&oHonger'
   type:
   - '&7&oKos'
 CHEESEBURGER:
-  name: '&rKaasburger'
+  name: 'Kaasburger'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 CHEESECAKE:
-  name: '&rKaaskoek'
+  name: 'Kaaskoek'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
@@ -260,29 +259,29 @@ CHERRY:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&cKersie'
+  name: 'Kersie'
   type:
   - '&7&oKos'
 CHERRY_CHEESECAKE:
-  name: '&cKersiekaaskoek'
+  name: 'Kersiekaaskoek'
   stats:
   - '&7&oHerstel &b&o8.5 &7&oHonger'
   type:
   - '&7&oKos'
 CHERRY_ICED_TEA:
-  name: '&cKersie-ystee'
+  name: 'Kersie-ystee'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 CHERRY_JUICE:
-  name: '&cKersiesap'
+  name: 'Kersiesap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 CHERRY_PIE:
-  name: '&cKersiepastei'
+  name: 'Kersiepastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
@@ -291,71 +290,71 @@ CHERRY_SAPLING:
   description:
   - '&7Plant op grond om ''n vrugteboom te kweek.'
   - '&7Slaan die vrugteblokke wat dit dra om te oes.'
-  name: '&cKersiesaailing'
+  name: 'Kersiesaailing'
   type:
   - '&7&oKomponent'
 CHICKEN_BURGER:
-  name: '&rHoenderburger'
+  name: 'Hoenderburger'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
   - '&7&oKos'
 CHICKEN_BURRITO:
-  name: '&rHoenderburrito'
+  name: 'Hoenderburrito'
   stats:
   - '&7&oHerstel &b&o9.0 &7&oHonger'
   type:
   - '&7&oKos'
 CHICKEN_CHEESEBURGER:
-  name: '&rHoenderkaasburger'
+  name: 'Hoenderkaasburger'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 CHICKEN_CURRY:
-  name: '&rHoenderkerrie'
+  name: 'Hoenderkerrie'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
   - '&7&oKos'
 CHICKEN_POT_PIE:
-  name: '&rHoenderpotpastei'
+  name: 'Hoenderpotpastei'
   stats:
   - '&7&oHerstel &b&o8.5 &7&oHonger'
   type:
   - '&7&oKos'
 CHICKEN_SANDWICH:
-  name: '&rHoendertoebroodjie'
+  name: 'Hoendertoebroodjie'
   stats:
   - '&7&oHerstel &b&o5.5 &7&oHonger'
   type:
   - '&7&oKos'
 CHOCOLATE_BAR:
-  name: '&rSjokoladestaaf'
+  name: 'Sjokoladestaaf'
   stats:
   - '&7&oHerstel &b&o1.5 &7&oHonger'
   type:
   - '&7&oKos'
 CHOCOLATE_CAKE:
-  name: '&rSjokoladekoek'
+  name: 'Sjokoladekoek'
   stats:
   - '&7&oHerstel &b&o8.5 &7&oHonger'
   type:
   - '&7&oKos'
 CHOCOLATE_CHIP_MUFFIN:
-  name: '&rSjokoladeskyfiemuffin'
+  name: 'Sjokoladeskyfiemuffin'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 CHOCOLATE_PEAR_CAKE:
-  name: '&rSjokolade-peerkoek'
+  name: 'Sjokolade-peerkoek'
   stats:
   - '&7&oHerstel &b&o9.5 &7&oHonger'
   type:
   - '&7&oKos'
 CHOCOLATE_STRAWBERRY:
-  name: '&cSjokolade-aarbei'
+  name: 'Sjokolade-aarbei'
   stats:
   - '&7&oHerstel &b&o2.5 &7&oHonger'
   type:
@@ -364,51 +363,50 @@ CILANTRO:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&aKoljander'
+  name: 'Koljander'
   type:
   - '&7&oKos'
 CILANTRO_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&aKoljanderplant'
+  name: 'Koljanderplant'
   type:
   - '&7&oKomponent'
 CLUB_SANDWICH:
-  name: '&rKlubtoebroodjie'
+  name: 'Klubtoebroodjie'
   stats:
   - '&7&oHerstel &b&o9.5 &7&oHonger'
   type:
   - '&7&oKos'
 COAL_ESSENCE:
   description:
-  - '&7Steenkool'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Steenkool)'
   type:
   - '&7&oMagies'
 COAL_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rSteenkoolplant'
+  name: 'Steenkoolplant'
   type:
   - '&7&oMagies'
 COCONUT:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&6Klapper'
+  name: 'Klapper'
   type:
   - '&7&oKos'
 COCONUT_CHICKEN_CURRY:
-  name: '&rKlapperhoenderkerrie'
+  name: 'Klapperhoenderkerrie'
   stats:
   - '&7&oHerstel &b&o9.5 &7&oHonger'
   type:
   - '&7&oKos'
 COCONUT_MILK:
-  name: '&6Klappermelk'
+  name: 'Klappermelk'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
@@ -417,85 +415,84 @@ COCONUT_SAPLING:
   description:
   - '&7Plant op grond om ''n vrugteboom te kweek.'
   - '&7Slaan die vrugteblokke wat dit dra om te oes.'
-  name: '&6Klappersaailing'
+  name: 'Klappersaailing'
   type:
   - '&7&oKomponent'
 COPPER_ESSENCE:
   description:
-  - '&7Koper'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Koper)'
   type:
   - '&7&oMagies'
 COPPER_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rKoperplant'
+  name: 'Koperplant'
   type:
   - '&7&oMagies'
 CORN:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&6Mielie'
+  name: 'Mielie'
   type:
   - '&7&oKos'
 CORNMEAL:
-  name: '&rMieliemeel'
+  name: 'Mieliemeel'
   type:
   - '&7&oKomponent'
 CORN_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&6Mielieplant'
+  name: 'Mielieplant'
   type:
   - '&7&oKomponent'
 CORN_ON_THE_COB:
-  name: '&6Mielie op die Stronk'
+  name: 'Mielie op die Stronk'
   stats:
   - '&7&oHerstel &b&o4.5 &7&oHonger'
   type:
   - '&7&oKos'
 COUNTRY_GRAVY:
-  name: '&rPlaassous'
+  name: 'Plaassous'
   type:
   - '&7&oKomponent'
 COWBERRY:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&cRooibessie'
+  name: 'Rooibessie'
   type:
   - '&7&oKos'
 COWBERRY_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&cRooibessiestruik'
+  name: 'Rooibessiestruik'
   type:
   - '&7&oKomponent'
 COWBERRY_JELLY_SANDWICH:
-  name: '&cRooibessiejellie-toebroodjie'
+  name: 'Rooibessiejellie-toebroodjie'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
   - '&7&oKos'
 COWBERRY_JUICE:
-  name: '&cRooibessiesap'
+  name: 'Rooibessiesap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 COWBERRY_PIE:
-  name: '&cRooibessiepastei'
+  name: 'Rooibessiepastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 COWBERRY_SMOOTHIE:
-  name: '&cRooibessie-smoothie'
+  name: 'Rooibessie-smoothie'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
@@ -504,48 +501,48 @@ CRANBERRY:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&cVeenbessie'
+  name: 'Veenbessie'
   type:
   - '&7&oKos'
 CRANBERRY_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&cVeenbessiestruik'
+  name: 'Veenbessiestruik'
   type:
   - '&7&oKomponent'
 CRANBERRY_JELLY_SANDWICH:
-  name: '&cVeenbessiejellie-toebroodjie'
+  name: 'Veenbessiejellie-toebroodjie'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
   - '&7&oKos'
 CRANBERRY_JUICE:
-  name: '&cVeenbessiesap'
+  name: 'Veenbessiesap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 CRANBERRY_PIE:
-  name: '&cVeenbessiepastei'
+  name: 'Veenbessiepastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 CRANBERRY_SMOOTHIE:
-  name: '&cVeenbessie-smoothie'
+  name: 'Veenbessie-smoothie'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
   - '&7&oKos'
 CREAMED_CORN:
-  name: '&rRoomsmielies'
+  name: 'Roomsmielies'
   stats:
   - '&7&oHerstel &b&o4.0 &7&oHonger'
   type:
   - '&7&oKos'
 CREAM_COOKIE:
-  name: '&rRoomkoekie'
+  name: 'Roomkoekie'
   stats:
   - '&7&oHerstel &b&o6.0 &7&oHonger'
   type:
@@ -553,7 +550,7 @@ CREAM_COOKIE:
 CROOK:
   description:
   - '&7''n Houtskoffel wat gebruik word om tuinplante te oes.'
-  name: '&rHaakstok'
+  name: 'Haakstok'
   stats:
   - '&7+ &b25% &7Saailing-valtempo'
   type:
@@ -562,65 +559,63 @@ CURRY_LEAF:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&2Kerrieblaar'
+  name: 'Kerrieblaar'
   type:
   - '&7&oKos'
 CURRY_LEAF_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&2Kerrieblaarplant'
+  name: 'Kerrieblaarplant'
   type:
   - '&7&oKomponent'
 DELUXE_CHEESEBURGER:
-  name: '&rLuukse Kaasburger'
+  name: 'Luukse Kaasburger'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
   - '&7&oKos'
 DIAMOND_ESSENCE:
   description:
-  - '&7Diamant'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Diamant)'
   type:
   - '&7&oMagies'
 DIAMOND_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rDiamantplant'
+  name: 'Diamantplant'
   type:
   - '&7&oMagies'
 DIRT_ESSENCE:
   description:
-  - '&7Grond'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Grond)'
   type:
   - '&7&oMagies'
 DIRT_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rGrondplant'
+  name: 'Grondplant'
   type:
   - '&7&oMagies'
 DRAGON_FRUIT:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&dDraakvrug'
+  name: 'Draakvrug'
   type:
   - '&7&oKos'
 DRAGON_FRUIT_JUICE:
-  name: '&dDraakvrugsap'
+  name: 'Draakvrugsap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 DRAGON_FRUIT_PIE:
-  name: '&dDraakvrugpastei'
+  name: 'Draakvrugpastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
@@ -629,11 +624,11 @@ DRAGON_FRUIT_SAPLING:
   description:
   - '&7Plant op grond om ''n vrugteboom te kweek.'
   - '&7Slaan die vrugteblokke wat dit dra om te oes.'
-  name: '&dDraakvrugsaailing'
+  name: 'Draakvrugsaailing'
   type:
   - '&7&oKomponent'
 EGG_SALAD:
-  name: '&rEierslaai'
+  name: 'Eierslaai'
   stats:
   - '&7&oHerstel &b&o6.0 &7&oHonger'
   type:
@@ -642,82 +637,80 @@ ELDERBERRY:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&cVlierbessie'
+  name: 'Vlierbessie'
   type:
   - '&7&oKos'
 ELDERBERRY_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&cVlierbessiestruik'
+  name: 'Vlierbessiestruik'
   type:
   - '&7&oKomponent'
 ELDERBERRY_JELLY_SANDWICH:
-  name: '&cVlierbessiejellie-toebroodjie'
+  name: 'Vlierbessiejellie-toebroodjie'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
   - '&7&oKos'
 ELDERBERRY_JUICE:
-  name: '&cVlierbessiesap'
+  name: 'Vlierbessiesap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 ELDERBERRY_PIE:
-  name: '&cVlierbessiepastei'
+  name: 'Vlierbessiepastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 ELDERBERRY_SMOOTHIE:
-  name: '&cVlierbessie-smoothie'
+  name: 'Vlierbessie-smoothie'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
   - '&7&oKos'
 EMERALD_ESSENCE:
   description:
-  - '&7Smarag'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Smarag)'
   type:
   - '&7&oMagies'
 EMERALD_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rSmaragplant'
+  name: 'Smaragplant'
   type:
   - '&7&oMagies'
 ENDER_ESSENCE:
   description:
-  - '&7Ender'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Ender)'
   type:
   - '&7&oMagies'
 ENDER_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rEnderplant'
+  name: 'Enderplant'
   type:
   - '&7&oMagies'
 FISH_SANDWICH:
-  name: '&rVistoebroodjie'
+  name: 'Vistoebroodjie'
   stats:
   - '&7&oHerstel &b&o5.5 &7&oHonger'
   type:
   - '&7&oKos'
 FISH_TACO:
-  name: '&rVistaco'
+  name: 'Vistaco'
   stats:
   - '&7&oHerstel &b&o9.0 &7&oHonger'
   type:
   - '&7&oKos'
 FRIES:
-  name: '&rTjips'
+  name: 'Tjips'
   stats:
   - '&7&oHerstel &b&o6.0 &7&oHonger'
   type:
@@ -726,11 +719,11 @@ GARLIC:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&rKnoffel'
+  name: 'Knoffel'
   type:
   - '&7&oKos'
 GARLIC_BREAD:
-  name: '&rKnoffelbrood'
+  name: 'Knoffelbrood'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
@@ -739,83 +732,81 @@ GARLIC_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&rKnoffelplant'
+  name: 'Knoffelplant'
   type:
   - '&7&oKomponent'
 GARLIC_CHEESE_BREAD:
-  name: '&rKnoffelkaasbrood'
+  name: 'Knoffelkaasbrood'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 GLOWSTONE_ESSENCE:
   description:
-  - '&7Gloeiklip'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Gloeiklip)'
   type:
   - '&7&oMagies'
 GLOWSTONE_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rGloeiklipplant'
+  name: 'Gloeiklipplant'
   type:
   - '&7&oMagies'
 GOLD_ESSENCE:
   description:
-  - '&7Goud'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Goud)'
   type:
   - '&7&oMagies'
 GOLD_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rGoudplant'
+  name: 'Goudplant'
   type:
   - '&7&oMagies'
 GRAPE:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&cDruif'
+  name: 'Druif'
   type:
   - '&7&oKos'
 GRAPE_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&cDruifstruik'
+  name: 'Druifstruik'
   type:
   - '&7&oKomponent'
 GRAPE_JELLY_SANDWICH:
-  name: '&cDruiwejellie-toebroodjie'
+  name: 'Druiwejellie-toebroodjie'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
   - '&7&oKos'
 GRAPE_JUICE:
-  name: '&cDruiwesap'
+  name: 'Druiwesap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 GRAPE_PIE:
-  name: '&cDruiwepastei'
+  name: 'Druiwepastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 GRAPE_SALAD:
-  name: '&cDruiweslaai'
+  name: 'Druiweslaai'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
   - '&7&oKos'
 GRAPE_SMOOTHIE:
-  name: '&cDruiwe-smoothie'
+  name: 'Druiwe-smoothie'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
@@ -823,61 +814,60 @@ GRAPE_SMOOTHIE:
 GRASS_SEEDS:
   description:
   - '&7''n Hernubare bron van lang gras - sny dit vir saailinge en struiksade.'
-  name: '&rGrassade'
+  name: 'Grassade'
   type:
   - '&7&oToestel'
   usage:
   - '&7&oKan op Grond geplant word'
 GRILLED_SANDWICH:
-  name: '&rGeroosterde Toebroodjie'
+  name: 'Geroosterde Toebroodjie'
   stats:
   - '&7&oHerstel &b&o5.5 &7&oHonger'
   type:
   - '&7&oKos'
 HAMBURGER:
-  name: '&rHamburger'
+  name: 'Hamburger'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
   - '&7&oKos'
 HOT_CHOCOLATE:
-  name: '&6Warm Sjokolade'
+  name: 'Warm Sjokolade'
   stats:
   - '&7&oHerstel &b&o4.0 &7&oHonger'
   type:
   - '&7&oKos'
 HOT_DOG:
-  name: '&rWorsbroodjie'
+  name: 'Worsbroodjie'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
   - '&7&oKos'
 ICE_CREAM:
-  name: '&rRoomys'
+  name: 'Roomys'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
   - '&7&oKos'
 ICE_CUBE:
-  name: '&bYskubus'
+  name: 'Yskubus'
   type:
   - '&7&oKomponent'
 IRON_ESSENCE:
   description:
-  - '&7Yster'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Yster)'
   type:
   - '&7&oMagies'
 IRON_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rYsterplant'
+  name: 'Ysterplant'
   type:
   - '&7&oMagies'
 JAMMY_DODGER:
-  name: '&cKonfytkoekie'
+  name: 'Konfytkoekie'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
@@ -885,59 +875,57 @@ JAMMY_DODGER:
 KITCHEN:
   description:
   - '&a&oJy kan ''n klomp verskillende lekkernye hier maak!'
-  name: '&eKombuis'
+  name: 'Kombuis'
   type:
   - '&7&oMultiblok'
   usage:
   - '&a&oDie resultaat gaan in die Oond se uitsetgleuf'
 LAMINGTON:
-  name: '&rLamington'
+  name: 'Lamington'
   stats:
   - '&7&oHerstel &b&o9.0 &7&oHonger'
   type:
   - '&7&oKos'
 LAPIS_ESSENCE:
   description:
-  - '&7Lapis'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Lapis)'
   type:
   - '&7&oMagies'
 LAPIS_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rLapisplant'
+  name: 'Lapisplant'
   type:
   - '&7&oMagies'
 LASAGNA:
-  name: '&rLasagne'
+  name: 'Lasagne'
   stats:
   - '&7&oHerstel &b&o8.5 &7&oHonger'
   type:
   - '&7&oKos'
 LEAD_ESSENCE:
   description:
-  - '&7Lood'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Lood)'
   type:
   - '&7&oMagies'
 LEAD_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rLoodplant'
+  name: 'Loodplant'
   type:
   - '&7&oMagies'
 LEAFY_CHICKEN_SANDWICH:
-  name: '&rBlaarryke Hoendertoebroodjie'
+  name: 'Blaarryke Hoendertoebroodjie'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 LEAFY_FISH_SANDWICH:
-  name: '&rBlaarryke Vistoebroodjie'
+  name: 'Blaarryke Vistoebroodjie'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
@@ -946,29 +934,29 @@ LEMON:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&eSuurlemoen'
+  name: 'Suurlemoen'
   type:
   - '&7&oKos'
 LEMONADE:
-  name: '&eLimonade'
+  name: 'Limonade'
   stats:
   - '&7&oHerstel &b&o4.0 &7&oHonger'
   type:
   - '&7&oKos'
 LEMON_ICED_TEA:
-  name: '&eSuurlemoen-ystee'
+  name: 'Suurlemoen-ystee'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 LEMON_JUICE:
-  name: '&eSuurlemoensap'
+  name: 'Suurlemoensap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 LEMON_PIE:
-  name: '&eSuurlemoenpastei'
+  name: 'Suurlemoenpastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
@@ -977,38 +965,38 @@ LEMON_SAPLING:
   description:
   - '&7Plant op grond om ''n vrugteboom te kweek.'
   - '&7Slaan die vrugteblokke wat dit dra om te oes.'
-  name: '&eSuurlemoensaailing'
+  name: 'Suurlemoensaailing'
   type:
   - '&7&oKomponent'
 LETTUCE:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&2Blaarslaai'
+  name: 'Blaarslaai'
   type:
   - '&7&oKos'
 LETTUCE_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&2Blaarslaaiplant'
+  name: 'Blaarslaaiplant'
   type:
   - '&7&oKomponent'
 LIME:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&aLemmetjie'
+  name: 'Lemmetjie'
   type:
   - '&7&oKos'
 LIME_JUICE:
-  name: '&aLemmetjiesap'
+  name: 'Lemmetjiesap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 LIME_PIE:
-  name: '&aLemmetjiepastei'
+  name: 'Lemmetjiepastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
@@ -1017,70 +1005,69 @@ LIME_SAPLING:
   description:
   - '&7Plant op grond om ''n vrugteboom te kweek.'
   - '&7Slaan die vrugteblokke wat dit dra om te oes.'
-  name: '&aLemmetjiesaailing'
+  name: 'Lemmetjiesaailing'
   type:
   - '&7&oKomponent'
 LIME_SMOOTHIE:
-  name: '&aLemmetjie-smoothie'
+  name: 'Lemmetjie-smoothie'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
   - '&7&oKos'
 MAYO:
-  name: '&rMayonnaise'
+  name: 'Mayonnaise'
   type:
   - '&7&oKomponent'
 MOLASSES:
-  name: '&8Melasse'
+  name: 'Melasse'
   type:
   - '&7&oKomponent'
 MUSTARD:
-  name: '&eMosterd'
+  name: 'Mosterd'
   type:
   - '&7&oKomponent'
 MUSTARD_SEED:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&eMosterdsaad'
+  name: 'Mosterdsaad'
   type:
   - '&7&oKos'
 MUSTARD_SEED_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&eMosterdsaadplant'
+  name: 'Mosterdsaadplant'
   type:
   - '&7&oKomponent'
 NETHERITE_ESSENCE:
   description:
-  - '&7Netheriet'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Netheriet)'
   type:
   - '&7&oMagies'
 NETHERITE_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rNetherietplant'
+  name: 'Netherietplant'
   type:
   - '&7&oMagies'
 OAK_APPLE:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&cEikeappel'
+  name: 'Eikeappel'
   type:
   - '&7&oKos'
 OAK_APPLE_JUICE:
-  name: '&cEikeappelsap'
+  name: 'Eikeappelsap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 OAK_APPLE_PIE:
-  name: '&cEikeappelpastei'
+  name: 'Eikeappelpastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
@@ -1089,52 +1076,51 @@ OAK_APPLE_SAPLING:
   description:
   - '&7Plant op grond om ''n vrugteboom te kweek.'
   - '&7Slaan die vrugteblokke wat dit dra om te oes.'
-  name: '&cEikeappelsaailing'
+  name: 'Eikeappelsaailing'
   type:
   - '&7&oKomponent'
 OBSIDIAN_ESSENCE:
   description:
-  - '&7Obsidiaan'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Obsidiaan)'
   type:
   - '&7&oMagies'
 OBSIDIAN_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rObsidiaanplant'
+  name: 'Obsidiaanplant'
   type:
   - '&7&oMagies'
 ONION:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&cUi'
+  name: 'Ui'
   type:
   - '&7&oKos'
 ONION_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&cUieplant'
+  name: 'Uieplant'
   type:
   - '&7&oKomponent'
 ORANGE:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&6Lemoen'
+  name: 'Lemoen'
   type:
   - '&7&oKos'
 ORANGE_JUICE:
-  name: '&6Lemoensap'
+  name: 'Lemoensap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 ORANGE_PIE:
-  name: '&6Lemoenpastei'
+  name: 'Lemoenpastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
@@ -1143,17 +1129,17 @@ ORANGE_SAPLING:
   description:
   - '&7Plant op grond om ''n vrugteboom te kweek.'
   - '&7Slaan die vrugteblokke wat dit dra om te oes.'
-  name: '&6Lemoensaailing'
+  name: 'Lemoensaailing'
   type:
   - '&7&oKomponent'
 PANCAKES:
-  name: '&rPannekoeke'
+  name: 'Pannekoeke'
   stats:
   - '&7&oHerstel &b&o6.0 &7&oHonger'
   type:
   - '&7&oKos'
 PAVLOVA:
-  name: '&rPavlova'
+  name: 'Pavlova'
   stats:
   - '&7&oHerstel &b&o9.0 &7&oHonger'
   type:
@@ -1162,23 +1148,23 @@ PEACH:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&5Perske'
+  name: 'Perske'
   type:
   - '&7&oKos'
 PEACH_ICED_TEA:
-  name: '&dPerske-ystee'
+  name: 'Perske-ystee'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 PEACH_JUICE:
-  name: '&5Perskesap'
+  name: 'Perskesap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 PEACH_PIE:
-  name: '&5Perskepastei'
+  name: 'Perskepastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
@@ -1187,24 +1173,24 @@ PEACH_SAPLING:
   description:
   - '&7Plant op grond om ''n vrugteboom te kweek.'
   - '&7Slaan die vrugteblokke wat dit dra om te oes.'
-  name: '&5Perskesaailing'
+  name: 'Perskesaailing'
   type:
   - '&7&oKomponent'
 PEAR:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&aPeer'
+  name: 'Peer'
   type:
   - '&7&oKos'
 PEAR_JUICE:
-  name: '&aPeersap'
+  name: 'Peersap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 PEAR_PIE:
-  name: '&aPeerpastei'
+  name: 'Peerpastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
@@ -1213,11 +1199,11 @@ PEAR_SAPLING:
   description:
   - '&7Plant op grond om ''n vrugteboom te kweek.'
   - '&7Slaan die vrugteblokke wat dit dra om te oes.'
-  name: '&aPeersaailing'
+  name: 'Peersaailing'
   type:
   - '&7&oKomponent'
 PINACOLADA:
-  name: '&6Pinacolada'
+  name: 'Pinacolada'
   stats:
   - '&7&oHerstel &b&o7.0 &7&oHonger'
   type:
@@ -1226,24 +1212,24 @@ PINEAPPLE:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&6Pynappel'
+  name: 'Pynappel'
   type:
   - '&7&oKos'
 PINEAPPLE_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&6Pynappelplant'
+  name: 'Pynappelplant'
   type:
   - '&7&oKomponent'
 PINEAPPLE_JUICE:
-  name: '&6Pynappelsap'
+  name: 'Pynappelsap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 PINEAPPLE_SMOOTHIE:
-  name: '&6Pynappel-smoothie'
+  name: 'Pynappel-smoothie'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
@@ -1252,17 +1238,17 @@ PLUM:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&5Pruim'
+  name: 'Pruim'
   type:
   - '&7&oKos'
 PLUM_JUICE:
-  name: '&5Pruimsap'
+  name: 'Pruimsap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 PLUM_PIE:
-  name: '&5Pruimpastei'
+  name: 'Pruimpastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
@@ -1271,24 +1257,24 @@ PLUM_SAPLING:
   description:
   - '&7Plant op grond om ''n vrugteboom te kweek.'
   - '&7Slaan die vrugteblokke wat dit dra om te oes.'
-  name: '&5Pruimsaailing'
+  name: 'Pruimsaailing'
   type:
   - '&7&oKomponent'
 POMEGRANATE:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&4Granaat'
+  name: 'Granaat'
   type:
   - '&7&oKos'
 POMEGRANATE_JUICE:
-  name: '&4Granaatsap'
+  name: 'Granaatsap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 POMEGRANATE_PIE:
-  name: '&4Granaatpastei'
+  name: 'Granaatpastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
@@ -1297,253 +1283,249 @@ POMEGRANATE_SAPLING:
   description:
   - '&7Plant op grond om ''n vrugteboom te kweek.'
   - '&7Slaan die vrugteblokke wat dit dra om te oes.'
-  name: '&4Granaatsaailing'
+  name: 'Granaatsaailing'
   type:
   - '&7&oKomponent'
 POPCORN:
-  name: '&rSpringmielies'
+  name: 'Springmielies'
   stats:
   - '&7&oHerstel &b&o4.0 &7&oHonger'
   type:
   - '&7&oKos'
 POTATO_SALAD:
-  name: '&rAartappelslaai'
+  name: 'Aartappelslaai'
   stats:
   - '&7&oHerstel &b&o6.0 &7&oHonger'
   type:
   - '&7&oKos'
 PUMPKIN_BREAD:
-  name: '&rPampoenbrood'
+  name: 'Pampoenbrood'
   stats:
   - '&7&oHerstel &b&o4.0 &7&oHonger'
   type:
   - '&7&oKos'
 PUMPKIN_CHEESECAKE:
-  name: '&6Pampoenkaaskoek'
+  name: 'Pampoenkaaskoek'
   stats:
   - '&7&oHerstel &b&o8.5 &7&oHonger'
   type:
   - '&7&oKos'
 PUMPKIN_MUFFIN:
-  name: '&rPampoenmuffin'
+  name: 'Pampoenmuffin'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 QUARTZ_ESSENCE:
   description:
-  - '&7Kwarts'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Kwarts)'
   type:
   - '&7&oMagies'
 QUARTZ_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rKwartsplant'
+  name: 'Kwartsplant'
   type:
   - '&7&oMagies'
 RASPBERRY:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&dFramboos'
+  name: 'Framboos'
   type:
   - '&7&oKos'
 RASPBERRY_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&dFramboosstruik'
+  name: 'Framboosstruik'
   type:
   - '&7&oKomponent'
 RASPBERRY_ICED_TEA:
-  name: '&dFramboos-ystee'
+  name: 'Framboos-ystee'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 RASPBERRY_JELLY_SANDWICH:
-  name: '&dFramboosjellie-toebroodjie'
+  name: 'Framboosjellie-toebroodjie'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
   - '&7&oKos'
 RASPBERRY_JUICE:
-  name: '&dFramboossap'
+  name: 'Framboossap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 RASPBERRY_PIE:
-  name: '&dFramboospastei'
+  name: 'Framboospastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 RASPBERRY_SMOOTHIE:
-  name: '&dFramboos-smoothie'
+  name: 'Framboos-smoothie'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
   - '&7&oKos'
 REDSTONE_ESSENCE:
   description:
-  - '&7Rooiklip'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Rooiklip)'
   type:
   - '&7&oMagies'
 REDSTONE_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rRooiklipplant'
+  name: 'Rooiklipplant'
   type:
   - '&7&oMagies'
 RED_BELL_PEPPER:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&cRooi Soetrissie'
+  name: 'Rooi Soetrissie'
   type:
   - '&7&oKos'
 RED_BELL_PEPPER_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&cRooi Soetrissieplant'
+  name: 'Rooi Soetrissieplant'
   type:
   - '&7&oKomponent'
 SALTY_POPCORN:
-  name: '&rSpringmielies &7(Sout)'
+  name: 'Springmielies (Sout)'
   stats:
   - '&7&oHerstel &b&o6.0 &7&oHonger'
   type:
   - '&7&oKos'
 SANDWICH:
-  name: '&rToebroodjie'
+  name: 'Toebroodjie'
   stats:
   - '&7&oHerstel &b&o9.5 &7&oHonger'
   type:
   - '&7&oKos'
 SHEPARDS_PIE:
-  name: '&rHerderspastei'
+  name: 'Herderspastei'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
   - '&7&oKos'
 SILVER_ESSENCE:
   description:
-  - '&7Silwer'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Silwer)'
   type:
   - '&7&oMagies'
 SILVER_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rSilwerplant'
+  name: 'Silwerplant'
   type:
   - '&7&oMagies'
 SLIME_ESSENCE:
   description:
-  - '&7Slym'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Slym)'
   type:
   - '&7&oMagies'
 SLIME_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rSlymplant'
+  name: 'Slymplant'
   type:
   - '&7&oMagies'
 STRAWBERRY:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&4Aarbei'
+  name: 'Aarbei'
   type:
   - '&7&oKos'
 STRAWBERRY_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&4Aarbeistruik'
+  name: 'Aarbeistruik'
   type:
   - '&7&oKomponent'
 STRAWBERRY_ICED_TEA:
-  name: '&4Aarbei-ystee'
+  name: 'Aarbei-ystee'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 STRAWBERRY_JELLY_SANDWICH:
-  name: '&4Aarbeijellie-toebroodjie'
+  name: 'Aarbeijellie-toebroodjie'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
   - '&7&oKos'
 STRAWBERRY_JUICE:
-  name: '&4Aarbeisap'
+  name: 'Aarbeisap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 STRAWBERRY_PIE:
-  name: '&4Aarbeipastei'
+  name: 'Aarbeipastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 STRAWBERRY_SALAD:
-  name: '&cAarbeislaai'
+  name: 'Aarbeislaai'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
   - '&7&oKos'
 STRAWBERRY_SMOOTHIE:
-  name: '&4Aarbei-smoothie'
+  name: 'Aarbei-smoothie'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
   - '&7&oKos'
 STREET_TACO:
-  name: '&rStraattaco'
+  name: 'Straattaco'
   stats:
   - '&7&oHerstel &b&o9.0 &7&oHonger'
   type:
   - '&7&oKos'
 STUFFED_RED_BELL_PEPPER:
-  name: '&cGevulde Rooi Soetrissie'
+  name: 'Gevulde Rooi Soetrissie'
   stats:
   - '&7&oHerstel &b&o7.0 &7&oHonger'
   type:
   - '&7&oKos'
 SWEETENED_PEAR_CHEESECAKE:
-  name: '&6Versoete Peerkaaskoek'
+  name: 'Versoete Peerkaaskoek'
   stats:
   - '&7&oHerstel &b&o9.0 &7&oHonger'
   type:
   - '&7&oKos'
 SWEETENED_TEA:
-  name: '&aVersoete Tee'
+  name: 'Versoete Tee'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 SWEET_BERRY_PANCAKES:
-  name: '&rSoetbessiepannekoeke'
+  name: 'Soetbessiepannekoeke'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 SWEET_POPCORN:
-  name: '&rSpringmielies &7(Soet)'
+  name: 'Springmielies (Soet)'
   stats:
   - '&7&oHerstel &b&o6.0 &7&oHonger'
   type:
@@ -1552,24 +1534,24 @@ SWEET_POTATO:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&6Patat'
+  name: 'Patat'
   type:
   - '&7&oKos'
 SWEET_POTATO_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&6Patatplant'
+  name: 'Patatplant'
   type:
   - '&7&oKomponent'
 SWEET_POTATO_PIE:
-  name: '&rPatatpastei'
+  name: 'Patatpastei'
   stats:
   - '&7&oHerstel &b&o6.5 &7&oHonger'
   type:
   - '&7&oKos'
 TACO:
-  name: '&rTaco'
+  name: 'Taco'
   stats:
   - '&7&oHerstel &b&o9.0 &7&oHonger'
   type:
@@ -1578,56 +1560,55 @@ TEA_LEAF:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&aTeeblaar'
+  name: 'Teeblaar'
   type:
   - '&7&oKos'
 TEA_LEAF_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&aTeeblaarplant'
+  name: 'Teeblaarplant'
   type:
   - '&7&oKomponent'
 THAI_TEA:
-  name: '&6Thaise Tee'
+  name: 'Thaise Tee'
   stats:
   - '&7&oHerstel &b&o7.0 &7&oHonger'
   type:
   - '&7&oKos'
 TIN_ESSENCE:
   description:
-  - '&7Tin'
   - '&7Vervaardig dit tot die passende Plant om die hulpbron te kweek.'
-  name: '&rMagiese Essens'
+  name: 'Magiese Essens (Tin)'
   type:
   - '&7&oMagies'
 TIN_PLANT:
   description:
   - '&7''n Magiese gewas. Plant op grond en laat dit groei, oes dit dan vir sy hulpbron.'
   - '&7Hoër vlakke benodig die vorige vlak se plant in die resep.'
-  name: '&rTinplant'
+  name: 'Tinplant'
   type:
   - '&7&oMagies'
 TIRAMISU:
-  name: '&rTiramisu'
+  name: 'Tiramisu'
   stats:
   - '&7&oHerstel &b&o8.0 &7&oHonger'
   type:
   - '&7&oKos'
 TIRAMISU_WITH_BLACKBERRIES:
-  name: '&rTiramisu met Braambessies'
+  name: 'Tiramisu met Braambessies'
   stats:
   - '&7&oHerstel &b&o9.0 &7&oHonger'
   type:
   - '&7&oKos'
 TIRAMISU_WITH_RASPBERRIES:
-  name: '&rTiramisu met Frambose'
+  name: 'Tiramisu met Frambose'
   stats:
   - '&7&oHerstel &b&o9.0 &7&oHonger'
   type:
   - '&7&oKos'
 TIRAMISU_WITH_STRAWBERRIES:
-  name: '&rTiramisu met Aarbeie'
+  name: 'Tiramisu met Aarbeie'
   stats:
   - '&7&oHerstel &b&o9.0 &7&oHonger'
   type:
@@ -1636,45 +1617,45 @@ TOMATO:
   description:
   - '&7''n Vars oes uit die Eksotiese Tuin.'
   - '&7Eet dit rou, pers dit tot sap, of kook dit in ''n gereg.'
-  name: '&4Tamatie'
+  name: 'Tamatie'
   type:
   - '&7&oKos'
 TOMATO_BUSH:
   description:
   - '&7Plant op grond en dit word stadig ryp.'
   - '&7Regsklik wanneer dit ryp is om te oes sonder om dit te vernietig.'
-  name: '&4Tamatieplant'
+  name: 'Tamatieplant'
   type:
   - '&7&oKomponent'
 TOMATO_JUICE:
-  name: '&4Tamatiesap'
+  name: 'Tamatiesap'
   stats:
   - '&7&oHerstel &b&o3.0 &7&oHonger'
   type:
   - '&7&oKos'
 TOMATO_SOUP:
-  name: '&4Tamatiesop'
+  name: 'Tamatiesop'
   stats:
   - '&7&oHerstel &b&o5.5 &7&oHonger'
   type:
   - '&7&oKos'
 VEGETABLE_OIL:
-  name: '&rGroente-olie'
+  name: 'Groente-olie'
   type:
   - '&7&oKomponent'
 WAFFLES:
-  name: '&rWafels'
+  name: 'Wafels'
   stats:
   - '&7&oHerstel &b&o6.0 &7&oHonger'
   type:
   - '&7&oKos'
 WINE:
-  name: '&cWyn'
+  name: 'Wyn'
   stats:
   - '&7&oHerstel &b&o5.0 &7&oHonger'
   type:
   - '&7&oKos'
 YEAST:
-  name: '&rGis'
+  name: 'Gis'
   type:
   - '&7&oKomponent'

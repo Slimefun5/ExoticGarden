@@ -1,43 +1,42 @@
 ALUMINUM_ESSENCE:
   description:
-  - '&7Alumiini'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Alumiini)'
   type:
   - '&7&oMaaginen'
 ALUMINUM_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rAlumiinikasvi'
+  name: 'Alumiinikasvi'
   type:
   - '&7&oMaaginen'
 APPLE_PEAR_CAKE:
-  name: '&cOmena-päärynäkakku'
+  name: 'Omena-päärynäkakku'
   stats:
   - '&7&oPalauttaa &b&o9.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 BACON:
-  name: '&rPekoni'
+  name: 'Pekoni'
   stats:
   - '&7&oPalauttaa &b&o1.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 BACON_BURGER:
-  name: '&rPekonihampurilainen'
+  name: 'Pekonihampurilainen'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 BACON_CHEESEBURGER:
-  name: '&rPekonijuustohampurilainen'
+  name: 'Pekonijuustohampurilainen'
   stats:
   - '&7&oPalauttaa &b&o8.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 BACON_SANDWICH:
-  name: '&rPekonivoileipä'
+  name: 'Pekonivoileipä'
   stats:
   - '&7&oPalauttaa &b&o9.5 &7&onälkää'
   type:
@@ -45,13 +44,13 @@ BACON_SANDWICH:
 BACON_WRAPPED_CHEESE_FILLED_HOT_DOG:
   description:
   - '&7&o"Kun kokkailen" - @Eyamaz'
-  name: '&rPekoniin kierretty juustotäytteinen hodari'
+  name: 'Pekoniin kierretty juustotäytteinen hodari'
   stats:
   - '&7&oPalauttaa &b&o8.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 BAGEL:
-  name: '&rBagel'
+  name: 'Bagel'
   stats:
   - '&7&oPalauttaa &b&o2.0 &7&onälkää'
   type:
@@ -59,7 +58,7 @@ BAGEL:
 BBQ_BACON_WRAPPED_HOT_DOG:
   description:
   - '&7&o"haluatko jutella hodareista?" - @Pahimar'
-  name: '&rBBQ-pekoniin kierretty hodari'
+  name: 'BBQ-pekoniin kierretty hodari'
   stats:
   - '&7&oPalauttaa &b&o8.5 &7&onälkää'
   type:
@@ -67,23 +66,23 @@ BBQ_BACON_WRAPPED_HOT_DOG:
 BBQ_DOUBLE_BACON_WRAPPED_HOT_DOG_IN_A_TORTILLA_WITH_CHEESE:
   description:
   - '&7&o"Kun kokkailen" - @Eyamaz'
-  name: '&rBBQ-tuplapekoniin kierretty hodari tortillassa juuston kanssa'
+  name: 'BBQ-tuplapekoniin kierretty hodari tortillassa juuston kanssa'
   stats:
   - '&7&oPalauttaa &b&o10.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 BBQ_SAUCE:
-  name: '&cBBQ-kastike'
+  name: 'BBQ-kastike'
   type:
   - '&7&oKomponentti'
 BISCUIT:
-  name: '&6Teeleipä'
+  name: 'Teeleipä'
   stats:
   - '&7&oPalauttaa &b&o2.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 BISCUITS_GRAVY:
-  name: '&rTeeleipiä ja maalaiskastiketta'
+  name: 'Teeleipiä ja maalaiskastiketta'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
@@ -92,42 +91,42 @@ BLACKBERRY:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&8Karhunvatukka'
+  name: 'Karhunvatukka'
   type:
   - '&7&oRuoka'
 BLACKBERRY_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&8Karhunvatukkapensas'
+  name: 'Karhunvatukkapensas'
   type:
   - '&7&oKomponentti'
 BLACKBERRY_COBBLER:
-  name: '&8Karhunvatukkamurupaistos'
+  name: 'Karhunvatukkamurupaistos'
   stats:
   - '&7&oPalauttaa &b&o6.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 BLACKBERRY_JELLY_SANDWICH:
-  name: '&8Karhunvatukkahyytelövoileipä'
+  name: 'Karhunvatukkahyytelövoileipä'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 BLACKBERRY_JUICE:
-  name: '&8Karhunvatukkamehu'
+  name: 'Karhunvatukkamehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 BLACKBERRY_PIE:
-  name: '&8Karhunvatukkapiirakka'
+  name: 'Karhunvatukkapiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 BLACKBERRY_SMOOTHIE:
-  name: '&8Karhunvatukkasmoothie'
+  name: 'Karhunvatukkasmoothie'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
@@ -136,18 +135,18 @@ BLACK_PEPPER:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&8Mustapippuri'
+  name: 'Mustapippuri'
   type:
   - '&7&oRuoka'
 BLACK_PEPPER_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&8Mustapippurikasvi'
+  name: 'Mustapippurikasvi'
   type:
   - '&7&oKomponentti'
 BLT:
-  name: '&rBLT-voileipä'
+  name: 'BLT-voileipä'
   stats:
   - '&7&oPalauttaa &b&o9.0 &7&onälkää'
   type:
@@ -156,70 +155,70 @@ BLUEBERRY:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&9Mustikka'
+  name: 'Mustikka'
   type:
   - '&7&oRuoka'
 BLUEBERRY_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&9Mustikkapensas'
+  name: 'Mustikkapensas'
   type:
   - '&7&oKomponentti'
 BLUEBERRY_CHEESECAKE:
-  name: '&9Mustikkajuustokakku'
+  name: 'Mustikkajuustokakku'
   stats:
   - '&7&oPalauttaa &b&o8.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 BLUEBERRY_JELLY_SANDWICH:
-  name: '&9Mustikkahyytelövoileipä'
+  name: 'Mustikkahyytelövoileipä'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 BLUEBERRY_JUICE:
-  name: '&9Mustikkamehu'
+  name: 'Mustikkamehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 BLUEBERRY_MUFFIN:
-  name: '&rMustikkamuffinssi'
+  name: 'Mustikkamuffinssi'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 BLUEBERRY_PANCAKES:
-  name: '&rMustikkapannukakut'
+  name: 'Mustikkapannukakut'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 BLUEBERRY_PIE:
-  name: '&9Mustikkapiirakka'
+  name: 'Mustikkapiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 BLUEBERRY_SMOOTHIE:
-  name: '&9Mustikkasmoothie'
+  name: 'Mustikkasmoothie'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 BOSTON_CREAM_PIE:
-  name: '&rBostonin kermakakku'
+  name: 'Bostonin kermakakku'
   stats:
   - '&7&oPalauttaa &b&o4.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 BROWN_SUGAR:
-  name: '&rRuskea sokeri'
+  name: 'Ruskea sokeri'
   type:
   - '&7&oKomponentti'
 BURRITO:
-  name: '&rBurrito'
+  name: 'Burrito'
   stats:
   - '&7&oPalauttaa &b&o9.0 &7&onälkää'
   type:
@@ -228,30 +227,30 @@ CABBAGE:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&2Kaali'
+  name: 'Kaali'
   type:
   - '&7&oRuoka'
 CABBAGE_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&2Kaalikasvi'
+  name: 'Kaalikasvi'
   type:
   - '&7&oKomponentti'
 CARROT_CAKE:
-  name: '&rPorkkanakakku'
+  name: 'Porkkanakakku'
   stats:
   - '&7&oPalauttaa &b&o6.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHEESEBURGER:
-  name: '&rJuustohampurilainen'
+  name: 'Juustohampurilainen'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHEESECAKE:
-  name: '&rJuustokakku'
+  name: 'Juustokakku'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
@@ -260,29 +259,29 @@ CHERRY:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&cKirsikka'
+  name: 'Kirsikka'
   type:
   - '&7&oRuoka'
 CHERRY_CHEESECAKE:
-  name: '&cKirsikkajuustokakku'
+  name: 'Kirsikkajuustokakku'
   stats:
   - '&7&oPalauttaa &b&o8.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHERRY_ICED_TEA:
-  name: '&cKirsikkajäätee'
+  name: 'Kirsikkajäätee'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHERRY_JUICE:
-  name: '&cKirsikkamehu'
+  name: 'Kirsikkamehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHERRY_PIE:
-  name: '&cKirsikkapiirakka'
+  name: 'Kirsikkapiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
@@ -291,71 +290,71 @@ CHERRY_SAPLING:
   description:
   - '&7Istuta multaan kasvattaaksesi hedelmäpuun.'
   - '&7Lyö sen kantamia hedelmäpalikoita korjataksesi sadon.'
-  name: '&cKirsikkataimi'
+  name: 'Kirsikkataimi'
   type:
   - '&7&oKomponentti'
 CHICKEN_BURGER:
-  name: '&rKanahampurilainen'
+  name: 'Kanahampurilainen'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHICKEN_BURRITO:
-  name: '&rKanaburrito'
+  name: 'Kanaburrito'
   stats:
   - '&7&oPalauttaa &b&o9.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHICKEN_CHEESEBURGER:
-  name: '&rKanajuustohampurilainen'
+  name: 'Kanajuustohampurilainen'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHICKEN_CURRY:
-  name: '&rKanacurry'
+  name: 'Kanacurry'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHICKEN_POT_PIE:
-  name: '&rKanapiiras'
+  name: 'Kanapiiras'
   stats:
   - '&7&oPalauttaa &b&o8.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHICKEN_SANDWICH:
-  name: '&rKanavoileipä'
+  name: 'Kanavoileipä'
   stats:
   - '&7&oPalauttaa &b&o5.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHOCOLATE_BAR:
-  name: '&rSuklaapatukka'
+  name: 'Suklaapatukka'
   stats:
   - '&7&oPalauttaa &b&o1.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHOCOLATE_CAKE:
-  name: '&rSuklaakakku'
+  name: 'Suklaakakku'
   stats:
   - '&7&oPalauttaa &b&o8.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHOCOLATE_CHIP_MUFFIN:
-  name: '&rSuklaahippumuffinssi'
+  name: 'Suklaahippumuffinssi'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHOCOLATE_PEAR_CAKE:
-  name: '&rSuklaa-päärynäkakku'
+  name: 'Suklaa-päärynäkakku'
   stats:
   - '&7&oPalauttaa &b&o9.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 CHOCOLATE_STRAWBERRY:
-  name: '&cSuklaamansikka'
+  name: 'Suklaamansikka'
   stats:
   - '&7&oPalauttaa &b&o2.5 &7&onälkää'
   type:
@@ -364,51 +363,50 @@ CILANTRO:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&aKorianteri'
+  name: 'Korianteri'
   type:
   - '&7&oRuoka'
 CILANTRO_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&aKorianterikasvi'
+  name: 'Korianterikasvi'
   type:
   - '&7&oKomponentti'
 CLUB_SANDWICH:
-  name: '&rClub-voileipä'
+  name: 'Club-voileipä'
   stats:
   - '&7&oPalauttaa &b&o9.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 COAL_ESSENCE:
   description:
-  - '&7Kivihiili'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Kivihiili)'
   type:
   - '&7&oMaaginen'
 COAL_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rKivihiilikasvi'
+  name: 'Kivihiilikasvi'
   type:
   - '&7&oMaaginen'
 COCONUT:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&6Kookospähkinä'
+  name: 'Kookospähkinä'
   type:
   - '&7&oRuoka'
 COCONUT_CHICKEN_CURRY:
-  name: '&rKookos-kanacurry'
+  name: 'Kookos-kanacurry'
   stats:
   - '&7&oPalauttaa &b&o9.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 COCONUT_MILK:
-  name: '&6Kookosmaito'
+  name: 'Kookosmaito'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
@@ -417,85 +415,84 @@ COCONUT_SAPLING:
   description:
   - '&7Istuta multaan kasvattaaksesi hedelmäpuun.'
   - '&7Lyö sen kantamia hedelmäpalikoita korjataksesi sadon.'
-  name: '&6Kookostaimi'
+  name: 'Kookostaimi'
   type:
   - '&7&oKomponentti'
 COPPER_ESSENCE:
   description:
-  - '&7Kupari'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Kupari)'
   type:
   - '&7&oMaaginen'
 COPPER_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rKuparikasvi'
+  name: 'Kuparikasvi'
   type:
   - '&7&oMaaginen'
 CORN:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&6Maissi'
+  name: 'Maissi'
   type:
   - '&7&oRuoka'
 CORNMEAL:
-  name: '&rMaissijauho'
+  name: 'Maissijauho'
   type:
   - '&7&oKomponentti'
 CORN_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&6Maissikasvi'
+  name: 'Maissikasvi'
   type:
   - '&7&oKomponentti'
 CORN_ON_THE_COB:
-  name: '&6Maissintähkä'
+  name: 'Maissintähkä'
   stats:
   - '&7&oPalauttaa &b&o4.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 COUNTRY_GRAVY:
-  name: '&rMaalaiskastike'
+  name: 'Maalaiskastike'
   type:
   - '&7&oKomponentti'
 COWBERRY:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&cPuolukka'
+  name: 'Puolukka'
   type:
   - '&7&oRuoka'
 COWBERRY_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&cPuolukkapensas'
+  name: 'Puolukkapensas'
   type:
   - '&7&oKomponentti'
 COWBERRY_JELLY_SANDWICH:
-  name: '&cPuolukkahyytelövoileipä'
+  name: 'Puolukkahyytelövoileipä'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 COWBERRY_JUICE:
-  name: '&cPuolukkamehu'
+  name: 'Puolukkamehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 COWBERRY_PIE:
-  name: '&cPuolukkapiirakka'
+  name: 'Puolukkapiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 COWBERRY_SMOOTHIE:
-  name: '&cPuolukkasmoothie'
+  name: 'Puolukkasmoothie'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
@@ -504,48 +501,48 @@ CRANBERRY:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&cKarpalo'
+  name: 'Karpalo'
   type:
   - '&7&oRuoka'
 CRANBERRY_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&cKarpalopensas'
+  name: 'Karpalopensas'
   type:
   - '&7&oKomponentti'
 CRANBERRY_JELLY_SANDWICH:
-  name: '&cKarpalohyytelövoileipä'
+  name: 'Karpalohyytelövoileipä'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 CRANBERRY_JUICE:
-  name: '&cKarpalomehu'
+  name: 'Karpalomehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 CRANBERRY_PIE:
-  name: '&cKarpalopiirakka'
+  name: 'Karpalopiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 CRANBERRY_SMOOTHIE:
-  name: '&cKarpalosmoothie'
+  name: 'Karpalosmoothie'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 CREAMED_CORN:
-  name: '&rKermainen maissi'
+  name: 'Kermainen maissi'
   stats:
   - '&7&oPalauttaa &b&o4.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 CREAM_COOKIE:
-  name: '&rKermakeksi'
+  name: 'Kermakeksi'
   stats:
   - '&7&oPalauttaa &b&o6.0 &7&onälkää'
   type:
@@ -553,7 +550,7 @@ CREAM_COOKIE:
 CROOK:
   description:
   - '&7Puinen kuokka puutarhakasvien korjaamiseen.'
-  name: '&rKoukku'
+  name: 'Koukku'
   stats:
   - '&7+ &b25% &7Taimien pudotustodennäköisyys'
   type:
@@ -562,65 +559,63 @@ CURRY_LEAF:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&2Currynlehti'
+  name: 'Currynlehti'
   type:
   - '&7&oRuoka'
 CURRY_LEAF_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&2Currynlehtikasvi'
+  name: 'Currynlehtikasvi'
   type:
   - '&7&oKomponentti'
 DELUXE_CHEESEBURGER:
-  name: '&rYlellinen juustohampurilainen'
+  name: 'Ylellinen juustohampurilainen'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 DIAMOND_ESSENCE:
   description:
-  - '&7Timantti'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Timantti)'
   type:
   - '&7&oMaaginen'
 DIAMOND_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rTimanttikasvi'
+  name: 'Timanttikasvi'
   type:
   - '&7&oMaaginen'
 DIRT_ESSENCE:
   description:
-  - '&7Multa'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Multa)'
   type:
   - '&7&oMaaginen'
 DIRT_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rMultakasvi'
+  name: 'Multakasvi'
   type:
   - '&7&oMaaginen'
 DRAGON_FRUIT:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&dLohikäärmehedelmä'
+  name: 'Lohikäärmehedelmä'
   type:
   - '&7&oRuoka'
 DRAGON_FRUIT_JUICE:
-  name: '&dLohikäärmehedelmämehu'
+  name: 'Lohikäärmehedelmämehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 DRAGON_FRUIT_PIE:
-  name: '&dLohikäärmehedelmäpiirakka'
+  name: 'Lohikäärmehedelmäpiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
@@ -629,11 +624,11 @@ DRAGON_FRUIT_SAPLING:
   description:
   - '&7Istuta multaan kasvattaaksesi hedelmäpuun.'
   - '&7Lyö sen kantamia hedelmäpalikoita korjataksesi sadon.'
-  name: '&dLohikäärmehedelmätaimi'
+  name: 'Lohikäärmehedelmätaimi'
   type:
   - '&7&oKomponentti'
 EGG_SALAD:
-  name: '&rKananmunasalaatti'
+  name: 'Kananmunasalaatti'
   stats:
   - '&7&oPalauttaa &b&o6.0 &7&onälkää'
   type:
@@ -642,82 +637,80 @@ ELDERBERRY:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&cSeljanmarja'
+  name: 'Seljanmarja'
   type:
   - '&7&oRuoka'
 ELDERBERRY_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&cSeljanmarjapensas'
+  name: 'Seljanmarjapensas'
   type:
   - '&7&oKomponentti'
 ELDERBERRY_JELLY_SANDWICH:
-  name: '&cSeljanmarjahyytelövoileipä'
+  name: 'Seljanmarjahyytelövoileipä'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 ELDERBERRY_JUICE:
-  name: '&cSeljanmarjamehu'
+  name: 'Seljanmarjamehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 ELDERBERRY_PIE:
-  name: '&cSeljanmarjapiirakka'
+  name: 'Seljanmarjapiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 ELDERBERRY_SMOOTHIE:
-  name: '&cSeljanmarjasmoothie'
+  name: 'Seljanmarjasmoothie'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 EMERALD_ESSENCE:
   description:
-  - '&7Smaragdi'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Smaragdi)'
   type:
   - '&7&oMaaginen'
 EMERALD_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rSmaragdikasvi'
+  name: 'Smaragdikasvi'
   type:
   - '&7&oMaaginen'
 ENDER_ESSENCE:
   description:
-  - '&7Ender'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Ender)'
   type:
   - '&7&oMaaginen'
 ENDER_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rEnderkasvi'
+  name: 'Enderkasvi'
   type:
   - '&7&oMaaginen'
 FISH_SANDWICH:
-  name: '&rKalavoileipä'
+  name: 'Kalavoileipä'
   stats:
   - '&7&oPalauttaa &b&o5.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 FISH_TACO:
-  name: '&rKalataco'
+  name: 'Kalataco'
   stats:
   - '&7&oPalauttaa &b&o9.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 FRIES:
-  name: '&rRanskalaiset'
+  name: 'Ranskalaiset'
   stats:
   - '&7&oPalauttaa &b&o6.0 &7&onälkää'
   type:
@@ -726,11 +719,11 @@ GARLIC:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&rValkosipuli'
+  name: 'Valkosipuli'
   type:
   - '&7&oRuoka'
 GARLIC_BREAD:
-  name: '&rValkosipulileipä'
+  name: 'Valkosipulileipä'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
@@ -739,83 +732,81 @@ GARLIC_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&rValkosipulikasvi'
+  name: 'Valkosipulikasvi'
   type:
   - '&7&oKomponentti'
 GARLIC_CHEESE_BREAD:
-  name: '&rValkosipuli-juustoleipä'
+  name: 'Valkosipuli-juustoleipä'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 GLOWSTONE_ESSENCE:
   description:
-  - '&7Hohtokivi'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Hohtokivi)'
   type:
   - '&7&oMaaginen'
 GLOWSTONE_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rHohtokivikasvi'
+  name: 'Hohtokivikasvi'
   type:
   - '&7&oMaaginen'
 GOLD_ESSENCE:
   description:
-  - '&7Kulta'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Kulta)'
   type:
   - '&7&oMaaginen'
 GOLD_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rKultakasvi'
+  name: 'Kultakasvi'
   type:
   - '&7&oMaaginen'
 GRAPE:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&cViinirypäle'
+  name: 'Viinirypäle'
   type:
   - '&7&oRuoka'
 GRAPE_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&cViinirypälepensas'
+  name: 'Viinirypälepensas'
   type:
   - '&7&oKomponentti'
 GRAPE_JELLY_SANDWICH:
-  name: '&cViinirypälehyytelövoileipä'
+  name: 'Viinirypälehyytelövoileipä'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 GRAPE_JUICE:
-  name: '&cViinirypälemehu'
+  name: 'Viinirypälemehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 GRAPE_PIE:
-  name: '&cViinirypälepiirakka'
+  name: 'Viinirypälepiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 GRAPE_SALAD:
-  name: '&cViinirypälesalaatti'
+  name: 'Viinirypälesalaatti'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 GRAPE_SMOOTHIE:
-  name: '&cViinirypälesmoothie'
+  name: 'Viinirypälesmoothie'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
@@ -823,61 +814,60 @@ GRAPE_SMOOTHIE:
 GRASS_SEEDS:
   description:
   - '&7Uusiutuva korkean ruohon lähde - leikkaa sitä saadaksesi taimia ja pensaansiemeniä.'
-  name: '&rRuohonsiemenet'
+  name: 'Ruohonsiemenet'
   type:
   - '&7&oGadgetti'
   usage:
   - '&7&oVoidaan istuttaa multaan'
 GRILLED_SANDWICH:
-  name: '&rGrillattu voileipä'
+  name: 'Grillattu voileipä'
   stats:
   - '&7&oPalauttaa &b&o5.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 HAMBURGER:
-  name: '&rHampurilainen'
+  name: 'Hampurilainen'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 HOT_CHOCOLATE:
-  name: '&6Kuuma kaakao'
+  name: 'Kuuma kaakao'
   stats:
   - '&7&oPalauttaa &b&o4.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 HOT_DOG:
-  name: '&rHodari'
+  name: 'Hodari'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 ICE_CREAM:
-  name: '&rJäätelö'
+  name: 'Jäätelö'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 ICE_CUBE:
-  name: '&bJääkuutio'
+  name: 'Jääkuutio'
   type:
   - '&7&oKomponentti'
 IRON_ESSENCE:
   description:
-  - '&7Rauta'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Rauta)'
   type:
   - '&7&oMaaginen'
 IRON_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rRautakasvi'
+  name: 'Rautakasvi'
   type:
   - '&7&oMaaginen'
 JAMMY_DODGER:
-  name: '&cHillokeksi'
+  name: 'Hillokeksi'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
@@ -885,59 +875,57 @@ JAMMY_DODGER:
 KITCHEN:
   description:
   - '&a&oTäällä voit valmistaa monenlaisia herkkuja!'
-  name: '&eKeittiö'
+  name: 'Keittiö'
   type:
   - '&7&oMultiblokki'
   usage:
   - '&a&oTulos ilmestyy sulatusuunin ulostulopaikkaan'
 LAMINGTON:
-  name: '&rLamington'
+  name: 'Lamington'
   stats:
   - '&7&oPalauttaa &b&o9.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 LAPIS_ESSENCE:
   description:
-  - '&7Lapis'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Lapis)'
   type:
   - '&7&oMaaginen'
 LAPIS_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rLapiskasvi'
+  name: 'Lapiskasvi'
   type:
   - '&7&oMaaginen'
 LASAGNA:
-  name: '&rLasagne'
+  name: 'Lasagne'
   stats:
   - '&7&oPalauttaa &b&o8.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 LEAD_ESSENCE:
   description:
-  - '&7Lyijy'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Lyijy)'
   type:
   - '&7&oMaaginen'
 LEAD_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rLyijykasvi'
+  name: 'Lyijykasvi'
   type:
   - '&7&oMaaginen'
 LEAFY_CHICKEN_SANDWICH:
-  name: '&rKanavoileipä salaatilla'
+  name: 'Kanavoileipä salaatilla'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 LEAFY_FISH_SANDWICH:
-  name: '&rKalavoileipä salaatilla'
+  name: 'Kalavoileipä salaatilla'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
@@ -946,29 +934,29 @@ LEMON:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&eSitruuna'
+  name: 'Sitruuna'
   type:
   - '&7&oRuoka'
 LEMONADE:
-  name: '&eLimonadi'
+  name: 'Limonadi'
   stats:
   - '&7&oPalauttaa &b&o4.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 LEMON_ICED_TEA:
-  name: '&eSitruunajäätee'
+  name: 'Sitruunajäätee'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 LEMON_JUICE:
-  name: '&eSitruunamehu'
+  name: 'Sitruunamehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 LEMON_PIE:
-  name: '&eSitruunapiirakka'
+  name: 'Sitruunapiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
@@ -977,38 +965,38 @@ LEMON_SAPLING:
   description:
   - '&7Istuta multaan kasvattaaksesi hedelmäpuun.'
   - '&7Lyö sen kantamia hedelmäpalikoita korjataksesi sadon.'
-  name: '&eSitruunataimi'
+  name: 'Sitruunataimi'
   type:
   - '&7&oKomponentti'
 LETTUCE:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&2Lehtisalaatti'
+  name: 'Lehtisalaatti'
   type:
   - '&7&oRuoka'
 LETTUCE_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&2Lehtisalaattikasvi'
+  name: 'Lehtisalaattikasvi'
   type:
   - '&7&oKomponentti'
 LIME:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&aLimetti'
+  name: 'Limetti'
   type:
   - '&7&oRuoka'
 LIME_JUICE:
-  name: '&aLimettimehu'
+  name: 'Limettimehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 LIME_PIE:
-  name: '&aLimettipiirakka'
+  name: 'Limettipiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
@@ -1017,70 +1005,69 @@ LIME_SAPLING:
   description:
   - '&7Istuta multaan kasvattaaksesi hedelmäpuun.'
   - '&7Lyö sen kantamia hedelmäpalikoita korjataksesi sadon.'
-  name: '&aLimettitaimi'
+  name: 'Limettitaimi'
   type:
   - '&7&oKomponentti'
 LIME_SMOOTHIE:
-  name: '&aLimettismoothie'
+  name: 'Limettismoothie'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 MAYO:
-  name: '&rMajoneesi'
+  name: 'Majoneesi'
   type:
   - '&7&oKomponentti'
 MOLASSES:
-  name: '&8Melassi'
+  name: 'Melassi'
   type:
   - '&7&oKomponentti'
 MUSTARD:
-  name: '&eSinappi'
+  name: 'Sinappi'
   type:
   - '&7&oKomponentti'
 MUSTARD_SEED:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&eSinapinsiemen'
+  name: 'Sinapinsiemen'
   type:
   - '&7&oRuoka'
 MUSTARD_SEED_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&eSinapinsiemenkasvi'
+  name: 'Sinapinsiemenkasvi'
   type:
   - '&7&oKomponentti'
 NETHERITE_ESSENCE:
   description:
-  - '&7Netheriitti'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Netheriitti)'
   type:
   - '&7&oMaaginen'
 NETHERITE_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rNetheriittikasvi'
+  name: 'Netheriittikasvi'
   type:
   - '&7&oMaaginen'
 OAK_APPLE:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&cTammiomena'
+  name: 'Tammiomena'
   type:
   - '&7&oRuoka'
 OAK_APPLE_JUICE:
-  name: '&cTammiomenamehu'
+  name: 'Tammiomenamehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 OAK_APPLE_PIE:
-  name: '&cTammiomenapiirakka'
+  name: 'Tammiomenapiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
@@ -1089,52 +1076,51 @@ OAK_APPLE_SAPLING:
   description:
   - '&7Istuta multaan kasvattaaksesi hedelmäpuun.'
   - '&7Lyö sen kantamia hedelmäpalikoita korjataksesi sadon.'
-  name: '&cTammiomenataimi'
+  name: 'Tammiomenataimi'
   type:
   - '&7&oKomponentti'
 OBSIDIAN_ESSENCE:
   description:
-  - '&7Obsidiaani'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Obsidiaani)'
   type:
   - '&7&oMaaginen'
 OBSIDIAN_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rObsidiaanikasvi'
+  name: 'Obsidiaanikasvi'
   type:
   - '&7&oMaaginen'
 ONION:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&cSipuli'
+  name: 'Sipuli'
   type:
   - '&7&oRuoka'
 ONION_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&cSipulikasvi'
+  name: 'Sipulikasvi'
   type:
   - '&7&oKomponentti'
 ORANGE:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&6Appelsiini'
+  name: 'Appelsiini'
   type:
   - '&7&oRuoka'
 ORANGE_JUICE:
-  name: '&6Appelsiinimehu'
+  name: 'Appelsiinimehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 ORANGE_PIE:
-  name: '&6Appelsiinipiirakka'
+  name: 'Appelsiinipiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
@@ -1143,17 +1129,17 @@ ORANGE_SAPLING:
   description:
   - '&7Istuta multaan kasvattaaksesi hedelmäpuun.'
   - '&7Lyö sen kantamia hedelmäpalikoita korjataksesi sadon.'
-  name: '&6Appelsiinitaimi'
+  name: 'Appelsiinitaimi'
   type:
   - '&7&oKomponentti'
 PANCAKES:
-  name: '&rPannukakut'
+  name: 'Pannukakut'
   stats:
   - '&7&oPalauttaa &b&o6.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 PAVLOVA:
-  name: '&rPavlova'
+  name: 'Pavlova'
   stats:
   - '&7&oPalauttaa &b&o9.0 &7&onälkää'
   type:
@@ -1162,23 +1148,23 @@ PEACH:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&5Persikka'
+  name: 'Persikka'
   type:
   - '&7&oRuoka'
 PEACH_ICED_TEA:
-  name: '&dPersikkajäätee'
+  name: 'Persikkajäätee'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 PEACH_JUICE:
-  name: '&5Persikkamehu'
+  name: 'Persikkamehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 PEACH_PIE:
-  name: '&5Persikkapiirakka'
+  name: 'Persikkapiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
@@ -1187,24 +1173,24 @@ PEACH_SAPLING:
   description:
   - '&7Istuta multaan kasvattaaksesi hedelmäpuun.'
   - '&7Lyö sen kantamia hedelmäpalikoita korjataksesi sadon.'
-  name: '&5Persikkataimi'
+  name: 'Persikkataimi'
   type:
   - '&7&oKomponentti'
 PEAR:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&aPäärynä'
+  name: 'Päärynä'
   type:
   - '&7&oRuoka'
 PEAR_JUICE:
-  name: '&aPäärynämehu'
+  name: 'Päärynämehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 PEAR_PIE:
-  name: '&aPäärynäpiirakka'
+  name: 'Päärynäpiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
@@ -1213,11 +1199,11 @@ PEAR_SAPLING:
   description:
   - '&7Istuta multaan kasvattaaksesi hedelmäpuun.'
   - '&7Lyö sen kantamia hedelmäpalikoita korjataksesi sadon.'
-  name: '&aPäärynätaimi'
+  name: 'Päärynätaimi'
   type:
   - '&7&oKomponentti'
 PINACOLADA:
-  name: '&6Pina colada'
+  name: 'Pina colada'
   stats:
   - '&7&oPalauttaa &b&o7.0 &7&onälkää'
   type:
@@ -1226,24 +1212,24 @@ PINEAPPLE:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&6Ananas'
+  name: 'Ananas'
   type:
   - '&7&oRuoka'
 PINEAPPLE_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&6Ananaskasvi'
+  name: 'Ananaskasvi'
   type:
   - '&7&oKomponentti'
 PINEAPPLE_JUICE:
-  name: '&6Ananasmehu'
+  name: 'Ananasmehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 PINEAPPLE_SMOOTHIE:
-  name: '&6Ananassmoothie'
+  name: 'Ananassmoothie'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
@@ -1252,17 +1238,17 @@ PLUM:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&5Luumu'
+  name: 'Luumu'
   type:
   - '&7&oRuoka'
 PLUM_JUICE:
-  name: '&5Luumumehu'
+  name: 'Luumumehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 PLUM_PIE:
-  name: '&5Luumupiirakka'
+  name: 'Luumupiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
@@ -1271,24 +1257,24 @@ PLUM_SAPLING:
   description:
   - '&7Istuta multaan kasvattaaksesi hedelmäpuun.'
   - '&7Lyö sen kantamia hedelmäpalikoita korjataksesi sadon.'
-  name: '&5Luumutaimi'
+  name: 'Luumutaimi'
   type:
   - '&7&oKomponentti'
 POMEGRANATE:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&4Granaattiomena'
+  name: 'Granaattiomena'
   type:
   - '&7&oRuoka'
 POMEGRANATE_JUICE:
-  name: '&4Granaattiomenamehu'
+  name: 'Granaattiomenamehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 POMEGRANATE_PIE:
-  name: '&4Granaattiomenapiirakka'
+  name: 'Granaattiomenapiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
@@ -1297,253 +1283,249 @@ POMEGRANATE_SAPLING:
   description:
   - '&7Istuta multaan kasvattaaksesi hedelmäpuun.'
   - '&7Lyö sen kantamia hedelmäpalikoita korjataksesi sadon.'
-  name: '&4Granaattiomenataimi'
+  name: 'Granaattiomenataimi'
   type:
   - '&7&oKomponentti'
 POPCORN:
-  name: '&rPopcorn'
+  name: 'Popcorn'
   stats:
   - '&7&oPalauttaa &b&o4.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 POTATO_SALAD:
-  name: '&rPerunasalaatti'
+  name: 'Perunasalaatti'
   stats:
   - '&7&oPalauttaa &b&o6.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 PUMPKIN_BREAD:
-  name: '&rKurpitsaleipä'
+  name: 'Kurpitsaleipä'
   stats:
   - '&7&oPalauttaa &b&o4.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 PUMPKIN_CHEESECAKE:
-  name: '&6Kurpitsajuustokakku'
+  name: 'Kurpitsajuustokakku'
   stats:
   - '&7&oPalauttaa &b&o8.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 PUMPKIN_MUFFIN:
-  name: '&rKurpitsamuffinssi'
+  name: 'Kurpitsamuffinssi'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 QUARTZ_ESSENCE:
   description:
-  - '&7Kvartsi'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Kvartsi)'
   type:
   - '&7&oMaaginen'
 QUARTZ_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rKvartsikasvi'
+  name: 'Kvartsikasvi'
   type:
   - '&7&oMaaginen'
 RASPBERRY:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&dVadelma'
+  name: 'Vadelma'
   type:
   - '&7&oRuoka'
 RASPBERRY_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&dVadelmapensas'
+  name: 'Vadelmapensas'
   type:
   - '&7&oKomponentti'
 RASPBERRY_ICED_TEA:
-  name: '&dVadelmajäätee'
+  name: 'Vadelmajäätee'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 RASPBERRY_JELLY_SANDWICH:
-  name: '&dVadelmahyytelövoileipä'
+  name: 'Vadelmahyytelövoileipä'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 RASPBERRY_JUICE:
-  name: '&dVadelmamehu'
+  name: 'Vadelmamehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 RASPBERRY_PIE:
-  name: '&dVadelmapiirakka'
+  name: 'Vadelmapiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 RASPBERRY_SMOOTHIE:
-  name: '&dVadelmasmoothie'
+  name: 'Vadelmasmoothie'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 REDSTONE_ESSENCE:
   description:
-  - '&7Punakivi'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Punakivi)'
   type:
   - '&7&oMaaginen'
 REDSTONE_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rPunakivikasvi'
+  name: 'Punakivikasvi'
   type:
   - '&7&oMaaginen'
 RED_BELL_PEPPER:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&cPunainen paprika'
+  name: 'Punainen paprika'
   type:
   - '&7&oRuoka'
 RED_BELL_PEPPER_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&cPunapaprikakasvi'
+  name: 'Punapaprikakasvi'
   type:
   - '&7&oKomponentti'
 SALTY_POPCORN:
-  name: '&rPopcorn &7(suolainen)'
+  name: 'Popcorn (suolainen)'
   stats:
   - '&7&oPalauttaa &b&o6.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 SANDWICH:
-  name: '&rVoileipä'
+  name: 'Voileipä'
   stats:
   - '&7&oPalauttaa &b&o9.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 SHEPARDS_PIE:
-  name: '&rPaimenpiiras'
+  name: 'Paimenpiiras'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 SILVER_ESSENCE:
   description:
-  - '&7Hopea'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Hopea)'
   type:
   - '&7&oMaaginen'
 SILVER_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rHopeakasvi'
+  name: 'Hopeakasvi'
   type:
   - '&7&oMaaginen'
 SLIME_ESSENCE:
   description:
-  - '&7Lima'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Lima)'
   type:
   - '&7&oMaaginen'
 SLIME_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rLimakasvi'
+  name: 'Limakasvi'
   type:
   - '&7&oMaaginen'
 STRAWBERRY:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&4Mansikka'
+  name: 'Mansikka'
   type:
   - '&7&oRuoka'
 STRAWBERRY_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&4Mansikkapensas'
+  name: 'Mansikkapensas'
   type:
   - '&7&oKomponentti'
 STRAWBERRY_ICED_TEA:
-  name: '&4Mansikkajäätee'
+  name: 'Mansikkajäätee'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 STRAWBERRY_JELLY_SANDWICH:
-  name: '&4Mansikkahyytelövoileipä'
+  name: 'Mansikkahyytelövoileipä'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 STRAWBERRY_JUICE:
-  name: '&4Mansikkamehu'
+  name: 'Mansikkamehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 STRAWBERRY_PIE:
-  name: '&4Mansikkapiirakka'
+  name: 'Mansikkapiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 STRAWBERRY_SALAD:
-  name: '&cMansikkasalaatti'
+  name: 'Mansikkasalaatti'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 STRAWBERRY_SMOOTHIE:
-  name: '&4Mansikkasmoothie'
+  name: 'Mansikkasmoothie'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 STREET_TACO:
-  name: '&rKatutaco'
+  name: 'Katutaco'
   stats:
   - '&7&oPalauttaa &b&o9.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 STUFFED_RED_BELL_PEPPER:
-  name: '&cTäytetty punainen paprika'
+  name: 'Täytetty punainen paprika'
   stats:
   - '&7&oPalauttaa &b&o7.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 SWEETENED_PEAR_CHEESECAKE:
-  name: '&6Makeutettu päärynäjuustokakku'
+  name: 'Makeutettu päärynäjuustokakku'
   stats:
   - '&7&oPalauttaa &b&o9.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 SWEETENED_TEA:
-  name: '&aMakeutettu tee'
+  name: 'Makeutettu tee'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 SWEET_BERRY_PANCAKES:
-  name: '&rMakeamarjapannukakut'
+  name: 'Makeamarjapannukakut'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 SWEET_POPCORN:
-  name: '&rPopcorn &7(makea)'
+  name: 'Popcorn (makea)'
   stats:
   - '&7&oPalauttaa &b&o6.0 &7&onälkää'
   type:
@@ -1552,24 +1534,24 @@ SWEET_POTATO:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&6Bataatti'
+  name: 'Bataatti'
   type:
   - '&7&oRuoka'
 SWEET_POTATO_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&6Bataattikasvi'
+  name: 'Bataattikasvi'
   type:
   - '&7&oKomponentti'
 SWEET_POTATO_PIE:
-  name: '&rBataattipiirakka'
+  name: 'Bataattipiirakka'
   stats:
   - '&7&oPalauttaa &b&o6.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 TACO:
-  name: '&rTaco'
+  name: 'Taco'
   stats:
   - '&7&oPalauttaa &b&o9.0 &7&onälkää'
   type:
@@ -1578,56 +1560,55 @@ TEA_LEAF:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&aTeenlehti'
+  name: 'Teenlehti'
   type:
   - '&7&oRuoka'
 TEA_LEAF_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&aTeenlehtikasvi'
+  name: 'Teenlehtikasvi'
   type:
   - '&7&oKomponentti'
 THAI_TEA:
-  name: '&6Thaimaalainen tee'
+  name: 'Thaimaalainen tee'
   stats:
   - '&7&oPalauttaa &b&o7.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 TIN_ESSENCE:
   description:
-  - '&7Tina'
   - '&7Valmista siitä vastaava kasvi kasvattaaksesi resurssin.'
-  name: '&rMaaginen essenssi'
+  name: 'Maaginen essenssi (Tina)'
   type:
   - '&7&oMaaginen'
 TIN_PLANT:
   description:
   - '&7Maaginen viljelykasvi. Istuta multaan ja anna sen kasvaa, korjaa sitten sen resurssi.'
   - '&7Korkeammat tasot tarvitsevat edellisen tason kasvin reseptiin.'
-  name: '&rTinakasvi'
+  name: 'Tinakasvi'
   type:
   - '&7&oMaaginen'
 TIRAMISU:
-  name: '&rTiramisu'
+  name: 'Tiramisu'
   stats:
   - '&7&oPalauttaa &b&o8.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 TIRAMISU_WITH_BLACKBERRIES:
-  name: '&rTiramisu karhunvatukoilla'
+  name: 'Tiramisu karhunvatukoilla'
   stats:
   - '&7&oPalauttaa &b&o9.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 TIRAMISU_WITH_RASPBERRIES:
-  name: '&rTiramisu vadelmilla'
+  name: 'Tiramisu vadelmilla'
   stats:
   - '&7&oPalauttaa &b&o9.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 TIRAMISU_WITH_STRAWBERRIES:
-  name: '&rTiramisu mansikoilla'
+  name: 'Tiramisu mansikoilla'
   stats:
   - '&7&oPalauttaa &b&o9.0 &7&onälkää'
   type:
@@ -1636,45 +1617,45 @@ TOMATO:
   description:
   - '&7Tuore eksoottinen puutarhasato.'
   - '&7Syö se raakana, tee siitä mehua tai kypsennä ruokalajiksi.'
-  name: '&4Tomaatti'
+  name: 'Tomaatti'
   type:
   - '&7&oRuoka'
 TOMATO_BUSH:
   description:
   - '&7Istuta multaan, niin se kypsyy hitaasti.'
   - '&7Napsauta oikealla kypsänä korjataksesi sen tuhoamatta.'
-  name: '&4Tomaattikasvi'
+  name: 'Tomaattikasvi'
   type:
   - '&7&oKomponentti'
 TOMATO_JUICE:
-  name: '&4Tomaattimehu'
+  name: 'Tomaattimehu'
   stats:
   - '&7&oPalauttaa &b&o3.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 TOMATO_SOUP:
-  name: '&4Tomaattikeitto'
+  name: 'Tomaattikeitto'
   stats:
   - '&7&oPalauttaa &b&o5.5 &7&onälkää'
   type:
   - '&7&oRuoka'
 VEGETABLE_OIL:
-  name: '&rKasviöljy'
+  name: 'Kasviöljy'
   type:
   - '&7&oKomponentti'
 WAFFLES:
-  name: '&rVohvelit'
+  name: 'Vohvelit'
   stats:
   - '&7&oPalauttaa &b&o6.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 WINE:
-  name: '&cViini'
+  name: 'Viini'
   stats:
   - '&7&oPalauttaa &b&o5.0 &7&onälkää'
   type:
   - '&7&oRuoka'
 YEAST:
-  name: '&rHiiva'
+  name: 'Hiiva'
   type:
   - '&7&oKomponentti'

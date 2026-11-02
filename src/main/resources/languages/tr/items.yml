@@ -1,43 +1,42 @@
 ALUMINUM_ESSENCE:
   description:
-  - '&7Alüminyum'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Alüminyum)'
   type:
   - '&7&oSihirli'
 ALUMINUM_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rAlüminyum Bitkisi'
+  name: 'Alüminyum Bitkisi'
   type:
   - '&7&oSihirli'
 APPLE_PEAR_CAKE:
-  name: '&cElmalı Armutlu Kek'
+  name: 'Elmalı Armutlu Kek'
   stats:
   - '&7&oAçlığı &b&o9.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BACON:
-  name: '&rPastırma'
+  name: 'Pastırma'
   stats:
   - '&7&oAçlığı &b&o1.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BACON_BURGER:
-  name: '&rPastırmalı Burger'
+  name: 'Pastırmalı Burger'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BACON_CHEESEBURGER:
-  name: '&rPastırmalı Çizburger'
+  name: 'Pastırmalı Çizburger'
   stats:
   - '&7&oAçlığı &b&o8.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BACON_SANDWICH:
-  name: '&rPastırmalı Sandviç'
+  name: 'Pastırmalı Sandviç'
   stats:
   - '&7&oAçlığı &b&o9.5 &7&odoldurur'
   type:
@@ -45,13 +44,13 @@ BACON_SANDWICH:
 BACON_WRAPPED_CHEESE_FILLED_HOT_DOG:
   description:
   - '&7&o"Şeflik bende" - @Eyamaz'
-  name: '&rPastırmaya Sarılı Peynir Dolgulu Sosisli'
+  name: 'Pastırmaya Sarılı Peynir Dolgulu Sosisli'
   stats:
   - '&7&oAçlığı &b&o8.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BAGEL:
-  name: '&rHalka Ekmek'
+  name: 'Halka Ekmek'
   stats:
   - '&7&oAçlığı &b&o2.0 &7&odoldurur'
   type:
@@ -59,7 +58,7 @@ BAGEL:
 BBQ_BACON_WRAPPED_HOT_DOG:
   description:
   - '&7&o"sosislilerden konuşmak ister misin?" - @Pahimar'
-  name: '&rBarbekülü Pastırmaya Sarılı Sosisli'
+  name: 'Barbekülü Pastırmaya Sarılı Sosisli'
   stats:
   - '&7&oAçlığı &b&o8.5 &7&odoldurur'
   type:
@@ -67,23 +66,23 @@ BBQ_BACON_WRAPPED_HOT_DOG:
 BBQ_DOUBLE_BACON_WRAPPED_HOT_DOG_IN_A_TORTILLA_WITH_CHEESE:
   description:
   - '&7&o"Şeflik bende" - @Eyamaz'
-  name: '&rTortillada Peynirli Barbekülü Çift Pastırmaya Sarılı Sosisli'
+  name: 'Tortillada Peynirli Barbekülü Çift Pastırmaya Sarılı Sosisli'
   stats:
   - '&7&oAçlığı &b&o10.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BBQ_SAUCE:
-  name: '&cBarbekü Sosu'
+  name: 'Barbekü Sosu'
   type:
   - '&7&oBileşen'
 BISCUIT:
-  name: '&6Bisküvi'
+  name: 'Bisküvi'
   stats:
   - '&7&oAçlığı &b&o2.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BISCUITS_GRAVY:
-  name: '&rBisküvi ve Köy Sosu'
+  name: 'Bisküvi ve Köy Sosu'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
@@ -92,42 +91,42 @@ BLACKBERRY:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&8Böğürtlen'
+  name: 'Böğürtlen'
   type:
   - '&7&oYiyecek'
 BLACKBERRY_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&8Böğürtlen Çalısı'
+  name: 'Böğürtlen Çalısı'
   type:
   - '&7&oBileşen'
 BLACKBERRY_COBBLER:
-  name: '&8Böğürtlenli Meyve Tatlısı'
+  name: 'Böğürtlenli Meyve Tatlısı'
   stats:
   - '&7&oAçlığı &b&o6.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BLACKBERRY_JELLY_SANDWICH:
-  name: '&8Böğürtlen Reçelli Sandviç'
+  name: 'Böğürtlen Reçelli Sandviç'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BLACKBERRY_JUICE:
-  name: '&8Böğürtlen Suyu'
+  name: 'Böğürtlen Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BLACKBERRY_PIE:
-  name: '&8Böğürtlen Turtası'
+  name: 'Böğürtlen Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BLACKBERRY_SMOOTHIE:
-  name: '&8Böğürtlen Smoothie'
+  name: 'Böğürtlen Smoothie'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
@@ -136,18 +135,18 @@ BLACK_PEPPER:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&8Karabiber'
+  name: 'Karabiber'
   type:
   - '&7&oYiyecek'
 BLACK_PEPPER_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&8Karabiber Bitkisi'
+  name: 'Karabiber Bitkisi'
   type:
   - '&7&oBileşen'
 BLT:
-  name: '&rPastırmalı Marullu Domatesli Sandviç'
+  name: 'Pastırmalı Marullu Domatesli Sandviç'
   stats:
   - '&7&oAçlığı &b&o9.0 &7&odoldurur'
   type:
@@ -156,70 +155,70 @@ BLUEBERRY:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&9Yaban Mersini'
+  name: 'Yaban Mersini'
   type:
   - '&7&oYiyecek'
 BLUEBERRY_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&9Yaban Mersini Çalısı'
+  name: 'Yaban Mersini Çalısı'
   type:
   - '&7&oBileşen'
 BLUEBERRY_CHEESECAKE:
-  name: '&9Yaban Mersinli Peynirli Kek'
+  name: 'Yaban Mersinli Peynirli Kek'
   stats:
   - '&7&oAçlığı &b&o8.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BLUEBERRY_JELLY_SANDWICH:
-  name: '&9Yaban Mersini Reçelli Sandviç'
+  name: 'Yaban Mersini Reçelli Sandviç'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BLUEBERRY_JUICE:
-  name: '&9Yaban Mersini Suyu'
+  name: 'Yaban Mersini Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BLUEBERRY_MUFFIN:
-  name: '&rYaban Mersinli Kek'
+  name: 'Yaban Mersinli Kek'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BLUEBERRY_PANCAKES:
-  name: '&rYaban Mersinli Pankek'
+  name: 'Yaban Mersinli Pankek'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BLUEBERRY_PIE:
-  name: '&9Yaban Mersini Turtası'
+  name: 'Yaban Mersini Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BLUEBERRY_SMOOTHIE:
-  name: '&9Yaban Mersini Smoothie'
+  name: 'Yaban Mersini Smoothie'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BOSTON_CREAM_PIE:
-  name: '&rBoston Kremalı Pasta'
+  name: 'Boston Kremalı Pasta'
   stats:
   - '&7&oAçlığı &b&o4.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 BROWN_SUGAR:
-  name: '&rEsmer Şeker'
+  name: 'Esmer Şeker'
   type:
   - '&7&oBileşen'
 BURRITO:
-  name: '&rBurrito'
+  name: 'Burrito'
   stats:
   - '&7&oAçlığı &b&o9.0 &7&odoldurur'
   type:
@@ -228,30 +227,30 @@ CABBAGE:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&2Lahana'
+  name: 'Lahana'
   type:
   - '&7&oYiyecek'
 CABBAGE_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&2Lahana Bitkisi'
+  name: 'Lahana Bitkisi'
   type:
   - '&7&oBileşen'
 CARROT_CAKE:
-  name: '&rHavuçlu Kek'
+  name: 'Havuçlu Kek'
   stats:
   - '&7&oAçlığı &b&o6.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHEESEBURGER:
-  name: '&rÇizburger'
+  name: 'Çizburger'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHEESECAKE:
-  name: '&rPeynirli Kek'
+  name: 'Peynirli Kek'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
@@ -260,29 +259,29 @@ CHERRY:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&cKiraz'
+  name: 'Kiraz'
   type:
   - '&7&oYiyecek'
 CHERRY_CHEESECAKE:
-  name: '&cKirazlı Peynirli Kek'
+  name: 'Kirazlı Peynirli Kek'
   stats:
   - '&7&oAçlığı &b&o8.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHERRY_ICED_TEA:
-  name: '&cBuzlu Kirazlı Çay'
+  name: 'Buzlu Kirazlı Çay'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHERRY_JUICE:
-  name: '&cKiraz Suyu'
+  name: 'Kiraz Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHERRY_PIE:
-  name: '&cKiraz Turtası'
+  name: 'Kiraz Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
@@ -291,71 +290,71 @@ CHERRY_SAPLING:
   description:
   - '&7Meyve ağacı büyütmek için toprağa ek.'
   - '&7Hasat için verdiği meyve bloklarına vur.'
-  name: '&cKiraz Fidanı'
+  name: 'Kiraz Fidanı'
   type:
   - '&7&oBileşen'
 CHICKEN_BURGER:
-  name: '&rTavuk Burger'
+  name: 'Tavuk Burger'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHICKEN_BURRITO:
-  name: '&rTavuklu Burrito'
+  name: 'Tavuklu Burrito'
   stats:
   - '&7&oAçlığı &b&o9.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHICKEN_CHEESEBURGER:
-  name: '&rTavuklu Çizburger'
+  name: 'Tavuklu Çizburger'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHICKEN_CURRY:
-  name: '&rTavuklu Köri'
+  name: 'Tavuklu Köri'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHICKEN_POT_PIE:
-  name: '&rTavuklu Turta'
+  name: 'Tavuklu Turta'
   stats:
   - '&7&oAçlığı &b&o8.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHICKEN_SANDWICH:
-  name: '&rTavuklu Sandviç'
+  name: 'Tavuklu Sandviç'
   stats:
   - '&7&oAçlığı &b&o5.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHOCOLATE_BAR:
-  name: '&rÇikolata Barı'
+  name: 'Çikolata Barı'
   stats:
   - '&7&oAçlığı &b&o1.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHOCOLATE_CAKE:
-  name: '&rÇikolatalı Kek'
+  name: 'Çikolatalı Kek'
   stats:
   - '&7&oAçlığı &b&o8.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHOCOLATE_CHIP_MUFFIN:
-  name: '&rDamla Çikolatalı Kek'
+  name: 'Damla Çikolatalı Kek'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHOCOLATE_PEAR_CAKE:
-  name: '&rÇikolatalı Armutlu Kek'
+  name: 'Çikolatalı Armutlu Kek'
   stats:
   - '&7&oAçlığı &b&o9.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CHOCOLATE_STRAWBERRY:
-  name: '&cÇikolatalı Çilek'
+  name: 'Çikolatalı Çilek'
   stats:
   - '&7&oAçlığı &b&o2.5 &7&odoldurur'
   type:
@@ -364,51 +363,50 @@ CILANTRO:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&aKişniş'
+  name: 'Kişniş'
   type:
   - '&7&oYiyecek'
 CILANTRO_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&aKişniş Bitkisi'
+  name: 'Kişniş Bitkisi'
   type:
   - '&7&oBileşen'
 CLUB_SANDWICH:
-  name: '&rKulüp Sandviç'
+  name: 'Kulüp Sandviç'
   stats:
   - '&7&oAçlığı &b&o9.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 COAL_ESSENCE:
   description:
-  - '&7Kömür'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Kömür)'
   type:
   - '&7&oSihirli'
 COAL_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rKömür Bitkisi'
+  name: 'Kömür Bitkisi'
   type:
   - '&7&oSihirli'
 COCONUT:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&6Hindistan Cevizi'
+  name: 'Hindistan Cevizi'
   type:
   - '&7&oYiyecek'
 COCONUT_CHICKEN_CURRY:
-  name: '&rHindistan Cevizli Tavuk Körisi'
+  name: 'Hindistan Cevizli Tavuk Körisi'
   stats:
   - '&7&oAçlığı &b&o9.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 COCONUT_MILK:
-  name: '&6Hindistan Cevizi Sütü'
+  name: 'Hindistan Cevizi Sütü'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
@@ -417,85 +415,84 @@ COCONUT_SAPLING:
   description:
   - '&7Meyve ağacı büyütmek için toprağa ek.'
   - '&7Hasat için verdiği meyve bloklarına vur.'
-  name: '&6Hindistan Cevizi Fidanı'
+  name: 'Hindistan Cevizi Fidanı'
   type:
   - '&7&oBileşen'
 COPPER_ESSENCE:
   description:
-  - '&7Bakır'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Bakır)'
   type:
   - '&7&oSihirli'
 COPPER_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rBakır Bitkisi'
+  name: 'Bakır Bitkisi'
   type:
   - '&7&oSihirli'
 CORN:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&6Mısır'
+  name: 'Mısır'
   type:
   - '&7&oYiyecek'
 CORNMEAL:
-  name: '&rMısır Unu'
+  name: 'Mısır Unu'
   type:
   - '&7&oBileşen'
 CORN_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&6Mısır Bitkisi'
+  name: 'Mısır Bitkisi'
   type:
   - '&7&oBileşen'
 CORN_ON_THE_COB:
-  name: '&6Koçanda Mısır'
+  name: 'Koçanda Mısır'
   stats:
   - '&7&oAçlığı &b&o4.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 COUNTRY_GRAVY:
-  name: '&rKöy Sosu'
+  name: 'Köy Sosu'
   type:
   - '&7&oBileşen'
 COWBERRY:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&cKızılcık'
+  name: 'Kızılcık'
   type:
   - '&7&oYiyecek'
 COWBERRY_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&cKızılcık Çalısı'
+  name: 'Kızılcık Çalısı'
   type:
   - '&7&oBileşen'
 COWBERRY_JELLY_SANDWICH:
-  name: '&cKızılcık Reçelli Sandviç'
+  name: 'Kızılcık Reçelli Sandviç'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 COWBERRY_JUICE:
-  name: '&cKızılcık Suyu'
+  name: 'Kızılcık Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 COWBERRY_PIE:
-  name: '&cKızılcık Turtası'
+  name: 'Kızılcık Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 COWBERRY_SMOOTHIE:
-  name: '&cKızılcık Smoothie'
+  name: 'Kızılcık Smoothie'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
@@ -504,48 +501,48 @@ CRANBERRY:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&cTurna Yemişi'
+  name: 'Turna Yemişi'
   type:
   - '&7&oYiyecek'
 CRANBERRY_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&cTurna Yemişi Çalısı'
+  name: 'Turna Yemişi Çalısı'
   type:
   - '&7&oBileşen'
 CRANBERRY_JELLY_SANDWICH:
-  name: '&cTurna Yemişi Reçelli Sandviç'
+  name: 'Turna Yemişi Reçelli Sandviç'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CRANBERRY_JUICE:
-  name: '&cTurna Yemişi Suyu'
+  name: 'Turna Yemişi Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CRANBERRY_PIE:
-  name: '&cTurna Yemişi Turtası'
+  name: 'Turna Yemişi Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CRANBERRY_SMOOTHIE:
-  name: '&cTurna Yemişi Smoothie'
+  name: 'Turna Yemişi Smoothie'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CREAMED_CORN:
-  name: '&rKremalı Mısır'
+  name: 'Kremalı Mısır'
   stats:
   - '&7&oAçlığı &b&o4.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 CREAM_COOKIE:
-  name: '&rKremalı Kurabiye'
+  name: 'Kremalı Kurabiye'
   stats:
   - '&7&oAçlığı &b&o6.0 &7&odoldurur'
   type:
@@ -553,7 +550,7 @@ CREAM_COOKIE:
 CROOK:
   description:
   - '&7Bahçe bitkilerini hasat etmek için kullanılan tahta çapa.'
-  name: '&rÇengel'
+  name: 'Çengel'
   stats:
   - '&7+ &b25% &7Fidan Düşme Şansı'
   type:
@@ -562,65 +559,63 @@ CURRY_LEAF:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&2Köri Yaprağı'
+  name: 'Köri Yaprağı'
   type:
   - '&7&oYiyecek'
 CURRY_LEAF_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&2Köri Yaprağı Bitkisi'
+  name: 'Köri Yaprağı Bitkisi'
   type:
   - '&7&oBileşen'
 DELUXE_CHEESEBURGER:
-  name: '&rLüks Çizburger'
+  name: 'Lüks Çizburger'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 DIAMOND_ESSENCE:
   description:
-  - '&7Elmas'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Elmas)'
   type:
   - '&7&oSihirli'
 DIAMOND_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rElmas Bitkisi'
+  name: 'Elmas Bitkisi'
   type:
   - '&7&oSihirli'
 DIRT_ESSENCE:
   description:
-  - '&7Toprak'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Toprak)'
   type:
   - '&7&oSihirli'
 DIRT_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rToprak Bitkisi'
+  name: 'Toprak Bitkisi'
   type:
   - '&7&oSihirli'
 DRAGON_FRUIT:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&dEjderha Meyvesi'
+  name: 'Ejderha Meyvesi'
   type:
   - '&7&oYiyecek'
 DRAGON_FRUIT_JUICE:
-  name: '&dEjderha Meyvesi Suyu'
+  name: 'Ejderha Meyvesi Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 DRAGON_FRUIT_PIE:
-  name: '&dEjderha Meyvesi Turtası'
+  name: 'Ejderha Meyvesi Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
@@ -629,11 +624,11 @@ DRAGON_FRUIT_SAPLING:
   description:
   - '&7Meyve ağacı büyütmek için toprağa ek.'
   - '&7Hasat için verdiği meyve bloklarına vur.'
-  name: '&dEjderha Meyvesi Fidanı'
+  name: 'Ejderha Meyvesi Fidanı'
   type:
   - '&7&oBileşen'
 EGG_SALAD:
-  name: '&rYumurta Salatası'
+  name: 'Yumurta Salatası'
   stats:
   - '&7&oAçlığı &b&o6.0 &7&odoldurur'
   type:
@@ -642,82 +637,80 @@ ELDERBERRY:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&cMürver'
+  name: 'Mürver'
   type:
   - '&7&oYiyecek'
 ELDERBERRY_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&cMürver Çalısı'
+  name: 'Mürver Çalısı'
   type:
   - '&7&oBileşen'
 ELDERBERRY_JELLY_SANDWICH:
-  name: '&cMürver Reçelli Sandviç'
+  name: 'Mürver Reçelli Sandviç'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 ELDERBERRY_JUICE:
-  name: '&cMürver Suyu'
+  name: 'Mürver Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 ELDERBERRY_PIE:
-  name: '&cMürver Turtası'
+  name: 'Mürver Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 ELDERBERRY_SMOOTHIE:
-  name: '&cMürver Smoothie'
+  name: 'Mürver Smoothie'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 EMERALD_ESSENCE:
   description:
-  - '&7Zümrüt'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Zümrüt)'
   type:
   - '&7&oSihirli'
 EMERALD_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rZümrüt Bitkisi'
+  name: 'Zümrüt Bitkisi'
   type:
   - '&7&oSihirli'
 ENDER_ESSENCE:
   description:
-  - '&7Ender'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Ender)'
   type:
   - '&7&oSihirli'
 ENDER_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rEnder Bitkisi'
+  name: 'Ender Bitkisi'
   type:
   - '&7&oSihirli'
 FISH_SANDWICH:
-  name: '&rBalıklı Sandviç'
+  name: 'Balıklı Sandviç'
   stats:
   - '&7&oAçlığı &b&o5.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 FISH_TACO:
-  name: '&rBalıklı Tako'
+  name: 'Balıklı Tako'
   stats:
   - '&7&oAçlığı &b&o9.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 FRIES:
-  name: '&rPatates Kızartması'
+  name: 'Patates Kızartması'
   stats:
   - '&7&oAçlığı &b&o6.0 &7&odoldurur'
   type:
@@ -726,11 +719,11 @@ GARLIC:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&rSarımsak'
+  name: 'Sarımsak'
   type:
   - '&7&oYiyecek'
 GARLIC_BREAD:
-  name: '&rSarımsaklı Ekmek'
+  name: 'Sarımsaklı Ekmek'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
@@ -739,83 +732,81 @@ GARLIC_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&rSarımsak Bitkisi'
+  name: 'Sarımsak Bitkisi'
   type:
   - '&7&oBileşen'
 GARLIC_CHEESE_BREAD:
-  name: '&rSarımsaklı Peynirli Ekmek'
+  name: 'Sarımsaklı Peynirli Ekmek'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 GLOWSTONE_ESSENCE:
   description:
-  - '&7Işıktaşı'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Işıktaşı)'
   type:
   - '&7&oSihirli'
 GLOWSTONE_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rIşıktaşı Bitkisi'
+  name: 'Işıktaşı Bitkisi'
   type:
   - '&7&oSihirli'
 GOLD_ESSENCE:
   description:
-  - '&7Altın'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Altın)'
   type:
   - '&7&oSihirli'
 GOLD_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rAltın Bitkisi'
+  name: 'Altın Bitkisi'
   type:
   - '&7&oSihirli'
 GRAPE:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&cÜzüm'
+  name: 'Üzüm'
   type:
   - '&7&oYiyecek'
 GRAPE_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&cÜzüm Çalısı'
+  name: 'Üzüm Çalısı'
   type:
   - '&7&oBileşen'
 GRAPE_JELLY_SANDWICH:
-  name: '&cÜzüm Reçelli Sandviç'
+  name: 'Üzüm Reçelli Sandviç'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 GRAPE_JUICE:
-  name: '&cÜzüm Suyu'
+  name: 'Üzüm Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 GRAPE_PIE:
-  name: '&cÜzüm Turtası'
+  name: 'Üzüm Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 GRAPE_SALAD:
-  name: '&cÜzümlü Salata'
+  name: 'Üzümlü Salata'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 GRAPE_SMOOTHIE:
-  name: '&cÜzüm Smoothie'
+  name: 'Üzüm Smoothie'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
@@ -823,61 +814,60 @@ GRAPE_SMOOTHIE:
 GRASS_SEEDS:
   description:
   - '&7Yenilenebilir bir uzun çim kaynağı - fidan ve çalı tohumu için kes.'
-  name: '&rÇim Tohumu'
+  name: 'Çim Tohumu'
   type:
   - '&7&oCihaz'
   usage:
   - '&7&oToprağa ekilebilir'
 GRILLED_SANDWICH:
-  name: '&rIzgara Sandviç'
+  name: 'Izgara Sandviç'
   stats:
   - '&7&oAçlığı &b&o5.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 HAMBURGER:
-  name: '&rHamburger'
+  name: 'Hamburger'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 HOT_CHOCOLATE:
-  name: '&6Sıcak Çikolata'
+  name: 'Sıcak Çikolata'
   stats:
   - '&7&oAçlığı &b&o4.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 HOT_DOG:
-  name: '&rSosisli Sandviç'
+  name: 'Sosisli Sandviç'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 ICE_CREAM:
-  name: '&rDondurma'
+  name: 'Dondurma'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 ICE_CUBE:
-  name: '&bBuz Küpü'
+  name: 'Buz Küpü'
   type:
   - '&7&oBileşen'
 IRON_ESSENCE:
   description:
-  - '&7Demir'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Demir)'
   type:
   - '&7&oSihirli'
 IRON_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rDemir Bitkisi'
+  name: 'Demir Bitkisi'
   type:
   - '&7&oSihirli'
 JAMMY_DODGER:
-  name: '&cReçelli Bisküvi'
+  name: 'Reçelli Bisküvi'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
@@ -885,59 +875,57 @@ JAMMY_DODGER:
 KITCHEN:
   description:
   - '&a&oBurada bir sürü farklı lezzet hazırlayabilirsin!'
-  name: '&eMutfak'
+  name: 'Mutfak'
   type:
   - '&7&oYapı'
   usage:
   - '&a&oSonuç Fırının çıkış yuvasına gelir'
 LAMINGTON:
-  name: '&rLamington'
+  name: 'Lamington'
   stats:
   - '&7&oAçlığı &b&o9.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 LAPIS_ESSENCE:
   description:
-  - '&7Lapis'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Lapis)'
   type:
   - '&7&oSihirli'
 LAPIS_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rLapis Bitkisi'
+  name: 'Lapis Bitkisi'
   type:
   - '&7&oSihirli'
 LASAGNA:
-  name: '&rLazanya'
+  name: 'Lazanya'
   stats:
   - '&7&oAçlığı &b&o8.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 LEAD_ESSENCE:
   description:
-  - '&7Kurşun'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Kurşun)'
   type:
   - '&7&oSihirli'
 LEAD_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rKurşun Bitkisi'
+  name: 'Kurşun Bitkisi'
   type:
   - '&7&oSihirli'
 LEAFY_CHICKEN_SANDWICH:
-  name: '&rMarullu Tavuklu Sandviç'
+  name: 'Marullu Tavuklu Sandviç'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 LEAFY_FISH_SANDWICH:
-  name: '&rMarullu Balıklı Sandviç'
+  name: 'Marullu Balıklı Sandviç'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
@@ -946,29 +934,29 @@ LEMON:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&eLimon'
+  name: 'Limon'
   type:
   - '&7&oYiyecek'
 LEMONADE:
-  name: '&eLimonata'
+  name: 'Limonata'
   stats:
   - '&7&oAçlığı &b&o4.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 LEMON_ICED_TEA:
-  name: '&eBuzlu Limonlu Çay'
+  name: 'Buzlu Limonlu Çay'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 LEMON_JUICE:
-  name: '&eLimon Suyu'
+  name: 'Limon Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 LEMON_PIE:
-  name: '&eLimon Turtası'
+  name: 'Limon Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
@@ -977,38 +965,38 @@ LEMON_SAPLING:
   description:
   - '&7Meyve ağacı büyütmek için toprağa ek.'
   - '&7Hasat için verdiği meyve bloklarına vur.'
-  name: '&eLimon Fidanı'
+  name: 'Limon Fidanı'
   type:
   - '&7&oBileşen'
 LETTUCE:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&2Marul'
+  name: 'Marul'
   type:
   - '&7&oYiyecek'
 LETTUCE_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&2Marul Bitkisi'
+  name: 'Marul Bitkisi'
   type:
   - '&7&oBileşen'
 LIME:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&aMisket Limonu'
+  name: 'Misket Limonu'
   type:
   - '&7&oYiyecek'
 LIME_JUICE:
-  name: '&aMisket Limonu Suyu'
+  name: 'Misket Limonu Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 LIME_PIE:
-  name: '&aMisket Limonu Turtası'
+  name: 'Misket Limonu Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
@@ -1017,70 +1005,69 @@ LIME_SAPLING:
   description:
   - '&7Meyve ağacı büyütmek için toprağa ek.'
   - '&7Hasat için verdiği meyve bloklarına vur.'
-  name: '&aMisket Limonu Fidanı'
+  name: 'Misket Limonu Fidanı'
   type:
   - '&7&oBileşen'
 LIME_SMOOTHIE:
-  name: '&aMisket Limonu Smoothie'
+  name: 'Misket Limonu Smoothie'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 MAYO:
-  name: '&rMayonez'
+  name: 'Mayonez'
   type:
   - '&7&oBileşen'
 MOLASSES:
-  name: '&8Pekmez'
+  name: 'Pekmez'
   type:
   - '&7&oBileşen'
 MUSTARD:
-  name: '&eHardal'
+  name: 'Hardal'
   type:
   - '&7&oBileşen'
 MUSTARD_SEED:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&eHardal Tohumu'
+  name: 'Hardal Tohumu'
   type:
   - '&7&oYiyecek'
 MUSTARD_SEED_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&eHardal Tohumu Bitkisi'
+  name: 'Hardal Tohumu Bitkisi'
   type:
   - '&7&oBileşen'
 NETHERITE_ESSENCE:
   description:
-  - '&7Netherit'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Netherit)'
   type:
   - '&7&oSihirli'
 NETHERITE_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rNetherit Bitkisi'
+  name: 'Netherit Bitkisi'
   type:
   - '&7&oSihirli'
 OAK_APPLE:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&cMeşe Elması'
+  name: 'Meşe Elması'
   type:
   - '&7&oYiyecek'
 OAK_APPLE_JUICE:
-  name: '&cMeşe Elması Suyu'
+  name: 'Meşe Elması Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 OAK_APPLE_PIE:
-  name: '&cMeşe Elması Turtası'
+  name: 'Meşe Elması Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
@@ -1089,52 +1076,51 @@ OAK_APPLE_SAPLING:
   description:
   - '&7Meyve ağacı büyütmek için toprağa ek.'
   - '&7Hasat için verdiği meyve bloklarına vur.'
-  name: '&cMeşe Elması Fidanı'
+  name: 'Meşe Elması Fidanı'
   type:
   - '&7&oBileşen'
 OBSIDIAN_ESSENCE:
   description:
-  - '&7Obsidyen'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Obsidyen)'
   type:
   - '&7&oSihirli'
 OBSIDIAN_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rObsidyen Bitkisi'
+  name: 'Obsidyen Bitkisi'
   type:
   - '&7&oSihirli'
 ONION:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&cSoğan'
+  name: 'Soğan'
   type:
   - '&7&oYiyecek'
 ONION_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&cSoğan Bitkisi'
+  name: 'Soğan Bitkisi'
   type:
   - '&7&oBileşen'
 ORANGE:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&6Portakal'
+  name: 'Portakal'
   type:
   - '&7&oYiyecek'
 ORANGE_JUICE:
-  name: '&6Portakal Suyu'
+  name: 'Portakal Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 ORANGE_PIE:
-  name: '&6Portakal Turtası'
+  name: 'Portakal Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
@@ -1143,17 +1129,17 @@ ORANGE_SAPLING:
   description:
   - '&7Meyve ağacı büyütmek için toprağa ek.'
   - '&7Hasat için verdiği meyve bloklarına vur.'
-  name: '&6Portakal Fidanı'
+  name: 'Portakal Fidanı'
   type:
   - '&7&oBileşen'
 PANCAKES:
-  name: '&rPankek'
+  name: 'Pankek'
   stats:
   - '&7&oAçlığı &b&o6.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 PAVLOVA:
-  name: '&rPavlova'
+  name: 'Pavlova'
   stats:
   - '&7&oAçlığı &b&o9.0 &7&odoldurur'
   type:
@@ -1162,23 +1148,23 @@ PEACH:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&5Şeftali'
+  name: 'Şeftali'
   type:
   - '&7&oYiyecek'
 PEACH_ICED_TEA:
-  name: '&dBuzlu Şeftalili Çay'
+  name: 'Buzlu Şeftalili Çay'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 PEACH_JUICE:
-  name: '&5Şeftali Suyu'
+  name: 'Şeftali Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 PEACH_PIE:
-  name: '&5Şeftali Turtası'
+  name: 'Şeftali Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
@@ -1187,24 +1173,24 @@ PEACH_SAPLING:
   description:
   - '&7Meyve ağacı büyütmek için toprağa ek.'
   - '&7Hasat için verdiği meyve bloklarına vur.'
-  name: '&5Şeftali Fidanı'
+  name: 'Şeftali Fidanı'
   type:
   - '&7&oBileşen'
 PEAR:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&aArmut'
+  name: 'Armut'
   type:
   - '&7&oYiyecek'
 PEAR_JUICE:
-  name: '&aArmut Suyu'
+  name: 'Armut Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 PEAR_PIE:
-  name: '&aArmut Turtası'
+  name: 'Armut Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
@@ -1213,11 +1199,11 @@ PEAR_SAPLING:
   description:
   - '&7Meyve ağacı büyütmek için toprağa ek.'
   - '&7Hasat için verdiği meyve bloklarına vur.'
-  name: '&aArmut Fidanı'
+  name: 'Armut Fidanı'
   type:
   - '&7&oBileşen'
 PINACOLADA:
-  name: '&6Pinacolada'
+  name: 'Pinacolada'
   stats:
   - '&7&oAçlığı &b&o7.0 &7&odoldurur'
   type:
@@ -1226,24 +1212,24 @@ PINEAPPLE:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&6Ananas'
+  name: 'Ananas'
   type:
   - '&7&oYiyecek'
 PINEAPPLE_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&6Ananas Bitkisi'
+  name: 'Ananas Bitkisi'
   type:
   - '&7&oBileşen'
 PINEAPPLE_JUICE:
-  name: '&6Ananas Suyu'
+  name: 'Ananas Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 PINEAPPLE_SMOOTHIE:
-  name: '&6Ananas Smoothie'
+  name: 'Ananas Smoothie'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
@@ -1252,17 +1238,17 @@ PLUM:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&5Erik'
+  name: 'Erik'
   type:
   - '&7&oYiyecek'
 PLUM_JUICE:
-  name: '&5Erik Suyu'
+  name: 'Erik Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 PLUM_PIE:
-  name: '&5Erik Turtası'
+  name: 'Erik Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
@@ -1271,24 +1257,24 @@ PLUM_SAPLING:
   description:
   - '&7Meyve ağacı büyütmek için toprağa ek.'
   - '&7Hasat için verdiği meyve bloklarına vur.'
-  name: '&5Erik Fidanı'
+  name: 'Erik Fidanı'
   type:
   - '&7&oBileşen'
 POMEGRANATE:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&4Nar'
+  name: 'Nar'
   type:
   - '&7&oYiyecek'
 POMEGRANATE_JUICE:
-  name: '&4Nar Suyu'
+  name: 'Nar Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 POMEGRANATE_PIE:
-  name: '&4Nar Turtası'
+  name: 'Nar Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
@@ -1297,253 +1283,249 @@ POMEGRANATE_SAPLING:
   description:
   - '&7Meyve ağacı büyütmek için toprağa ek.'
   - '&7Hasat için verdiği meyve bloklarına vur.'
-  name: '&4Nar Fidanı'
+  name: 'Nar Fidanı'
   type:
   - '&7&oBileşen'
 POPCORN:
-  name: '&rPatlamış Mısır'
+  name: 'Patlamış Mısır'
   stats:
   - '&7&oAçlığı &b&o4.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 POTATO_SALAD:
-  name: '&rPatates Salatası'
+  name: 'Patates Salatası'
   stats:
   - '&7&oAçlığı &b&o6.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 PUMPKIN_BREAD:
-  name: '&rBalkabaklı Ekmek'
+  name: 'Balkabaklı Ekmek'
   stats:
   - '&7&oAçlığı &b&o4.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 PUMPKIN_CHEESECAKE:
-  name: '&6Balkabaklı Peynirli Kek'
+  name: 'Balkabaklı Peynirli Kek'
   stats:
   - '&7&oAçlığı &b&o8.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 PUMPKIN_MUFFIN:
-  name: '&rBalkabaklı Kek'
+  name: 'Balkabaklı Kek'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 QUARTZ_ESSENCE:
   description:
-  - '&7Kuvars'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Kuvars)'
   type:
   - '&7&oSihirli'
 QUARTZ_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rKuvars Bitkisi'
+  name: 'Kuvars Bitkisi'
   type:
   - '&7&oSihirli'
 RASPBERRY:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&dAhududu'
+  name: 'Ahududu'
   type:
   - '&7&oYiyecek'
 RASPBERRY_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&dAhududu Çalısı'
+  name: 'Ahududu Çalısı'
   type:
   - '&7&oBileşen'
 RASPBERRY_ICED_TEA:
-  name: '&dBuzlu Ahududulu Çay'
+  name: 'Buzlu Ahududulu Çay'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 RASPBERRY_JELLY_SANDWICH:
-  name: '&dAhududu Reçelli Sandviç'
+  name: 'Ahududu Reçelli Sandviç'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 RASPBERRY_JUICE:
-  name: '&dAhududu Suyu'
+  name: 'Ahududu Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 RASPBERRY_PIE:
-  name: '&dAhududu Turtası'
+  name: 'Ahududu Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 RASPBERRY_SMOOTHIE:
-  name: '&dAhududu Smoothie'
+  name: 'Ahududu Smoothie'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 REDSTONE_ESSENCE:
   description:
-  - '&7Kızıltaş'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Kızıltaş)'
   type:
   - '&7&oSihirli'
 REDSTONE_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rKızıltaş Bitkisi'
+  name: 'Kızıltaş Bitkisi'
   type:
   - '&7&oSihirli'
 RED_BELL_PEPPER:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&cKırmızı Dolmalık Biber'
+  name: 'Kırmızı Dolmalık Biber'
   type:
   - '&7&oYiyecek'
 RED_BELL_PEPPER_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&cKırmızı Dolmalık Biber Bitkisi'
+  name: 'Kırmızı Dolmalık Biber Bitkisi'
   type:
   - '&7&oBileşen'
 SALTY_POPCORN:
-  name: '&rPatlamış Mısır &7(Tuzlu)'
+  name: 'Patlamış Mısır (Tuzlu)'
   stats:
   - '&7&oAçlığı &b&o6.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 SANDWICH:
-  name: '&rSandviç'
+  name: 'Sandviç'
   stats:
   - '&7&oAçlığı &b&o9.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 SHEPARDS_PIE:
-  name: '&rÇoban Turtası'
+  name: 'Çoban Turtası'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 SILVER_ESSENCE:
   description:
-  - '&7Gümüş'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Gümüş)'
   type:
   - '&7&oSihirli'
 SILVER_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rGümüş Bitkisi'
+  name: 'Gümüş Bitkisi'
   type:
   - '&7&oSihirli'
 SLIME_ESSENCE:
   description:
-  - '&7Slime'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Slime)'
   type:
   - '&7&oSihirli'
 SLIME_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rSlime Bitkisi'
+  name: 'Slime Bitkisi'
   type:
   - '&7&oSihirli'
 STRAWBERRY:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&4Çilek'
+  name: 'Çilek'
   type:
   - '&7&oYiyecek'
 STRAWBERRY_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&4Çilek Çalısı'
+  name: 'Çilek Çalısı'
   type:
   - '&7&oBileşen'
 STRAWBERRY_ICED_TEA:
-  name: '&4Buzlu Çilekli Çay'
+  name: 'Buzlu Çilekli Çay'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 STRAWBERRY_JELLY_SANDWICH:
-  name: '&4Çilek Reçelli Sandviç'
+  name: 'Çilek Reçelli Sandviç'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 STRAWBERRY_JUICE:
-  name: '&4Çilek Suyu'
+  name: 'Çilek Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 STRAWBERRY_PIE:
-  name: '&4Çilek Turtası'
+  name: 'Çilek Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 STRAWBERRY_SALAD:
-  name: '&cÇilekli Salata'
+  name: 'Çilekli Salata'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 STRAWBERRY_SMOOTHIE:
-  name: '&4Çilek Smoothie'
+  name: 'Çilek Smoothie'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 STREET_TACO:
-  name: '&rSokak Takosu'
+  name: 'Sokak Takosu'
   stats:
   - '&7&oAçlığı &b&o9.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 STUFFED_RED_BELL_PEPPER:
-  name: '&cKırmızı Biber Dolması'
+  name: 'Kırmızı Biber Dolması'
   stats:
   - '&7&oAçlığı &b&o7.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 SWEETENED_PEAR_CHEESECAKE:
-  name: '&6Şekerli Armutlu Peynirli Kek'
+  name: 'Şekerli Armutlu Peynirli Kek'
   stats:
   - '&7&oAçlığı &b&o9.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 SWEETENED_TEA:
-  name: '&aŞekerli Çay'
+  name: 'Şekerli Çay'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 SWEET_BERRY_PANCAKES:
-  name: '&rTatlı Meyveli Pankek'
+  name: 'Tatlı Meyveli Pankek'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 SWEET_POPCORN:
-  name: '&rPatlamış Mısır &7(Tatlı)'
+  name: 'Patlamış Mısır (Tatlı)'
   stats:
   - '&7&oAçlığı &b&o6.0 &7&odoldurur'
   type:
@@ -1552,24 +1534,24 @@ SWEET_POTATO:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&6Tatlı Patates'
+  name: 'Tatlı Patates'
   type:
   - '&7&oYiyecek'
 SWEET_POTATO_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&6Tatlı Patates Bitkisi'
+  name: 'Tatlı Patates Bitkisi'
   type:
   - '&7&oBileşen'
 SWEET_POTATO_PIE:
-  name: '&rTatlı Patates Turtası'
+  name: 'Tatlı Patates Turtası'
   stats:
   - '&7&oAçlığı &b&o6.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 TACO:
-  name: '&rTako'
+  name: 'Tako'
   stats:
   - '&7&oAçlığı &b&o9.0 &7&odoldurur'
   type:
@@ -1578,56 +1560,55 @@ TEA_LEAF:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&aÇay Yaprağı'
+  name: 'Çay Yaprağı'
   type:
   - '&7&oYiyecek'
 TEA_LEAF_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&aÇay Yaprağı Bitkisi'
+  name: 'Çay Yaprağı Bitkisi'
   type:
   - '&7&oBileşen'
 THAI_TEA:
-  name: '&6Tayland Çayı'
+  name: 'Tayland Çayı'
   stats:
   - '&7&oAçlığı &b&o7.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 TIN_ESSENCE:
   description:
-  - '&7Kalay'
   - '&7Kaynağı büyütmek için eşleşen Bitkiyi üret.'
-  name: '&rBüyülü Öz'
+  name: 'Büyülü Öz (Kalay)'
   type:
   - '&7&oSihirli'
 TIN_PLANT:
   description:
   - '&7Büyülü bir ekin. Toprağa ek, bırak büyüsün, sonra kaynağı için hasat et.'
   - '&7Daha yüksek kademeler tarifte önceki kademenin bitkisini gerektirir.'
-  name: '&rKalay Bitkisi'
+  name: 'Kalay Bitkisi'
   type:
   - '&7&oSihirli'
 TIRAMISU:
-  name: '&rTiramisu'
+  name: 'Tiramisu'
   stats:
   - '&7&oAçlığı &b&o8.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 TIRAMISU_WITH_BLACKBERRIES:
-  name: '&rBöğürtlenli Tiramisu'
+  name: 'Böğürtlenli Tiramisu'
   stats:
   - '&7&oAçlığı &b&o9.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 TIRAMISU_WITH_RASPBERRIES:
-  name: '&rAhududulu Tiramisu'
+  name: 'Ahududulu Tiramisu'
   stats:
   - '&7&oAçlığı &b&o9.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 TIRAMISU_WITH_STRAWBERRIES:
-  name: '&rÇilekli Tiramisu'
+  name: 'Çilekli Tiramisu'
   stats:
   - '&7&oAçlığı &b&o9.0 &7&odoldurur'
   type:
@@ -1636,45 +1617,45 @@ TOMATO:
   description:
   - '&7Taze bir Egzotik Bahçe hasadı.'
   - '&7Çiğ ye, meyve suyu yap ya da bir yemeğe pişir.'
-  name: '&4Domates'
+  name: 'Domates'
   type:
   - '&7&oYiyecek'
 TOMATO_BUSH:
   description:
   - '&7Toprağa ek, yavaşça olgunlaşır.'
   - '&7Olgunken sağ tıkla, yok etmeden hasat et.'
-  name: '&4Domates Bitkisi'
+  name: 'Domates Bitkisi'
   type:
   - '&7&oBileşen'
 TOMATO_JUICE:
-  name: '&4Domates Suyu'
+  name: 'Domates Suyu'
   stats:
   - '&7&oAçlığı &b&o3.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 TOMATO_SOUP:
-  name: '&4Domates Çorbası'
+  name: 'Domates Çorbası'
   stats:
   - '&7&oAçlığı &b&o5.5 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 VEGETABLE_OIL:
-  name: '&rBitkisel Yağ'
+  name: 'Bitkisel Yağ'
   type:
   - '&7&oBileşen'
 WAFFLES:
-  name: '&rWaffle'
+  name: 'Waffle'
   stats:
   - '&7&oAçlığı &b&o6.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 WINE:
-  name: '&cŞarap'
+  name: 'Şarap'
   stats:
   - '&7&oAçlığı &b&o5.0 &7&odoldurur'
   type:
   - '&7&oYiyecek'
 YEAST:
-  name: '&rMaya'
+  name: 'Maya'
   type:
   - '&7&oBileşen'

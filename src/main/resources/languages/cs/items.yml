@@ -1,43 +1,42 @@
 ALUMINUM_ESSENCE:
   description:
-  - '&7Hliník'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Hliník)'
   type:
   - '&7&oMagické'
 ALUMINUM_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina hliníku'
+  name: 'Rostlina hliníku'
   type:
   - '&7&oMagické'
 APPLE_PEAR_CAKE:
-  name: '&cJablečno-hruškový dort'
+  name: 'Jablečno-hruškový dort'
   stats:
   - '&7&oObnoví &b&o9.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 BACON:
-  name: '&rSlanina'
+  name: 'Slanina'
   stats:
   - '&7&oObnoví &b&o1.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 BACON_BURGER:
-  name: '&rBurger se slaninou'
+  name: 'Burger se slaninou'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 BACON_CHEESEBURGER:
-  name: '&rCheeseburger se slaninou'
+  name: 'Cheeseburger se slaninou'
   stats:
   - '&7&oObnoví &b&o8.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 BACON_SANDWICH:
-  name: '&rSendvič se slaninou'
+  name: 'Sendvič se slaninou'
   stats:
   - '&7&oObnoví &b&o9.5 &7&oHladu'
   type:
@@ -45,13 +44,13 @@ BACON_SANDWICH:
 BACON_WRAPPED_CHEESE_FILLED_HOT_DOG:
   description:
   - '&7&o"Když vařím" - @Eyamaz'
-  name: '&rHotdog plněný sýrem a obalený slaninou'
+  name: 'Hotdog plněný sýrem a obalený slaninou'
   stats:
   - '&7&oObnoví &b&o8.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 BAGEL:
-  name: '&rBagel'
+  name: 'Bagel'
   stats:
   - '&7&oObnoví &b&o2.0 &7&oHladu'
   type:
@@ -59,7 +58,7 @@ BAGEL:
 BBQ_BACON_WRAPPED_HOT_DOG:
   description:
   - '&7&o"chceš si promluvit o hotdozích?" - @Pahimar'
-  name: '&rBBQ hotdog obalený slaninou'
+  name: 'BBQ hotdog obalený slaninou'
   stats:
   - '&7&oObnoví &b&o8.5 &7&oHladu'
   type:
@@ -67,23 +66,23 @@ BBQ_BACON_WRAPPED_HOT_DOG:
 BBQ_DOUBLE_BACON_WRAPPED_HOT_DOG_IN_A_TORTILLA_WITH_CHEESE:
   description:
   - '&7&o"Když vařím" - @Eyamaz'
-  name: '&rBBQ hotdog obalený dvojitou slaninou v tortille se sýrem'
+  name: 'BBQ hotdog obalený dvojitou slaninou v tortille se sýrem'
   stats:
   - '&7&oObnoví &b&o10.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 BBQ_SAUCE:
-  name: '&cBBQ omáčka'
+  name: 'BBQ omáčka'
   type:
   - '&7&oKomponenta'
 BISCUIT:
-  name: '&6Sušenka'
+  name: 'Sušenka'
   stats:
   - '&7&oObnoví &b&o2.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 BISCUITS_GRAVY:
-  name: '&rSušenky s venkovskou omáčkou'
+  name: 'Sušenky s venkovskou omáčkou'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
@@ -92,42 +91,42 @@ BLACKBERRY:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&8Ostružina'
+  name: 'Ostružina'
   type:
   - '&7&oJídlo'
 BLACKBERRY_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&8Ostružinový keř'
+  name: 'Ostružinový keř'
   type:
   - '&7&oKomponenta'
 BLACKBERRY_COBBLER:
-  name: '&8Ostružinový drobenkový koláč'
+  name: 'Ostružinový drobenkový koláč'
   stats:
   - '&7&oObnoví &b&o6.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 BLACKBERRY_JELLY_SANDWICH:
-  name: '&8Sendvič s ostružinovým želé'
+  name: 'Sendvič s ostružinovým želé'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 BLACKBERRY_JUICE:
-  name: '&8Ostružinová šťáva'
+  name: 'Ostružinová šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 BLACKBERRY_PIE:
-  name: '&8Ostružinový koláč'
+  name: 'Ostružinový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 BLACKBERRY_SMOOTHIE:
-  name: '&8Ostružinové smoothie'
+  name: 'Ostružinové smoothie'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
@@ -136,18 +135,18 @@ BLACK_PEPPER:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&8Černý pepř'
+  name: 'Černý pepř'
   type:
   - '&7&oJídlo'
 BLACK_PEPPER_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&8Rostlina černého pepře'
+  name: 'Rostlina černého pepře'
   type:
   - '&7&oKomponenta'
 BLT:
-  name: '&rSendvič BLT'
+  name: 'Sendvič BLT'
   stats:
   - '&7&oObnoví &b&o9.0 &7&oHladu'
   type:
@@ -156,70 +155,70 @@ BLUEBERRY:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&9Borůvka'
+  name: 'Borůvka'
   type:
   - '&7&oJídlo'
 BLUEBERRY_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&9Borůvkový keř'
+  name: 'Borůvkový keř'
   type:
   - '&7&oKomponenta'
 BLUEBERRY_CHEESECAKE:
-  name: '&9Borůvkový tvarohový koláč'
+  name: 'Borůvkový tvarohový koláč'
   stats:
   - '&7&oObnoví &b&o8.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 BLUEBERRY_JELLY_SANDWICH:
-  name: '&9Sendvič s borůvkovým želé'
+  name: 'Sendvič s borůvkovým želé'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 BLUEBERRY_JUICE:
-  name: '&9Borůvková šťáva'
+  name: 'Borůvková šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 BLUEBERRY_MUFFIN:
-  name: '&rBorůvkový muffin'
+  name: 'Borůvkový muffin'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 BLUEBERRY_PANCAKES:
-  name: '&rBorůvkové lívance'
+  name: 'Borůvkové lívance'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 BLUEBERRY_PIE:
-  name: '&9Borůvkový koláč'
+  name: 'Borůvkový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 BLUEBERRY_SMOOTHIE:
-  name: '&9Borůvkové smoothie'
+  name: 'Borůvkové smoothie'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 BOSTON_CREAM_PIE:
-  name: '&rBostonský krémový dort'
+  name: 'Bostonský krémový dort'
   stats:
   - '&7&oObnoví &b&o4.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 BROWN_SUGAR:
-  name: '&rHnědý cukr'
+  name: 'Hnědý cukr'
   type:
   - '&7&oKomponenta'
 BURRITO:
-  name: '&rBurrito'
+  name: 'Burrito'
   stats:
   - '&7&oObnoví &b&o9.0 &7&oHladu'
   type:
@@ -228,30 +227,30 @@ CABBAGE:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&2Zelí'
+  name: 'Zelí'
   type:
   - '&7&oJídlo'
 CABBAGE_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&2Rostlina zelí'
+  name: 'Rostlina zelí'
   type:
   - '&7&oKomponenta'
 CARROT_CAKE:
-  name: '&rMrkvový dort'
+  name: 'Mrkvový dort'
   stats:
   - '&7&oObnoví &b&o6.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHEESEBURGER:
-  name: '&rCheeseburger'
+  name: 'Cheeseburger'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHEESECAKE:
-  name: '&rTvarohový koláč'
+  name: 'Tvarohový koláč'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
@@ -260,29 +259,29 @@ CHERRY:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&cTřešeň'
+  name: 'Třešeň'
   type:
   - '&7&oJídlo'
 CHERRY_CHEESECAKE:
-  name: '&cTřešňový tvarohový koláč'
+  name: 'Třešňový tvarohový koláč'
   stats:
   - '&7&oObnoví &b&o8.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHERRY_ICED_TEA:
-  name: '&cTřešňový ledový čaj'
+  name: 'Třešňový ledový čaj'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHERRY_JUICE:
-  name: '&cTřešňová šťáva'
+  name: 'Třešňová šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHERRY_PIE:
-  name: '&cTřešňový koláč'
+  name: 'Třešňový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
@@ -291,71 +290,71 @@ CHERRY_SAPLING:
   description:
   - '&7Zasaď do hlíny a vyroste ovocný strom.'
   - '&7Udeř do bloků ovoce, které nese, a sklidíš je.'
-  name: '&cSazenice třešně'
+  name: 'Sazenice třešně'
   type:
   - '&7&oKomponenta'
 CHICKEN_BURGER:
-  name: '&rKuřecí burger'
+  name: 'Kuřecí burger'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHICKEN_BURRITO:
-  name: '&rKuřecí burrito'
+  name: 'Kuřecí burrito'
   stats:
   - '&7&oObnoví &b&o9.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHICKEN_CHEESEBURGER:
-  name: '&rKuřecí cheeseburger'
+  name: 'Kuřecí cheeseburger'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHICKEN_CURRY:
-  name: '&rKuřecí kari'
+  name: 'Kuřecí kari'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHICKEN_POT_PIE:
-  name: '&rKuřecí slaný koláč'
+  name: 'Kuřecí slaný koláč'
   stats:
   - '&7&oObnoví &b&o8.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHICKEN_SANDWICH:
-  name: '&rKuřecí sendvič'
+  name: 'Kuřecí sendvič'
   stats:
   - '&7&oObnoví &b&o5.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHOCOLATE_BAR:
-  name: '&rTabulka čokolády'
+  name: 'Tabulka čokolády'
   stats:
   - '&7&oObnoví &b&o1.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHOCOLATE_CAKE:
-  name: '&rČokoládový dort'
+  name: 'Čokoládový dort'
   stats:
   - '&7&oObnoví &b&o8.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHOCOLATE_CHIP_MUFFIN:
-  name: '&rMuffin s kousky čokolády'
+  name: 'Muffin s kousky čokolády'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHOCOLATE_PEAR_CAKE:
-  name: '&rČokoládovo-hruškový dort'
+  name: 'Čokoládovo-hruškový dort'
   stats:
   - '&7&oObnoví &b&o9.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 CHOCOLATE_STRAWBERRY:
-  name: '&cJahoda v čokoládě'
+  name: 'Jahoda v čokoládě'
   stats:
   - '&7&oObnoví &b&o2.5 &7&oHladu'
   type:
@@ -364,51 +363,50 @@ CILANTRO:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&aKoriandr'
+  name: 'Koriandr'
   type:
   - '&7&oJídlo'
 CILANTRO_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&aRostlina koriandru'
+  name: 'Rostlina koriandru'
   type:
   - '&7&oKomponenta'
 CLUB_SANDWICH:
-  name: '&rKlubový sendvič'
+  name: 'Klubový sendvič'
   stats:
   - '&7&oObnoví &b&o9.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 COAL_ESSENCE:
   description:
-  - '&7Uhlí'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Uhlí)'
   type:
   - '&7&oMagické'
 COAL_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina uhlí'
+  name: 'Rostlina uhlí'
   type:
   - '&7&oMagické'
 COCONUT:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&6Kokos'
+  name: 'Kokos'
   type:
   - '&7&oJídlo'
 COCONUT_CHICKEN_CURRY:
-  name: '&rKokosové kuřecí kari'
+  name: 'Kokosové kuřecí kari'
   stats:
   - '&7&oObnoví &b&o9.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 COCONUT_MILK:
-  name: '&6Kokosové mléko'
+  name: 'Kokosové mléko'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
@@ -417,85 +415,84 @@ COCONUT_SAPLING:
   description:
   - '&7Zasaď do hlíny a vyroste ovocný strom.'
   - '&7Udeř do bloků ovoce, které nese, a sklidíš je.'
-  name: '&6Sazenice kokosovníku'
+  name: 'Sazenice kokosovníku'
   type:
   - '&7&oKomponenta'
 COPPER_ESSENCE:
   description:
-  - '&7Měď'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Měď)'
   type:
   - '&7&oMagické'
 COPPER_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina mědi'
+  name: 'Rostlina mědi'
   type:
   - '&7&oMagické'
 CORN:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&6Kukuřice'
+  name: 'Kukuřice'
   type:
   - '&7&oJídlo'
 CORNMEAL:
-  name: '&rKukuřičná mouka'
+  name: 'Kukuřičná mouka'
   type:
   - '&7&oKomponenta'
 CORN_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&6Rostlina kukuřice'
+  name: 'Rostlina kukuřice'
   type:
   - '&7&oKomponenta'
 CORN_ON_THE_COB:
-  name: '&6Kukuřičný klas'
+  name: 'Kukuřičný klas'
   stats:
   - '&7&oObnoví &b&o4.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 COUNTRY_GRAVY:
-  name: '&rVenkovská omáčka'
+  name: 'Venkovská omáčka'
   type:
   - '&7&oKomponenta'
 COWBERRY:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&cBrusinka'
+  name: 'Brusinka'
   type:
   - '&7&oJídlo'
 COWBERRY_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&cBrusinkový keř'
+  name: 'Brusinkový keř'
   type:
   - '&7&oKomponenta'
 COWBERRY_JELLY_SANDWICH:
-  name: '&cSendvič s brusinkovým želé'
+  name: 'Sendvič s brusinkovým želé'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 COWBERRY_JUICE:
-  name: '&cBrusinková šťáva'
+  name: 'Brusinková šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 COWBERRY_PIE:
-  name: '&cBrusinkový koláč'
+  name: 'Brusinkový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 COWBERRY_SMOOTHIE:
-  name: '&cBrusinkové smoothie'
+  name: 'Brusinkové smoothie'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
@@ -504,48 +501,48 @@ CRANBERRY:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&cKlikva'
+  name: 'Klikva'
   type:
   - '&7&oJídlo'
 CRANBERRY_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&cKlikvový keř'
+  name: 'Klikvový keř'
   type:
   - '&7&oKomponenta'
 CRANBERRY_JELLY_SANDWICH:
-  name: '&cSendvič s klikvovým želé'
+  name: 'Sendvič s klikvovým želé'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 CRANBERRY_JUICE:
-  name: '&cKlikvová šťáva'
+  name: 'Klikvová šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 CRANBERRY_PIE:
-  name: '&cKlikvový koláč'
+  name: 'Klikvový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 CRANBERRY_SMOOTHIE:
-  name: '&cKlikvové smoothie'
+  name: 'Klikvové smoothie'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 CREAMED_CORN:
-  name: '&rSmetanová kukuřice'
+  name: 'Smetanová kukuřice'
   stats:
   - '&7&oObnoví &b&o4.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 CREAM_COOKIE:
-  name: '&rKrémová sušenka'
+  name: 'Krémová sušenka'
   stats:
   - '&7&oObnoví &b&o6.0 &7&oHladu'
   type:
@@ -553,7 +550,7 @@ CREAM_COOKIE:
 CROOK:
   description:
   - '&7Dřevěná motyka na sklízení zahradních rostlin.'
-  name: '&rHák'
+  name: 'Hák'
   stats:
   - '&7+ &b25% &7míra padání sazenic'
   type:
@@ -562,65 +559,63 @@ CURRY_LEAF:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&2Kari list'
+  name: 'Kari list'
   type:
   - '&7&oJídlo'
 CURRY_LEAF_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&2Rostlina kari listu'
+  name: 'Rostlina kari listu'
   type:
   - '&7&oKomponenta'
 DELUXE_CHEESEBURGER:
-  name: '&rLuxusní cheeseburger'
+  name: 'Luxusní cheeseburger'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 DIAMOND_ESSENCE:
   description:
-  - '&7Diamant'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Diamant)'
   type:
   - '&7&oMagické'
 DIAMOND_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina diamantu'
+  name: 'Rostlina diamantu'
   type:
   - '&7&oMagické'
 DIRT_ESSENCE:
   description:
-  - '&7Hlína'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Hlína)'
   type:
   - '&7&oMagické'
 DIRT_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina hlíny'
+  name: 'Rostlina hlíny'
   type:
   - '&7&oMagické'
 DRAGON_FRUIT:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&dDračí ovoce'
+  name: 'Dračí ovoce'
   type:
   - '&7&oJídlo'
 DRAGON_FRUIT_JUICE:
-  name: '&dŠťáva z dračího ovoce'
+  name: 'Šťáva z dračího ovoce'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 DRAGON_FRUIT_PIE:
-  name: '&dKoláč z dračího ovoce'
+  name: 'Koláč z dračího ovoce'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
@@ -629,11 +624,11 @@ DRAGON_FRUIT_SAPLING:
   description:
   - '&7Zasaď do hlíny a vyroste ovocný strom.'
   - '&7Udeř do bloků ovoce, které nese, a sklidíš je.'
-  name: '&dSazenice dračího ovoce'
+  name: 'Sazenice dračího ovoce'
   type:
   - '&7&oKomponenta'
 EGG_SALAD:
-  name: '&rVaječný salát'
+  name: 'Vaječný salát'
   stats:
   - '&7&oObnoví &b&o6.0 &7&oHladu'
   type:
@@ -642,82 +637,80 @@ ELDERBERRY:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&cBezinka'
+  name: 'Bezinka'
   type:
   - '&7&oJídlo'
 ELDERBERRY_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&cBezinkový keř'
+  name: 'Bezinkový keř'
   type:
   - '&7&oKomponenta'
 ELDERBERRY_JELLY_SANDWICH:
-  name: '&cSendvič s bezinkovým želé'
+  name: 'Sendvič s bezinkovým želé'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 ELDERBERRY_JUICE:
-  name: '&cBezinková šťáva'
+  name: 'Bezinková šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 ELDERBERRY_PIE:
-  name: '&cBezinkový koláč'
+  name: 'Bezinkový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 ELDERBERRY_SMOOTHIE:
-  name: '&cBezinkové smoothie'
+  name: 'Bezinkové smoothie'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 EMERALD_ESSENCE:
   description:
-  - '&7Smaragd'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Smaragd)'
   type:
   - '&7&oMagické'
 EMERALD_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina smaragdu'
+  name: 'Rostlina smaragdu'
   type:
   - '&7&oMagické'
 ENDER_ESSENCE:
   description:
-  - '&7Ender'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Ender)'
   type:
   - '&7&oMagické'
 ENDER_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina enderu'
+  name: 'Rostlina enderu'
   type:
   - '&7&oMagické'
 FISH_SANDWICH:
-  name: '&rRybí sendvič'
+  name: 'Rybí sendvič'
   stats:
   - '&7&oObnoví &b&o5.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 FISH_TACO:
-  name: '&rRybí taco'
+  name: 'Rybí taco'
   stats:
   - '&7&oObnoví &b&o9.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 FRIES:
-  name: '&rHranolky'
+  name: 'Hranolky'
   stats:
   - '&7&oObnoví &b&o6.0 &7&oHladu'
   type:
@@ -726,11 +719,11 @@ GARLIC:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&rČesnek'
+  name: 'Česnek'
   type:
   - '&7&oJídlo'
 GARLIC_BREAD:
-  name: '&rČesnekový chléb'
+  name: 'Česnekový chléb'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
@@ -739,83 +732,81 @@ GARLIC_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&rRostlina česneku'
+  name: 'Rostlina česneku'
   type:
   - '&7&oKomponenta'
 GARLIC_CHEESE_BREAD:
-  name: '&rČesnekový chléb se sýrem'
+  name: 'Česnekový chléb se sýrem'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 GLOWSTONE_ESSENCE:
   description:
-  - '&7Zářivec'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Zářivec)'
   type:
   - '&7&oMagické'
 GLOWSTONE_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina zářivce'
+  name: 'Rostlina zářivce'
   type:
   - '&7&oMagické'
 GOLD_ESSENCE:
   description:
-  - '&7Zlato'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Zlato)'
   type:
   - '&7&oMagické'
 GOLD_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina zlata'
+  name: 'Rostlina zlata'
   type:
   - '&7&oMagické'
 GRAPE:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&cHrozen'
+  name: 'Hrozen'
   type:
   - '&7&oJídlo'
 GRAPE_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&cHroznový keř'
+  name: 'Hroznový keř'
   type:
   - '&7&oKomponenta'
 GRAPE_JELLY_SANDWICH:
-  name: '&cSendvič s hroznovým želé'
+  name: 'Sendvič s hroznovým želé'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 GRAPE_JUICE:
-  name: '&cHroznová šťáva'
+  name: 'Hroznová šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 GRAPE_PIE:
-  name: '&cHroznový koláč'
+  name: 'Hroznový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 GRAPE_SALAD:
-  name: '&cHroznový salát'
+  name: 'Hroznový salát'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 GRAPE_SMOOTHIE:
-  name: '&cHroznové smoothie'
+  name: 'Hroznové smoothie'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
@@ -823,61 +814,60 @@ GRAPE_SMOOTHIE:
 GRASS_SEEDS:
   description:
   - '&7Obnovitelný zdroj vysoké trávy - posekej ji pro sazenice a semena keřů.'
-  name: '&rSemena trávy'
+  name: 'Semena trávy'
   type:
   - '&7&oPomůcka'
   usage:
   - '&7&oLze zasadit do hlíny'
 GRILLED_SANDWICH:
-  name: '&rGrilovaný sendvič'
+  name: 'Grilovaný sendvič'
   stats:
   - '&7&oObnoví &b&o5.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 HAMBURGER:
-  name: '&rHamburger'
+  name: 'Hamburger'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 HOT_CHOCOLATE:
-  name: '&6Horká čokoláda'
+  name: 'Horká čokoláda'
   stats:
   - '&7&oObnoví &b&o4.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 HOT_DOG:
-  name: '&rHotdog'
+  name: 'Hotdog'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 ICE_CREAM:
-  name: '&rZmrzlina'
+  name: 'Zmrzlina'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 ICE_CUBE:
-  name: '&bKostka ledu'
+  name: 'Kostka ledu'
   type:
   - '&7&oKomponenta'
 IRON_ESSENCE:
   description:
-  - '&7Železo'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Železo)'
   type:
   - '&7&oMagické'
 IRON_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina železa'
+  name: 'Rostlina železa'
   type:
   - '&7&oMagické'
 JAMMY_DODGER:
-  name: '&cSušenka s marmeládou'
+  name: 'Sušenka s marmeládou'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
@@ -885,59 +875,57 @@ JAMMY_DODGER:
 KITCHEN:
   description:
   - '&a&oTady si můžeš udělat spoustu dobrot!'
-  name: '&eKuchyně'
+  name: 'Kuchyně'
   type:
   - '&7&oMultiblok'
   usage:
   - '&a&oVýsledek se objeví ve výstupním slotu pece'
 LAMINGTON:
-  name: '&rLamington'
+  name: 'Lamington'
   stats:
   - '&7&oObnoví &b&o9.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 LAPIS_ESSENCE:
   description:
-  - '&7Lazurit'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Lazurit)'
   type:
   - '&7&oMagické'
 LAPIS_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina lazuritu'
+  name: 'Rostlina lazuritu'
   type:
   - '&7&oMagické'
 LASAGNA:
-  name: '&rLasagne'
+  name: 'Lasagne'
   stats:
   - '&7&oObnoví &b&o8.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 LEAD_ESSENCE:
   description:
-  - '&7Olovo'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Olovo)'
   type:
   - '&7&oMagické'
 LEAD_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina olova'
+  name: 'Rostlina olova'
   type:
   - '&7&oMagické'
 LEAFY_CHICKEN_SANDWICH:
-  name: '&rKuřecí sendvič se salátem'
+  name: 'Kuřecí sendvič se salátem'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 LEAFY_FISH_SANDWICH:
-  name: '&rRybí sendvič se salátem'
+  name: 'Rybí sendvič se salátem'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
@@ -946,29 +934,29 @@ LEMON:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&eCitron'
+  name: 'Citron'
   type:
   - '&7&oJídlo'
 LEMONADE:
-  name: '&eLimonáda'
+  name: 'Limonáda'
   stats:
   - '&7&oObnoví &b&o4.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 LEMON_ICED_TEA:
-  name: '&eCitronový ledový čaj'
+  name: 'Citronový ledový čaj'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 LEMON_JUICE:
-  name: '&eCitronová šťáva'
+  name: 'Citronová šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 LEMON_PIE:
-  name: '&eCitronový koláč'
+  name: 'Citronový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
@@ -977,38 +965,38 @@ LEMON_SAPLING:
   description:
   - '&7Zasaď do hlíny a vyroste ovocný strom.'
   - '&7Udeř do bloků ovoce, které nese, a sklidíš je.'
-  name: '&eSazenice citroníku'
+  name: 'Sazenice citroníku'
   type:
   - '&7&oKomponenta'
 LETTUCE:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&2Hlávkový salát'
+  name: 'Hlávkový salát'
   type:
   - '&7&oJídlo'
 LETTUCE_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&2Rostlina hlávkového salátu'
+  name: 'Rostlina hlávkového salátu'
   type:
   - '&7&oKomponenta'
 LIME:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&aLimeta'
+  name: 'Limeta'
   type:
   - '&7&oJídlo'
 LIME_JUICE:
-  name: '&aLimetová šťáva'
+  name: 'Limetová šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 LIME_PIE:
-  name: '&aLimetový koláč'
+  name: 'Limetový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
@@ -1017,70 +1005,69 @@ LIME_SAPLING:
   description:
   - '&7Zasaď do hlíny a vyroste ovocný strom.'
   - '&7Udeř do bloků ovoce, které nese, a sklidíš je.'
-  name: '&aSazenice limetovníku'
+  name: 'Sazenice limetovníku'
   type:
   - '&7&oKomponenta'
 LIME_SMOOTHIE:
-  name: '&aLimetové smoothie'
+  name: 'Limetové smoothie'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 MAYO:
-  name: '&rMajonéza'
+  name: 'Majonéza'
   type:
   - '&7&oKomponenta'
 MOLASSES:
-  name: '&8Melasa'
+  name: 'Melasa'
   type:
   - '&7&oKomponenta'
 MUSTARD:
-  name: '&eHořčice'
+  name: 'Hořčice'
   type:
   - '&7&oKomponenta'
 MUSTARD_SEED:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&eHořčičné semínko'
+  name: 'Hořčičné semínko'
   type:
   - '&7&oJídlo'
 MUSTARD_SEED_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&eHořčičná rostlina'
+  name: 'Hořčičná rostlina'
   type:
   - '&7&oKomponenta'
 NETHERITE_ESSENCE:
   description:
-  - '&7Netherit'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Netherit)'
   type:
   - '&7&oMagické'
 NETHERITE_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina netheritu'
+  name: 'Rostlina netheritu'
   type:
   - '&7&oMagické'
 OAK_APPLE:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&cDubové jablko'
+  name: 'Dubové jablko'
   type:
   - '&7&oJídlo'
 OAK_APPLE_JUICE:
-  name: '&cŠťáva z dubového jablka'
+  name: 'Šťáva z dubového jablka'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 OAK_APPLE_PIE:
-  name: '&cKoláč z dubového jablka'
+  name: 'Koláč z dubového jablka'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
@@ -1089,52 +1076,51 @@ OAK_APPLE_SAPLING:
   description:
   - '&7Zasaď do hlíny a vyroste ovocný strom.'
   - '&7Udeř do bloků ovoce, které nese, a sklidíš je.'
-  name: '&cSazenice dubového jablka'
+  name: 'Sazenice dubového jablka'
   type:
   - '&7&oKomponenta'
 OBSIDIAN_ESSENCE:
   description:
-  - '&7Obsidián'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Obsidián)'
   type:
   - '&7&oMagické'
 OBSIDIAN_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina obsidiánu'
+  name: 'Rostlina obsidiánu'
   type:
   - '&7&oMagické'
 ONION:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&cCibule'
+  name: 'Cibule'
   type:
   - '&7&oJídlo'
 ONION_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&cRostlina cibule'
+  name: 'Rostlina cibule'
   type:
   - '&7&oKomponenta'
 ORANGE:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&6Pomeranč'
+  name: 'Pomeranč'
   type:
   - '&7&oJídlo'
 ORANGE_JUICE:
-  name: '&6Pomerančová šťáva'
+  name: 'Pomerančová šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 ORANGE_PIE:
-  name: '&6Pomerančový koláč'
+  name: 'Pomerančový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
@@ -1143,17 +1129,17 @@ ORANGE_SAPLING:
   description:
   - '&7Zasaď do hlíny a vyroste ovocný strom.'
   - '&7Udeř do bloků ovoce, které nese, a sklidíš je.'
-  name: '&6Sazenice pomerančovníku'
+  name: 'Sazenice pomerančovníku'
   type:
   - '&7&oKomponenta'
 PANCAKES:
-  name: '&rLívance'
+  name: 'Lívance'
   stats:
   - '&7&oObnoví &b&o6.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 PAVLOVA:
-  name: '&rPavlova'
+  name: 'Pavlova'
   stats:
   - '&7&oObnoví &b&o9.0 &7&oHladu'
   type:
@@ -1162,23 +1148,23 @@ PEACH:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&5Broskev'
+  name: 'Broskev'
   type:
   - '&7&oJídlo'
 PEACH_ICED_TEA:
-  name: '&dBroskvový ledový čaj'
+  name: 'Broskvový ledový čaj'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 PEACH_JUICE:
-  name: '&5Broskvová šťáva'
+  name: 'Broskvová šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 PEACH_PIE:
-  name: '&5Broskvový koláč'
+  name: 'Broskvový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
@@ -1187,24 +1173,24 @@ PEACH_SAPLING:
   description:
   - '&7Zasaď do hlíny a vyroste ovocný strom.'
   - '&7Udeř do bloků ovoce, které nese, a sklidíš je.'
-  name: '&5Sazenice broskvoně'
+  name: 'Sazenice broskvoně'
   type:
   - '&7&oKomponenta'
 PEAR:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&aHruška'
+  name: 'Hruška'
   type:
   - '&7&oJídlo'
 PEAR_JUICE:
-  name: '&aHrušková šťáva'
+  name: 'Hrušková šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 PEAR_PIE:
-  name: '&aHruškový koláč'
+  name: 'Hruškový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
@@ -1213,11 +1199,11 @@ PEAR_SAPLING:
   description:
   - '&7Zasaď do hlíny a vyroste ovocný strom.'
   - '&7Udeř do bloků ovoce, které nese, a sklidíš je.'
-  name: '&aSazenice hrušně'
+  name: 'Sazenice hrušně'
   type:
   - '&7&oKomponenta'
 PINACOLADA:
-  name: '&6Piňa colada'
+  name: 'Piňa colada'
   stats:
   - '&7&oObnoví &b&o7.0 &7&oHladu'
   type:
@@ -1226,24 +1212,24 @@ PINEAPPLE:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&6Ananas'
+  name: 'Ananas'
   type:
   - '&7&oJídlo'
 PINEAPPLE_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&6Rostlina ananasu'
+  name: 'Rostlina ananasu'
   type:
   - '&7&oKomponenta'
 PINEAPPLE_JUICE:
-  name: '&6Ananasová šťáva'
+  name: 'Ananasová šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 PINEAPPLE_SMOOTHIE:
-  name: '&6Ananasové smoothie'
+  name: 'Ananasové smoothie'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
@@ -1252,17 +1238,17 @@ PLUM:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&5Švestka'
+  name: 'Švestka'
   type:
   - '&7&oJídlo'
 PLUM_JUICE:
-  name: '&5Švestková šťáva'
+  name: 'Švestková šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 PLUM_PIE:
-  name: '&5Švestkový koláč'
+  name: 'Švestkový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
@@ -1271,24 +1257,24 @@ PLUM_SAPLING:
   description:
   - '&7Zasaď do hlíny a vyroste ovocný strom.'
   - '&7Udeř do bloků ovoce, které nese, a sklidíš je.'
-  name: '&5Sazenice švestky'
+  name: 'Sazenice švestky'
   type:
   - '&7&oKomponenta'
 POMEGRANATE:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&4Granátové jablko'
+  name: 'Granátové jablko'
   type:
   - '&7&oJídlo'
 POMEGRANATE_JUICE:
-  name: '&4Šťáva z granátového jablka'
+  name: 'Šťáva z granátového jablka'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 POMEGRANATE_PIE:
-  name: '&4Koláč z granátového jablka'
+  name: 'Koláč z granátového jablka'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
@@ -1297,253 +1283,249 @@ POMEGRANATE_SAPLING:
   description:
   - '&7Zasaď do hlíny a vyroste ovocný strom.'
   - '&7Udeř do bloků ovoce, které nese, a sklidíš je.'
-  name: '&4Sazenice granátového jablka'
+  name: 'Sazenice granátového jablka'
   type:
   - '&7&oKomponenta'
 POPCORN:
-  name: '&rPopcorn'
+  name: 'Popcorn'
   stats:
   - '&7&oObnoví &b&o4.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 POTATO_SALAD:
-  name: '&rBramborový salát'
+  name: 'Bramborový salát'
   stats:
   - '&7&oObnoví &b&o6.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 PUMPKIN_BREAD:
-  name: '&rDýňový chléb'
+  name: 'Dýňový chléb'
   stats:
   - '&7&oObnoví &b&o4.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 PUMPKIN_CHEESECAKE:
-  name: '&6Dýňový tvarohový koláč'
+  name: 'Dýňový tvarohový koláč'
   stats:
   - '&7&oObnoví &b&o8.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 PUMPKIN_MUFFIN:
-  name: '&rDýňový muffin'
+  name: 'Dýňový muffin'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 QUARTZ_ESSENCE:
   description:
-  - '&7Křemen'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Křemen)'
   type:
   - '&7&oMagické'
 QUARTZ_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina křemene'
+  name: 'Rostlina křemene'
   type:
   - '&7&oMagické'
 RASPBERRY:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&dMalina'
+  name: 'Malina'
   type:
   - '&7&oJídlo'
 RASPBERRY_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&dMalinový keř'
+  name: 'Malinový keř'
   type:
   - '&7&oKomponenta'
 RASPBERRY_ICED_TEA:
-  name: '&dMalinový ledový čaj'
+  name: 'Malinový ledový čaj'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 RASPBERRY_JELLY_SANDWICH:
-  name: '&dSendvič s malinovým želé'
+  name: 'Sendvič s malinovým želé'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 RASPBERRY_JUICE:
-  name: '&dMalinová šťáva'
+  name: 'Malinová šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 RASPBERRY_PIE:
-  name: '&dMalinový koláč'
+  name: 'Malinový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 RASPBERRY_SMOOTHIE:
-  name: '&dMalinové smoothie'
+  name: 'Malinové smoothie'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 REDSTONE_ESSENCE:
   description:
-  - '&7Redstone'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Redstone)'
   type:
   - '&7&oMagické'
 REDSTONE_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina redstonu'
+  name: 'Rostlina redstonu'
   type:
   - '&7&oMagické'
 RED_BELL_PEPPER:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&cČervená paprika'
+  name: 'Červená paprika'
   type:
   - '&7&oJídlo'
 RED_BELL_PEPPER_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&cRostlina červené papriky'
+  name: 'Rostlina červené papriky'
   type:
   - '&7&oKomponenta'
 SALTY_POPCORN:
-  name: '&rPopcorn &7(slaný)'
+  name: 'Popcorn (slaný)'
   stats:
   - '&7&oObnoví &b&o6.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 SANDWICH:
-  name: '&rSendvič'
+  name: 'Sendvič'
   stats:
   - '&7&oObnoví &b&o9.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 SHEPARDS_PIE:
-  name: '&rPastýřský koláč'
+  name: 'Pastýřský koláč'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 SILVER_ESSENCE:
   description:
-  - '&7Stříbro'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Stříbro)'
   type:
   - '&7&oMagické'
 SILVER_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina stříbra'
+  name: 'Rostlina stříbra'
   type:
   - '&7&oMagické'
 SLIME_ESSENCE:
   description:
-  - '&7Sliz'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Sliz)'
   type:
   - '&7&oMagické'
 SLIME_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina slizu'
+  name: 'Rostlina slizu'
   type:
   - '&7&oMagické'
 STRAWBERRY:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&4Jahoda'
+  name: 'Jahoda'
   type:
   - '&7&oJídlo'
 STRAWBERRY_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&4Jahodový keř'
+  name: 'Jahodový keř'
   type:
   - '&7&oKomponenta'
 STRAWBERRY_ICED_TEA:
-  name: '&4Jahodový ledový čaj'
+  name: 'Jahodový ledový čaj'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 STRAWBERRY_JELLY_SANDWICH:
-  name: '&4Sendvič s jahodovým želé'
+  name: 'Sendvič s jahodovým želé'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 STRAWBERRY_JUICE:
-  name: '&4Jahodová šťáva'
+  name: 'Jahodová šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 STRAWBERRY_PIE:
-  name: '&4Jahodový koláč'
+  name: 'Jahodový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 STRAWBERRY_SALAD:
-  name: '&cJahodový salát'
+  name: 'Jahodový salát'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 STRAWBERRY_SMOOTHIE:
-  name: '&4Jahodové smoothie'
+  name: 'Jahodové smoothie'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 STREET_TACO:
-  name: '&rPouliční taco'
+  name: 'Pouliční taco'
   stats:
   - '&7&oObnoví &b&o9.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 STUFFED_RED_BELL_PEPPER:
-  name: '&cPlněná červená paprika'
+  name: 'Plněná červená paprika'
   stats:
   - '&7&oObnoví &b&o7.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 SWEETENED_PEAR_CHEESECAKE:
-  name: '&6Slazený hruškový tvarohový koláč'
+  name: 'Slazený hruškový tvarohový koláč'
   stats:
   - '&7&oObnoví &b&o9.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 SWEETENED_TEA:
-  name: '&aSlazený čaj'
+  name: 'Slazený čaj'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 SWEET_BERRY_PANCAKES:
-  name: '&rLívance se sladkými bobulemi'
+  name: 'Lívance se sladkými bobulemi'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 SWEET_POPCORN:
-  name: '&rPopcorn &7(sladký)'
+  name: 'Popcorn (sladký)'
   stats:
   - '&7&oObnoví &b&o6.0 &7&oHladu'
   type:
@@ -1552,24 +1534,24 @@ SWEET_POTATO:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&6Batát'
+  name: 'Batát'
   type:
   - '&7&oJídlo'
 SWEET_POTATO_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&6Rostlina batátu'
+  name: 'Rostlina batátu'
   type:
   - '&7&oKomponenta'
 SWEET_POTATO_PIE:
-  name: '&rBatátový koláč'
+  name: 'Batátový koláč'
   stats:
   - '&7&oObnoví &b&o6.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 TACO:
-  name: '&rTaco'
+  name: 'Taco'
   stats:
   - '&7&oObnoví &b&o9.0 &7&oHladu'
   type:
@@ -1578,56 +1560,55 @@ TEA_LEAF:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&aČajový list'
+  name: 'Čajový list'
   type:
   - '&7&oJídlo'
 TEA_LEAF_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&aČajová rostlina'
+  name: 'Čajová rostlina'
   type:
   - '&7&oKomponenta'
 THAI_TEA:
-  name: '&6Thajský čaj'
+  name: 'Thajský čaj'
   stats:
   - '&7&oObnoví &b&o7.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 TIN_ESSENCE:
   description:
-  - '&7Cín'
   - '&7Vyrob z ní odpovídající rostlinu a vypěstuj surovinu.'
-  name: '&rMagická esence'
+  name: 'Magická esence (Cín)'
   type:
   - '&7&oMagické'
 TIN_PLANT:
   description:
   - '&7Magická plodina. Zasaď do hlíny, nech ji vyrůst a sklidíš surovinu.'
   - '&7Vyšší úrovně potřebují v receptu rostlinu předchozí úrovně.'
-  name: '&rRostlina cínu'
+  name: 'Rostlina cínu'
   type:
   - '&7&oMagické'
 TIRAMISU:
-  name: '&rTiramisu'
+  name: 'Tiramisu'
   stats:
   - '&7&oObnoví &b&o8.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 TIRAMISU_WITH_BLACKBERRIES:
-  name: '&rTiramisu s ostružinami'
+  name: 'Tiramisu s ostružinami'
   stats:
   - '&7&oObnoví &b&o9.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 TIRAMISU_WITH_RASPBERRIES:
-  name: '&rTiramisu s malinami'
+  name: 'Tiramisu s malinami'
   stats:
   - '&7&oObnoví &b&o9.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 TIRAMISU_WITH_STRAWBERRIES:
-  name: '&rTiramisu s jahodami'
+  name: 'Tiramisu s jahodami'
   stats:
   - '&7&oObnoví &b&o9.0 &7&oHladu'
   type:
@@ -1636,45 +1617,45 @@ TOMATO:
   description:
   - '&7Čerstvá sklizeň z Exotické zahrady.'
   - '&7Sněz to syrové, vymačkej šťávu nebo uvař pokrm.'
-  name: '&4Rajče'
+  name: 'Rajče'
   type:
   - '&7&oJídlo'
 TOMATO_BUSH:
   description:
   - '&7Zasaď do hlíny a pomalu dozrává.'
   - '&7Klikni pravým, když je zralý, a sklidíš ho bez zničení.'
-  name: '&4Rajčatová rostlina'
+  name: 'Rajčatová rostlina'
   type:
   - '&7&oKomponenta'
 TOMATO_JUICE:
-  name: '&4Rajčatová šťáva'
+  name: 'Rajčatová šťáva'
   stats:
   - '&7&oObnoví &b&o3.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 TOMATO_SOUP:
-  name: '&4Rajská polévka'
+  name: 'Rajská polévka'
   stats:
   - '&7&oObnoví &b&o5.5 &7&oHladu'
   type:
   - '&7&oJídlo'
 VEGETABLE_OIL:
-  name: '&rRostlinný olej'
+  name: 'Rostlinný olej'
   type:
   - '&7&oKomponenta'
 WAFFLES:
-  name: '&rVafle'
+  name: 'Vafle'
   stats:
   - '&7&oObnoví &b&o6.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 WINE:
-  name: '&cVíno'
+  name: 'Víno'
   stats:
   - '&7&oObnoví &b&o5.0 &7&oHladu'
   type:
   - '&7&oJídlo'
 YEAST:
-  name: '&rDroždí'
+  name: 'Droždí'
   type:
   - '&7&oKomponenta'

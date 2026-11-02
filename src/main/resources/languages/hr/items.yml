@@ -1,43 +1,42 @@
 ALUMINUM_ESSENCE:
   description:
-  - '&7Aluminij'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Aluminij)'
   type:
   - '&7&oMagično'
 ALUMINUM_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka aluminija'
+  name: 'Biljka aluminija'
   type:
   - '&7&oMagično'
 APPLE_PEAR_CAKE:
-  name: '&cKolač s jabukama i kruškama'
+  name: 'Kolač s jabukama i kruškama'
   stats:
   - '&7&oVraća &b&o9.0 &7&ogladi'
   type:
   - '&7&oHrana'
 BACON:
-  name: '&rSlanina'
+  name: 'Slanina'
   stats:
   - '&7&oVraća &b&o1.5 &7&ogladi'
   type:
   - '&7&oHrana'
 BACON_BURGER:
-  name: '&rBurger sa slaninom'
+  name: 'Burger sa slaninom'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
   - '&7&oHrana'
 BACON_CHEESEBURGER:
-  name: '&rČizburger sa slaninom'
+  name: 'Čizburger sa slaninom'
   stats:
   - '&7&oVraća &b&o8.5 &7&ogladi'
   type:
   - '&7&oHrana'
 BACON_SANDWICH:
-  name: '&rSendvič sa slaninom'
+  name: 'Sendvič sa slaninom'
   stats:
   - '&7&oVraća &b&o9.5 &7&ogladi'
   type:
@@ -45,13 +44,13 @@ BACON_SANDWICH:
 BACON_WRAPPED_CHEESE_FILLED_HOT_DOG:
   description:
   - '&7&o"Kad ja kuham" - @Eyamaz'
-  name: '&rHot dog u slanini punjen sirom'
+  name: 'Hot dog u slanini punjen sirom'
   stats:
   - '&7&oVraća &b&o8.5 &7&ogladi'
   type:
   - '&7&oHrana'
 BAGEL:
-  name: '&rBejgl'
+  name: 'Bejgl'
   stats:
   - '&7&oVraća &b&o2.0 &7&ogladi'
   type:
@@ -59,7 +58,7 @@ BAGEL:
 BBQ_BACON_WRAPPED_HOT_DOG:
   description:
   - '&7&o"želiš razgovarati o hrenovkama?" - @Pahimar'
-  name: '&rHot dog u slanini s roštiljskim umakom'
+  name: 'Hot dog u slanini s roštiljskim umakom'
   stats:
   - '&7&oVraća &b&o8.5 &7&ogladi'
   type:
@@ -67,23 +66,23 @@ BBQ_BACON_WRAPPED_HOT_DOG:
 BBQ_DOUBLE_BACON_WRAPPED_HOT_DOG_IN_A_TORTILLA_WITH_CHEESE:
   description:
   - '&7&o"Kad ja kuham" - @Eyamaz'
-  name: '&rHot dog u dvostrukoj slanini s roštiljskim umakom u tortilji sa sirom'
+  name: 'Hot dog u dvostrukoj slanini s roštiljskim umakom u tortilji sa sirom'
   stats:
   - '&7&oVraća &b&o10.0 &7&ogladi'
   type:
   - '&7&oHrana'
 BBQ_SAUCE:
-  name: '&cRoštiljski umak'
+  name: 'Roštiljski umak'
   type:
   - '&7&oKomponenta'
 BISCUIT:
-  name: '&6Pogačica'
+  name: 'Pogačica'
   stats:
   - '&7&oVraća &b&o2.0 &7&ogladi'
   type:
   - '&7&oHrana'
 BISCUITS_GRAVY:
-  name: '&rPogačice sa seoskim umakom'
+  name: 'Pogačice sa seoskim umakom'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
@@ -92,42 +91,42 @@ BLACKBERRY:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&8Kupina'
+  name: 'Kupina'
   type:
   - '&7&oHrana'
 BLACKBERRY_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&8Grm kupine'
+  name: 'Grm kupine'
   type:
   - '&7&oKomponenta'
 BLACKBERRY_COBBLER:
-  name: '&8Kolač od kupina'
+  name: 'Kolač od kupina'
   stats:
   - '&7&oVraća &b&o6.0 &7&ogladi'
   type:
   - '&7&oHrana'
 BLACKBERRY_JELLY_SANDWICH:
-  name: '&8Žele sendvič od kupina'
+  name: 'Žele sendvič od kupina'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
   - '&7&oHrana'
 BLACKBERRY_JUICE:
-  name: '&8Sok od kupina'
+  name: 'Sok od kupina'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 BLACKBERRY_PIE:
-  name: '&8Pita od kupina'
+  name: 'Pita od kupina'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 BLACKBERRY_SMOOTHIE:
-  name: '&8Smoothie od kupina'
+  name: 'Smoothie od kupina'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
@@ -136,18 +135,18 @@ BLACK_PEPPER:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&8Crni papar'
+  name: 'Crni papar'
   type:
   - '&7&oHrana'
 BLACK_PEPPER_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&8Biljka crnog papra'
+  name: 'Biljka crnog papra'
   type:
   - '&7&oKomponenta'
 BLT:
-  name: '&rBLT sendvič'
+  name: 'BLT sendvič'
   stats:
   - '&7&oVraća &b&o9.0 &7&ogladi'
   type:
@@ -156,70 +155,70 @@ BLUEBERRY:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&9Borovnica'
+  name: 'Borovnica'
   type:
   - '&7&oHrana'
 BLUEBERRY_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&9Grm borovnice'
+  name: 'Grm borovnice'
   type:
   - '&7&oKomponenta'
 BLUEBERRY_CHEESECAKE:
-  name: '&9Kolač od sira s borovnicama'
+  name: 'Kolač od sira s borovnicama'
   stats:
   - '&7&oVraća &b&o8.5 &7&ogladi'
   type:
   - '&7&oHrana'
 BLUEBERRY_JELLY_SANDWICH:
-  name: '&9Žele sendvič od borovnica'
+  name: 'Žele sendvič od borovnica'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
   - '&7&oHrana'
 BLUEBERRY_JUICE:
-  name: '&9Sok od borovnica'
+  name: 'Sok od borovnica'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 BLUEBERRY_MUFFIN:
-  name: '&rMafin s borovnicama'
+  name: 'Mafin s borovnicama'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 BLUEBERRY_PANCAKES:
-  name: '&rPalačinke s borovnicama'
+  name: 'Palačinke s borovnicama'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 BLUEBERRY_PIE:
-  name: '&9Pita od borovnica'
+  name: 'Pita od borovnica'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 BLUEBERRY_SMOOTHIE:
-  name: '&9Smoothie od borovnica'
+  name: 'Smoothie od borovnica'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
   - '&7&oHrana'
 BOSTON_CREAM_PIE:
-  name: '&rBostonska kremna pita'
+  name: 'Bostonska kremna pita'
   stats:
   - '&7&oVraća &b&o4.5 &7&ogladi'
   type:
   - '&7&oHrana'
 BROWN_SUGAR:
-  name: '&rSmeđi šećer'
+  name: 'Smeđi šećer'
   type:
   - '&7&oKomponenta'
 BURRITO:
-  name: '&rBurrito'
+  name: 'Burrito'
   stats:
   - '&7&oVraća &b&o9.0 &7&ogladi'
   type:
@@ -228,30 +227,30 @@ CABBAGE:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&2Kupus'
+  name: 'Kupus'
   type:
   - '&7&oHrana'
 CABBAGE_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&2Biljka kupusa'
+  name: 'Biljka kupusa'
   type:
   - '&7&oKomponenta'
 CARROT_CAKE:
-  name: '&rKolač od mrkve'
+  name: 'Kolač od mrkve'
   stats:
   - '&7&oVraća &b&o6.0 &7&ogladi'
   type:
   - '&7&oHrana'
 CHEESEBURGER:
-  name: '&rČizburger'
+  name: 'Čizburger'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 CHEESECAKE:
-  name: '&rKolač od sira'
+  name: 'Kolač od sira'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
@@ -260,29 +259,29 @@ CHERRY:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&cTrešnja'
+  name: 'Trešnja'
   type:
   - '&7&oHrana'
 CHERRY_CHEESECAKE:
-  name: '&cKolač od sira s trešnjama'
+  name: 'Kolač od sira s trešnjama'
   stats:
   - '&7&oVraća &b&o8.5 &7&ogladi'
   type:
   - '&7&oHrana'
 CHERRY_ICED_TEA:
-  name: '&cLedeni čaj s trešnjama'
+  name: 'Ledeni čaj s trešnjama'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 CHERRY_JUICE:
-  name: '&cSok od trešanja'
+  name: 'Sok od trešanja'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 CHERRY_PIE:
-  name: '&cPita od trešanja'
+  name: 'Pita od trešanja'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
@@ -291,71 +290,71 @@ CHERRY_SAPLING:
   description:
   - '&7Posadi na zemlju da uzgojiš voćno stablo.'
   - '&7Udari blokove voća koje rađa da ih požanješ.'
-  name: '&cSadnica trešnje'
+  name: 'Sadnica trešnje'
   type:
   - '&7&oKomponenta'
 CHICKEN_BURGER:
-  name: '&rPileći burger'
+  name: 'Pileći burger'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
   - '&7&oHrana'
 CHICKEN_BURRITO:
-  name: '&rBurrito s piletinom'
+  name: 'Burrito s piletinom'
   stats:
   - '&7&oVraća &b&o9.0 &7&ogladi'
   type:
   - '&7&oHrana'
 CHICKEN_CHEESEBURGER:
-  name: '&rPileći čizburger'
+  name: 'Pileći čizburger'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 CHICKEN_CURRY:
-  name: '&rPileći kari'
+  name: 'Pileći kari'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
   - '&7&oHrana'
 CHICKEN_POT_PIE:
-  name: '&rPileća pita'
+  name: 'Pileća pita'
   stats:
   - '&7&oVraća &b&o8.5 &7&ogladi'
   type:
   - '&7&oHrana'
 CHICKEN_SANDWICH:
-  name: '&rSendvič s piletinom'
+  name: 'Sendvič s piletinom'
   stats:
   - '&7&oVraća &b&o5.5 &7&ogladi'
   type:
   - '&7&oHrana'
 CHOCOLATE_BAR:
-  name: '&rČokoladica'
+  name: 'Čokoladica'
   stats:
   - '&7&oVraća &b&o1.5 &7&ogladi'
   type:
   - '&7&oHrana'
 CHOCOLATE_CAKE:
-  name: '&rČokoladna torta'
+  name: 'Čokoladna torta'
   stats:
   - '&7&oVraća &b&o8.5 &7&ogladi'
   type:
   - '&7&oHrana'
 CHOCOLATE_CHIP_MUFFIN:
-  name: '&rMafin s komadićima čokolade'
+  name: 'Mafin s komadićima čokolade'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 CHOCOLATE_PEAR_CAKE:
-  name: '&rČokoladni kolač s kruškama'
+  name: 'Čokoladni kolač s kruškama'
   stats:
   - '&7&oVraća &b&o9.5 &7&ogladi'
   type:
   - '&7&oHrana'
 CHOCOLATE_STRAWBERRY:
-  name: '&cJagoda u čokoladi'
+  name: 'Jagoda u čokoladi'
   stats:
   - '&7&oVraća &b&o2.5 &7&ogladi'
   type:
@@ -364,51 +363,50 @@ CILANTRO:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&aKorijandar'
+  name: 'Korijandar'
   type:
   - '&7&oHrana'
 CILANTRO_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&aBiljka korijandra'
+  name: 'Biljka korijandra'
   type:
   - '&7&oKomponenta'
 CLUB_SANDWICH:
-  name: '&rKlub sendvič'
+  name: 'Klub sendvič'
   stats:
   - '&7&oVraća &b&o9.5 &7&ogladi'
   type:
   - '&7&oHrana'
 COAL_ESSENCE:
   description:
-  - '&7Ugljen'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Ugljen)'
   type:
   - '&7&oMagično'
 COAL_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka ugljena'
+  name: 'Biljka ugljena'
   type:
   - '&7&oMagično'
 COCONUT:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&6Kokos'
+  name: 'Kokos'
   type:
   - '&7&oHrana'
 COCONUT_CHICKEN_CURRY:
-  name: '&rPileći kari s kokosom'
+  name: 'Pileći kari s kokosom'
   stats:
   - '&7&oVraća &b&o9.5 &7&ogladi'
   type:
   - '&7&oHrana'
 COCONUT_MILK:
-  name: '&6Kokosovo mlijeko'
+  name: 'Kokosovo mlijeko'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
@@ -417,85 +415,84 @@ COCONUT_SAPLING:
   description:
   - '&7Posadi na zemlju da uzgojiš voćno stablo.'
   - '&7Udari blokove voća koje rađa da ih požanješ.'
-  name: '&6Sadnica kokosa'
+  name: 'Sadnica kokosa'
   type:
   - '&7&oKomponenta'
 COPPER_ESSENCE:
   description:
-  - '&7Bakar'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Bakar)'
   type:
   - '&7&oMagično'
 COPPER_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka bakra'
+  name: 'Biljka bakra'
   type:
   - '&7&oMagično'
 CORN:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&6Kukuruz'
+  name: 'Kukuruz'
   type:
   - '&7&oHrana'
 CORNMEAL:
-  name: '&rKukuruzno brašno'
+  name: 'Kukuruzno brašno'
   type:
   - '&7&oKomponenta'
 CORN_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&6Biljka kukuruza'
+  name: 'Biljka kukuruza'
   type:
   - '&7&oKomponenta'
 CORN_ON_THE_COB:
-  name: '&6Klip kukuruza'
+  name: 'Klip kukuruza'
   stats:
   - '&7&oVraća &b&o4.5 &7&ogladi'
   type:
   - '&7&oHrana'
 COUNTRY_GRAVY:
-  name: '&rSeoski umak'
+  name: 'Seoski umak'
   type:
   - '&7&oKomponenta'
 COWBERRY:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&cCrvena borovnica'
+  name: 'Crvena borovnica'
   type:
   - '&7&oHrana'
 COWBERRY_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&cGrm crvene borovnice'
+  name: 'Grm crvene borovnice'
   type:
   - '&7&oKomponenta'
 COWBERRY_JELLY_SANDWICH:
-  name: '&cŽele sendvič od crvenih borovnica'
+  name: 'Žele sendvič od crvenih borovnica'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
   - '&7&oHrana'
 COWBERRY_JUICE:
-  name: '&cSok od crvenih borovnica'
+  name: 'Sok od crvenih borovnica'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 COWBERRY_PIE:
-  name: '&cPita od crvenih borovnica'
+  name: 'Pita od crvenih borovnica'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 COWBERRY_SMOOTHIE:
-  name: '&cSmoothie od crvenih borovnica'
+  name: 'Smoothie od crvenih borovnica'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
@@ -504,48 +501,48 @@ CRANBERRY:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&cBrusnica'
+  name: 'Brusnica'
   type:
   - '&7&oHrana'
 CRANBERRY_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&cGrm brusnice'
+  name: 'Grm brusnice'
   type:
   - '&7&oKomponenta'
 CRANBERRY_JELLY_SANDWICH:
-  name: '&cŽele sendvič od brusnica'
+  name: 'Žele sendvič od brusnica'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
   - '&7&oHrana'
 CRANBERRY_JUICE:
-  name: '&cSok od brusnica'
+  name: 'Sok od brusnica'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 CRANBERRY_PIE:
-  name: '&cPita od brusnica'
+  name: 'Pita od brusnica'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 CRANBERRY_SMOOTHIE:
-  name: '&cSmoothie od brusnica'
+  name: 'Smoothie od brusnica'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
   - '&7&oHrana'
 CREAMED_CORN:
-  name: '&rKukuruz u vrhnju'
+  name: 'Kukuruz u vrhnju'
   stats:
   - '&7&oVraća &b&o4.0 &7&ogladi'
   type:
   - '&7&oHrana'
 CREAM_COOKIE:
-  name: '&rKeks s kremom'
+  name: 'Keks s kremom'
   stats:
   - '&7&oVraća &b&o6.0 &7&ogladi'
   type:
@@ -553,7 +550,7 @@ CREAM_COOKIE:
 CROOK:
   description:
   - '&7Drvena motika za žetvu vrtnih biljaka.'
-  name: '&rKuka'
+  name: 'Kuka'
   stats:
   - '&7+ &b25% &7stope ispuštanja sadnica'
   type:
@@ -562,65 +559,63 @@ CURRY_LEAF:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&2List karija'
+  name: 'List karija'
   type:
   - '&7&oHrana'
 CURRY_LEAF_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&2Biljka karija'
+  name: 'Biljka karija'
   type:
   - '&7&oKomponenta'
 DELUXE_CHEESEBURGER:
-  name: '&rLuksuzni čizburger'
+  name: 'Luksuzni čizburger'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
   - '&7&oHrana'
 DIAMOND_ESSENCE:
   description:
-  - '&7Dijamant'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Dijamant)'
   type:
   - '&7&oMagično'
 DIAMOND_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka dijamanta'
+  name: 'Biljka dijamanta'
   type:
   - '&7&oMagično'
 DIRT_ESSENCE:
   description:
-  - '&7Zemlja'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Zemlja)'
   type:
   - '&7&oMagično'
 DIRT_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka zemlje'
+  name: 'Biljka zemlje'
   type:
   - '&7&oMagično'
 DRAGON_FRUIT:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&dZmajevo voće'
+  name: 'Zmajevo voće'
   type:
   - '&7&oHrana'
 DRAGON_FRUIT_JUICE:
-  name: '&dSok od zmajevog voća'
+  name: 'Sok od zmajevog voća'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 DRAGON_FRUIT_PIE:
-  name: '&dPita od zmajevog voća'
+  name: 'Pita od zmajevog voća'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
@@ -629,11 +624,11 @@ DRAGON_FRUIT_SAPLING:
   description:
   - '&7Posadi na zemlju da uzgojiš voćno stablo.'
   - '&7Udari blokove voća koje rađa da ih požanješ.'
-  name: '&dSadnica zmajevog voća'
+  name: 'Sadnica zmajevog voća'
   type:
   - '&7&oKomponenta'
 EGG_SALAD:
-  name: '&rSalata od jaja'
+  name: 'Salata od jaja'
   stats:
   - '&7&oVraća &b&o6.0 &7&ogladi'
   type:
@@ -642,82 +637,80 @@ ELDERBERRY:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&cBazga'
+  name: 'Bazga'
   type:
   - '&7&oHrana'
 ELDERBERRY_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&cGrm bazge'
+  name: 'Grm bazge'
   type:
   - '&7&oKomponenta'
 ELDERBERRY_JELLY_SANDWICH:
-  name: '&cŽele sendvič od bazge'
+  name: 'Žele sendvič od bazge'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
   - '&7&oHrana'
 ELDERBERRY_JUICE:
-  name: '&cSok od bazge'
+  name: 'Sok od bazge'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 ELDERBERRY_PIE:
-  name: '&cPita od bazge'
+  name: 'Pita od bazge'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 ELDERBERRY_SMOOTHIE:
-  name: '&cSmoothie od bazge'
+  name: 'Smoothie od bazge'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
   - '&7&oHrana'
 EMERALD_ESSENCE:
   description:
-  - '&7Smaragd'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Smaragd)'
   type:
   - '&7&oMagično'
 EMERALD_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka smaragda'
+  name: 'Biljka smaragda'
   type:
   - '&7&oMagično'
 ENDER_ESSENCE:
   description:
-  - '&7Ender'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Ender)'
   type:
   - '&7&oMagično'
 ENDER_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka endera'
+  name: 'Biljka endera'
   type:
   - '&7&oMagično'
 FISH_SANDWICH:
-  name: '&rSendvič s ribom'
+  name: 'Sendvič s ribom'
   stats:
   - '&7&oVraća &b&o5.5 &7&ogladi'
   type:
   - '&7&oHrana'
 FISH_TACO:
-  name: '&rTaco s ribom'
+  name: 'Taco s ribom'
   stats:
   - '&7&oVraća &b&o9.0 &7&ogladi'
   type:
   - '&7&oHrana'
 FRIES:
-  name: '&rPomfrit'
+  name: 'Pomfrit'
   stats:
   - '&7&oVraća &b&o6.0 &7&ogladi'
   type:
@@ -726,11 +719,11 @@ GARLIC:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&rČešnjak'
+  name: 'Češnjak'
   type:
   - '&7&oHrana'
 GARLIC_BREAD:
-  name: '&rKruh s češnjakom'
+  name: 'Kruh s češnjakom'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
@@ -739,83 +732,81 @@ GARLIC_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&rBiljka češnjaka'
+  name: 'Biljka češnjaka'
   type:
   - '&7&oKomponenta'
 GARLIC_CHEESE_BREAD:
-  name: '&rKruh s češnjakom i sirom'
+  name: 'Kruh s češnjakom i sirom'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 GLOWSTONE_ESSENCE:
   description:
-  - '&7Sjajni kamen'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Sjajni kamen)'
   type:
   - '&7&oMagično'
 GLOWSTONE_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka sjajnog kamena'
+  name: 'Biljka sjajnog kamena'
   type:
   - '&7&oMagično'
 GOLD_ESSENCE:
   description:
-  - '&7Zlato'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Zlato)'
   type:
   - '&7&oMagično'
 GOLD_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka zlata'
+  name: 'Biljka zlata'
   type:
   - '&7&oMagično'
 GRAPE:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&cGrožđe'
+  name: 'Grožđe'
   type:
   - '&7&oHrana'
 GRAPE_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&cGrm grožđa'
+  name: 'Grm grožđa'
   type:
   - '&7&oKomponenta'
 GRAPE_JELLY_SANDWICH:
-  name: '&cŽele sendvič od grožđa'
+  name: 'Žele sendvič od grožđa'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
   - '&7&oHrana'
 GRAPE_JUICE:
-  name: '&cSok od grožđa'
+  name: 'Sok od grožđa'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 GRAPE_PIE:
-  name: '&cPita od grožđa'
+  name: 'Pita od grožđa'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 GRAPE_SALAD:
-  name: '&cSalata od grožđa'
+  name: 'Salata od grožđa'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
   - '&7&oHrana'
 GRAPE_SMOOTHIE:
-  name: '&cSmoothie od grožđa'
+  name: 'Smoothie od grožđa'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
@@ -823,61 +814,60 @@ GRAPE_SMOOTHIE:
 GRASS_SEEDS:
   description:
   - '&7Obnovljivi izvor visoke trave - pokosi je za sadnice i sjeme grmova.'
-  name: '&rSjeme trave'
+  name: 'Sjeme trave'
   type:
   - '&7&oNaprava'
   usage:
   - '&7&oMože se posaditi na zemlju'
 GRILLED_SANDWICH:
-  name: '&rTostirani sendvič'
+  name: 'Tostirani sendvič'
   stats:
   - '&7&oVraća &b&o5.5 &7&ogladi'
   type:
   - '&7&oHrana'
 HAMBURGER:
-  name: '&rHamburger'
+  name: 'Hamburger'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
   - '&7&oHrana'
 HOT_CHOCOLATE:
-  name: '&6Vruća čokolada'
+  name: 'Vruća čokolada'
   stats:
   - '&7&oVraća &b&o4.0 &7&ogladi'
   type:
   - '&7&oHrana'
 HOT_DOG:
-  name: '&rHot dog'
+  name: 'Hot dog'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
   - '&7&oHrana'
 ICE_CREAM:
-  name: '&rSladoled'
+  name: 'Sladoled'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
   - '&7&oHrana'
 ICE_CUBE:
-  name: '&bLedena kocka'
+  name: 'Ledena kocka'
   type:
   - '&7&oKomponenta'
 IRON_ESSENCE:
   description:
-  - '&7Željezo'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Željezo)'
   type:
   - '&7&oMagično'
 IRON_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka željeza'
+  name: 'Biljka željeza'
   type:
   - '&7&oMagično'
 JAMMY_DODGER:
-  name: '&cJammy Dodger'
+  name: 'Jammy Dodger'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
@@ -885,59 +875,57 @@ JAMMY_DODGER:
 KITCHEN:
   description:
   - '&a&oOvdje možeš napraviti hrpu raznih slastica!'
-  name: '&eKuhinja'
+  name: 'Kuhinja'
   type:
   - '&7&oVišeblok'
   usage:
   - '&a&oRezultat ide u izlazni utor peći'
 LAMINGTON:
-  name: '&rLamington'
+  name: 'Lamington'
   stats:
   - '&7&oVraća &b&o9.0 &7&ogladi'
   type:
   - '&7&oHrana'
 LAPIS_ESSENCE:
   description:
-  - '&7Lapis'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Lapis)'
   type:
   - '&7&oMagično'
 LAPIS_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka lapisa'
+  name: 'Biljka lapisa'
   type:
   - '&7&oMagično'
 LASAGNA:
-  name: '&rLazanje'
+  name: 'Lazanje'
   stats:
   - '&7&oVraća &b&o8.5 &7&ogladi'
   type:
   - '&7&oHrana'
 LEAD_ESSENCE:
   description:
-  - '&7Olovo'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Olovo)'
   type:
   - '&7&oMagično'
 LEAD_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka olova'
+  name: 'Biljka olova'
   type:
   - '&7&oMagično'
 LEAFY_CHICKEN_SANDWICH:
-  name: '&rSendvič s piletinom i salatom'
+  name: 'Sendvič s piletinom i salatom'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 LEAFY_FISH_SANDWICH:
-  name: '&rSendvič s ribom i salatom'
+  name: 'Sendvič s ribom i salatom'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
@@ -946,29 +934,29 @@ LEMON:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&eLimun'
+  name: 'Limun'
   type:
   - '&7&oHrana'
 LEMONADE:
-  name: '&eLimunada'
+  name: 'Limunada'
   stats:
   - '&7&oVraća &b&o4.0 &7&ogladi'
   type:
   - '&7&oHrana'
 LEMON_ICED_TEA:
-  name: '&eLedeni čaj s limunom'
+  name: 'Ledeni čaj s limunom'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 LEMON_JUICE:
-  name: '&eSok od limuna'
+  name: 'Sok od limuna'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 LEMON_PIE:
-  name: '&ePita od limuna'
+  name: 'Pita od limuna'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
@@ -977,38 +965,38 @@ LEMON_SAPLING:
   description:
   - '&7Posadi na zemlju da uzgojiš voćno stablo.'
   - '&7Udari blokove voća koje rađa da ih požanješ.'
-  name: '&eSadnica limuna'
+  name: 'Sadnica limuna'
   type:
   - '&7&oKomponenta'
 LETTUCE:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&2Zelena salata'
+  name: 'Zelena salata'
   type:
   - '&7&oHrana'
 LETTUCE_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&2Biljka zelene salate'
+  name: 'Biljka zelene salate'
   type:
   - '&7&oKomponenta'
 LIME:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&aLimeta'
+  name: 'Limeta'
   type:
   - '&7&oHrana'
 LIME_JUICE:
-  name: '&aSok od limete'
+  name: 'Sok od limete'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 LIME_PIE:
-  name: '&aPita od limete'
+  name: 'Pita od limete'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
@@ -1017,70 +1005,69 @@ LIME_SAPLING:
   description:
   - '&7Posadi na zemlju da uzgojiš voćno stablo.'
   - '&7Udari blokove voća koje rađa da ih požanješ.'
-  name: '&aSadnica limete'
+  name: 'Sadnica limete'
   type:
   - '&7&oKomponenta'
 LIME_SMOOTHIE:
-  name: '&aSmoothie od limete'
+  name: 'Smoothie od limete'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
   - '&7&oHrana'
 MAYO:
-  name: '&rMajoneza'
+  name: 'Majoneza'
   type:
   - '&7&oKomponenta'
 MOLASSES:
-  name: '&8Melasa'
+  name: 'Melasa'
   type:
   - '&7&oKomponenta'
 MUSTARD:
-  name: '&eSenf'
+  name: 'Senf'
   type:
   - '&7&oKomponenta'
 MUSTARD_SEED:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&eSjeme senfa'
+  name: 'Sjeme senfa'
   type:
   - '&7&oHrana'
 MUSTARD_SEED_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&eBiljka senfa'
+  name: 'Biljka senfa'
   type:
   - '&7&oKomponenta'
 NETHERITE_ESSENCE:
   description:
-  - '&7Netherit'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Netherit)'
   type:
   - '&7&oMagično'
 NETHERITE_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka netherita'
+  name: 'Biljka netherita'
   type:
   - '&7&oMagično'
 OAK_APPLE:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&cHrastova jabuka'
+  name: 'Hrastova jabuka'
   type:
   - '&7&oHrana'
 OAK_APPLE_JUICE:
-  name: '&cSok od hrastove jabuke'
+  name: 'Sok od hrastove jabuke'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 OAK_APPLE_PIE:
-  name: '&cPita od hrastove jabuke'
+  name: 'Pita od hrastove jabuke'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
@@ -1089,52 +1076,51 @@ OAK_APPLE_SAPLING:
   description:
   - '&7Posadi na zemlju da uzgojiš voćno stablo.'
   - '&7Udari blokove voća koje rađa da ih požanješ.'
-  name: '&cSadnica hrastove jabuke'
+  name: 'Sadnica hrastove jabuke'
   type:
   - '&7&oKomponenta'
 OBSIDIAN_ESSENCE:
   description:
-  - '&7Opsidijan'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Opsidijan)'
   type:
   - '&7&oMagično'
 OBSIDIAN_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka opsidijana'
+  name: 'Biljka opsidijana'
   type:
   - '&7&oMagično'
 ONION:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&cLuk'
+  name: 'Luk'
   type:
   - '&7&oHrana'
 ONION_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&cBiljka luka'
+  name: 'Biljka luka'
   type:
   - '&7&oKomponenta'
 ORANGE:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&6Naranča'
+  name: 'Naranča'
   type:
   - '&7&oHrana'
 ORANGE_JUICE:
-  name: '&6Sok od naranče'
+  name: 'Sok od naranče'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 ORANGE_PIE:
-  name: '&6Pita od naranče'
+  name: 'Pita od naranče'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
@@ -1143,17 +1129,17 @@ ORANGE_SAPLING:
   description:
   - '&7Posadi na zemlju da uzgojiš voćno stablo.'
   - '&7Udari blokove voća koje rađa da ih požanješ.'
-  name: '&6Sadnica naranče'
+  name: 'Sadnica naranče'
   type:
   - '&7&oKomponenta'
 PANCAKES:
-  name: '&rPalačinke'
+  name: 'Palačinke'
   stats:
   - '&7&oVraća &b&o6.0 &7&ogladi'
   type:
   - '&7&oHrana'
 PAVLOVA:
-  name: '&rPavlova'
+  name: 'Pavlova'
   stats:
   - '&7&oVraća &b&o9.0 &7&ogladi'
   type:
@@ -1162,23 +1148,23 @@ PEACH:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&5Breskva'
+  name: 'Breskva'
   type:
   - '&7&oHrana'
 PEACH_ICED_TEA:
-  name: '&dLedeni čaj s breskvom'
+  name: 'Ledeni čaj s breskvom'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 PEACH_JUICE:
-  name: '&5Sok od bresaka'
+  name: 'Sok od bresaka'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 PEACH_PIE:
-  name: '&5Pita od bresaka'
+  name: 'Pita od bresaka'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
@@ -1187,24 +1173,24 @@ PEACH_SAPLING:
   description:
   - '&7Posadi na zemlju da uzgojiš voćno stablo.'
   - '&7Udari blokove voća koje rađa da ih požanješ.'
-  name: '&5Sadnica breskve'
+  name: 'Sadnica breskve'
   type:
   - '&7&oKomponenta'
 PEAR:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&aKruška'
+  name: 'Kruška'
   type:
   - '&7&oHrana'
 PEAR_JUICE:
-  name: '&aSok od krušaka'
+  name: 'Sok od krušaka'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 PEAR_PIE:
-  name: '&aPita od krušaka'
+  name: 'Pita od krušaka'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
@@ -1213,11 +1199,11 @@ PEAR_SAPLING:
   description:
   - '&7Posadi na zemlju da uzgojiš voćno stablo.'
   - '&7Udari blokove voća koje rađa da ih požanješ.'
-  name: '&aSadnica kruške'
+  name: 'Sadnica kruške'
   type:
   - '&7&oKomponenta'
 PINACOLADA:
-  name: '&6Pinacolada'
+  name: 'Pinacolada'
   stats:
   - '&7&oVraća &b&o7.0 &7&ogladi'
   type:
@@ -1226,24 +1212,24 @@ PINEAPPLE:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&6Ananas'
+  name: 'Ananas'
   type:
   - '&7&oHrana'
 PINEAPPLE_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&6Biljka ananasa'
+  name: 'Biljka ananasa'
   type:
   - '&7&oKomponenta'
 PINEAPPLE_JUICE:
-  name: '&6Sok od ananasa'
+  name: 'Sok od ananasa'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 PINEAPPLE_SMOOTHIE:
-  name: '&6Smoothie od ananasa'
+  name: 'Smoothie od ananasa'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
@@ -1252,17 +1238,17 @@ PLUM:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&5Šljiva'
+  name: 'Šljiva'
   type:
   - '&7&oHrana'
 PLUM_JUICE:
-  name: '&5Sok od šljiva'
+  name: 'Sok od šljiva'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 PLUM_PIE:
-  name: '&5Pita od šljiva'
+  name: 'Pita od šljiva'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
@@ -1271,24 +1257,24 @@ PLUM_SAPLING:
   description:
   - '&7Posadi na zemlju da uzgojiš voćno stablo.'
   - '&7Udari blokove voća koje rađa da ih požanješ.'
-  name: '&5Sadnica šljive'
+  name: 'Sadnica šljive'
   type:
   - '&7&oKomponenta'
 POMEGRANATE:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&4Nar'
+  name: 'Nar'
   type:
   - '&7&oHrana'
 POMEGRANATE_JUICE:
-  name: '&4Sok od nara'
+  name: 'Sok od nara'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 POMEGRANATE_PIE:
-  name: '&4Pita od nara'
+  name: 'Pita od nara'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
@@ -1297,253 +1283,249 @@ POMEGRANATE_SAPLING:
   description:
   - '&7Posadi na zemlju da uzgojiš voćno stablo.'
   - '&7Udari blokove voća koje rađa da ih požanješ.'
-  name: '&4Sadnica nara'
+  name: 'Sadnica nara'
   type:
   - '&7&oKomponenta'
 POPCORN:
-  name: '&rKokice'
+  name: 'Kokice'
   stats:
   - '&7&oVraća &b&o4.0 &7&ogladi'
   type:
   - '&7&oHrana'
 POTATO_SALAD:
-  name: '&rSalata od krumpira'
+  name: 'Salata od krumpira'
   stats:
   - '&7&oVraća &b&o6.0 &7&ogladi'
   type:
   - '&7&oHrana'
 PUMPKIN_BREAD:
-  name: '&rKruh od bundeve'
+  name: 'Kruh od bundeve'
   stats:
   - '&7&oVraća &b&o4.0 &7&ogladi'
   type:
   - '&7&oHrana'
 PUMPKIN_CHEESECAKE:
-  name: '&6Kolač od sira s bundevom'
+  name: 'Kolač od sira s bundevom'
   stats:
   - '&7&oVraća &b&o8.5 &7&ogladi'
   type:
   - '&7&oHrana'
 PUMPKIN_MUFFIN:
-  name: '&rMafin s bundevom'
+  name: 'Mafin s bundevom'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 QUARTZ_ESSENCE:
   description:
-  - '&7Kvarc'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Kvarc)'
   type:
   - '&7&oMagično'
 QUARTZ_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka kvarca'
+  name: 'Biljka kvarca'
   type:
   - '&7&oMagično'
 RASPBERRY:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&dMalina'
+  name: 'Malina'
   type:
   - '&7&oHrana'
 RASPBERRY_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&dGrm maline'
+  name: 'Grm maline'
   type:
   - '&7&oKomponenta'
 RASPBERRY_ICED_TEA:
-  name: '&dLedeni čaj s malinama'
+  name: 'Ledeni čaj s malinama'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 RASPBERRY_JELLY_SANDWICH:
-  name: '&dŽele sendvič od malina'
+  name: 'Žele sendvič od malina'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
   - '&7&oHrana'
 RASPBERRY_JUICE:
-  name: '&dSok od malina'
+  name: 'Sok od malina'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 RASPBERRY_PIE:
-  name: '&dPita od malina'
+  name: 'Pita od malina'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 RASPBERRY_SMOOTHIE:
-  name: '&dSmoothie od malina'
+  name: 'Smoothie od malina'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
   - '&7&oHrana'
 REDSTONE_ESSENCE:
   description:
-  - '&7Redstone'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Redstone)'
   type:
   - '&7&oMagično'
 REDSTONE_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka redstonea'
+  name: 'Biljka redstonea'
   type:
   - '&7&oMagično'
 RED_BELL_PEPPER:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&cCrvena paprika'
+  name: 'Crvena paprika'
   type:
   - '&7&oHrana'
 RED_BELL_PEPPER_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&cBiljka crvene paprike'
+  name: 'Biljka crvene paprike'
   type:
   - '&7&oKomponenta'
 SALTY_POPCORN:
-  name: '&rKokice &7(Slane)'
+  name: 'Kokice (Slane)'
   stats:
   - '&7&oVraća &b&o6.0 &7&ogladi'
   type:
   - '&7&oHrana'
 SANDWICH:
-  name: '&rSendvič'
+  name: 'Sendvič'
   stats:
   - '&7&oVraća &b&o9.5 &7&ogladi'
   type:
   - '&7&oHrana'
 SHEPARDS_PIE:
-  name: '&rPastirska pita'
+  name: 'Pastirska pita'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
   - '&7&oHrana'
 SILVER_ESSENCE:
   description:
-  - '&7Srebro'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Srebro)'
   type:
   - '&7&oMagično'
 SILVER_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka srebra'
+  name: 'Biljka srebra'
   type:
   - '&7&oMagično'
 SLIME_ESSENCE:
   description:
-  - '&7Sluz'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Sluz)'
   type:
   - '&7&oMagično'
 SLIME_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka sluzi'
+  name: 'Biljka sluzi'
   type:
   - '&7&oMagično'
 STRAWBERRY:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&4Jagoda'
+  name: 'Jagoda'
   type:
   - '&7&oHrana'
 STRAWBERRY_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&4Grm jagode'
+  name: 'Grm jagode'
   type:
   - '&7&oKomponenta'
 STRAWBERRY_ICED_TEA:
-  name: '&4Ledeni čaj s jagodama'
+  name: 'Ledeni čaj s jagodama'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 STRAWBERRY_JELLY_SANDWICH:
-  name: '&4Žele sendvič od jagoda'
+  name: 'Žele sendvič od jagoda'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
   - '&7&oHrana'
 STRAWBERRY_JUICE:
-  name: '&4Sok od jagoda'
+  name: 'Sok od jagoda'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 STRAWBERRY_PIE:
-  name: '&4Pita od jagoda'
+  name: 'Pita od jagoda'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 STRAWBERRY_SALAD:
-  name: '&cSalata od jagoda'
+  name: 'Salata od jagoda'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
   - '&7&oHrana'
 STRAWBERRY_SMOOTHIE:
-  name: '&4Smoothie od jagoda'
+  name: 'Smoothie od jagoda'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
   - '&7&oHrana'
 STREET_TACO:
-  name: '&rUlični taco'
+  name: 'Ulični taco'
   stats:
   - '&7&oVraća &b&o9.0 &7&ogladi'
   type:
   - '&7&oHrana'
 STUFFED_RED_BELL_PEPPER:
-  name: '&cPunjena crvena paprika'
+  name: 'Punjena crvena paprika'
   stats:
   - '&7&oVraća &b&o7.0 &7&ogladi'
   type:
   - '&7&oHrana'
 SWEETENED_PEAR_CHEESECAKE:
-  name: '&6Zaslađeni kolač od sira s kruškama'
+  name: 'Zaslađeni kolač od sira s kruškama'
   stats:
   - '&7&oVraća &b&o9.0 &7&ogladi'
   type:
   - '&7&oHrana'
 SWEETENED_TEA:
-  name: '&aZaslađeni čaj'
+  name: 'Zaslađeni čaj'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 SWEET_BERRY_PANCAKES:
-  name: '&rPalačinke sa slatkim bobicama'
+  name: 'Palačinke sa slatkim bobicama'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 SWEET_POPCORN:
-  name: '&rKokice &7(Slatke)'
+  name: 'Kokice (Slatke)'
   stats:
   - '&7&oVraća &b&o6.0 &7&ogladi'
   type:
@@ -1552,24 +1534,24 @@ SWEET_POTATO:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&6Slatki krumpir'
+  name: 'Slatki krumpir'
   type:
   - '&7&oHrana'
 SWEET_POTATO_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&6Biljka slatkog krumpira'
+  name: 'Biljka slatkog krumpira'
   type:
   - '&7&oKomponenta'
 SWEET_POTATO_PIE:
-  name: '&rPita od slatkog krumpira'
+  name: 'Pita od slatkog krumpira'
   stats:
   - '&7&oVraća &b&o6.5 &7&ogladi'
   type:
   - '&7&oHrana'
 TACO:
-  name: '&rTaco'
+  name: 'Taco'
   stats:
   - '&7&oVraća &b&o9.0 &7&ogladi'
   type:
@@ -1578,56 +1560,55 @@ TEA_LEAF:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&aList čaja'
+  name: 'List čaja'
   type:
   - '&7&oHrana'
 TEA_LEAF_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&aBiljka čaja'
+  name: 'Biljka čaja'
   type:
   - '&7&oKomponenta'
 THAI_TEA:
-  name: '&6Tajlandski čaj'
+  name: 'Tajlandski čaj'
   stats:
   - '&7&oVraća &b&o7.0 &7&ogladi'
   type:
   - '&7&oHrana'
 TIN_ESSENCE:
   description:
-  - '&7Kositar'
   - '&7Izradi od nje odgovarajuću biljku da uzgojiš resurs.'
-  name: '&rČarobna esencija'
+  name: 'Čarobna esencija (Kositar)'
   type:
   - '&7&oMagično'
 TIN_PLANT:
   description:
   - '&7Čarobni usjev. Posadi na zemlju i pusti da raste, zatim požanji njegov resurs.'
   - '&7Viši stupnjevi trebaju biljku prethodnog stupnja u receptu.'
-  name: '&rBiljka kositra'
+  name: 'Biljka kositra'
   type:
   - '&7&oMagično'
 TIRAMISU:
-  name: '&rTiramisu'
+  name: 'Tiramisu'
   stats:
   - '&7&oVraća &b&o8.0 &7&ogladi'
   type:
   - '&7&oHrana'
 TIRAMISU_WITH_BLACKBERRIES:
-  name: '&rTiramisu s kupinama'
+  name: 'Tiramisu s kupinama'
   stats:
   - '&7&oVraća &b&o9.0 &7&ogladi'
   type:
   - '&7&oHrana'
 TIRAMISU_WITH_RASPBERRIES:
-  name: '&rTiramisu s malinama'
+  name: 'Tiramisu s malinama'
   stats:
   - '&7&oVraća &b&o9.0 &7&ogladi'
   type:
   - '&7&oHrana'
 TIRAMISU_WITH_STRAWBERRIES:
-  name: '&rTiramisu s jagodama'
+  name: 'Tiramisu s jagodama'
   stats:
   - '&7&oVraća &b&o9.0 &7&ogladi'
   type:
@@ -1636,45 +1617,45 @@ TOMATO:
   description:
   - '&7Svježa žetva Egzotičnog vrta.'
   - '&7Pojedi ga sirovog, iscijedi u sok ili skuhaj u jelo.'
-  name: '&4Rajčica'
+  name: 'Rajčica'
   type:
   - '&7&oHrana'
 TOMATO_BUSH:
   description:
   - '&7Posadi na zemlju i polako sazrijeva.'
   - '&7Desni klik kad je zrelo da ga požanješ bez uništavanja.'
-  name: '&4Biljka rajčice'
+  name: 'Biljka rajčice'
   type:
   - '&7&oKomponenta'
 TOMATO_JUICE:
-  name: '&4Sok od rajčice'
+  name: 'Sok od rajčice'
   stats:
   - '&7&oVraća &b&o3.0 &7&ogladi'
   type:
   - '&7&oHrana'
 TOMATO_SOUP:
-  name: '&4Juha od rajčice'
+  name: 'Juha od rajčice'
   stats:
   - '&7&oVraća &b&o5.5 &7&ogladi'
   type:
   - '&7&oHrana'
 VEGETABLE_OIL:
-  name: '&rBiljno ulje'
+  name: 'Biljno ulje'
   type:
   - '&7&oKomponenta'
 WAFFLES:
-  name: '&rVafli'
+  name: 'Vafli'
   stats:
   - '&7&oVraća &b&o6.0 &7&ogladi'
   type:
   - '&7&oHrana'
 WINE:
-  name: '&cVino'
+  name: 'Vino'
   stats:
   - '&7&oVraća &b&o5.0 &7&ogladi'
   type:
   - '&7&oHrana'
 YEAST:
-  name: '&rKvasac'
+  name: 'Kvasac'
   type:
   - '&7&oKomponenta'

@@ -1,43 +1,42 @@
 ALUMINUM_ESSENCE:
   description:
-  - '&7Aluminium'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Aluminium)'
   type:
   - '&7&oMagisch'
 ALUMINUM_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rAluminium Pflanze'
+  name: 'Aluminium Pflanze'
   type:
   - '&7&oMagisch'
 APPLE_PEAR_CAKE:
-  name: '&cApfel-Birnen-Kuchen'
+  name: 'Apfel-Birnen-Kuchen'
   stats:
   - '&7&oStellt &b&o9.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BACON:
-  name: '&rSpeck'
+  name: 'Speck'
   stats:
   - '&7&oStellt &b&o1.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BACON_BURGER:
-  name: '&rSpeckburger'
+  name: 'Speckburger'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BACON_CHEESEBURGER:
-  name: '&rSpeck-Cheeseburger'
+  name: 'Speck-Cheeseburger'
   stats:
   - '&7&oStellt &b&o8.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BACON_SANDWICH:
-  name: '&rSpeck-Sandwich'
+  name: 'Speck-Sandwich'
   stats:
   - '&7&oStellt &b&o9.5 &7&oHunger wieder her'
   type:
@@ -45,13 +44,13 @@ BACON_SANDWICH:
 BACON_WRAPPED_CHEESE_FILLED_HOT_DOG:
   description:
   - '&7&o"Wenn ich koche" - @Eyamaz'
-  name: '&rMit Speck umwickelter, mit Käse gefüllter Hot Dog'
+  name: 'Mit Speck umwickelter, mit Käse gefüllter Hot Dog'
   stats:
   - '&7&oStellt &b&o8.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BAGEL:
-  name: '&rBagel'
+  name: 'Bagel'
   stats:
   - '&7&oStellt &b&o2.0 &7&oHunger wieder her'
   type:
@@ -59,7 +58,7 @@ BAGEL:
 BBQ_BACON_WRAPPED_HOT_DOG:
   description:
   - '&7&o"Wollen wir über Hotdogs reden?" - @Pahimar'
-  name: '&rBBQ-Hot-Dog im Speckmantel'
+  name: 'BBQ-Hot-Dog im Speckmantel'
   stats:
   - '&7&oStellt &b&o8.5 &7&oHunger wieder her'
   type:
@@ -67,23 +66,23 @@ BBQ_BACON_WRAPPED_HOT_DOG:
 BBQ_DOUBLE_BACON_WRAPPED_HOT_DOG_IN_A_TORTILLA_WITH_CHEESE:
   description:
   - '&7&o"Wenn ich koche" - @Eyamaz'
-  name: '&rBBQ-Hot-Dog mit doppeltem Speckmantel in einer Tortilla mit Käse'
+  name: 'BBQ-Hot-Dog mit doppeltem Speckmantel in einer Tortilla mit Käse'
   stats:
   - '&7&oStellt &b&o10.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BBQ_SAUCE:
-  name: '&cBBQ-Soße'
+  name: 'BBQ-Soße'
   type:
   - '&7&oKomponente'
 BISCUIT:
-  name: '&6Keks'
+  name: 'Keks'
   stats:
   - '&7&oStellt &b&o2.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BISCUITS_GRAVY:
-  name: '&rKekse mit Landsoße'
+  name: 'Kekse mit Landsoße'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
@@ -92,42 +91,42 @@ BLACKBERRY:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&8Brombeere'
+  name: 'Brombeere'
   type:
   - '&7&oNahrung'
 BLACKBERRY_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&8Brombeere Busch'
+  name: 'Brombeere Busch'
   type:
   - '&7&oKomponente'
 BLACKBERRY_COBBLER:
-  name: '&8Brombeer-Cobbler'
+  name: 'Brombeer-Cobbler'
   stats:
   - '&7&oStellt &b&o6.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BLACKBERRY_JELLY_SANDWICH:
-  name: '&8Brombeere Marmeladenbrot'
+  name: 'Brombeere Marmeladenbrot'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BLACKBERRY_JUICE:
-  name: '&8Brombeere Saft'
+  name: 'Brombeere Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BLACKBERRY_PIE:
-  name: '&8Brombeere Kuchen'
+  name: 'Brombeere Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BLACKBERRY_SMOOTHIE:
-  name: '&8Brombeere Smoothie'
+  name: 'Brombeere Smoothie'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
@@ -136,18 +135,18 @@ BLACK_PEPPER:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&8Schwarzer Pfeffer'
+  name: 'Schwarzer Pfeffer'
   type:
   - '&7&oNahrung'
 BLACK_PEPPER_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&8Schwarzer Pfeffer Pflanze'
+  name: 'Schwarzer Pfeffer Pflanze'
   type:
   - '&7&oKomponente'
 BLT:
-  name: '&rBLT-Sandwich'
+  name: 'BLT-Sandwich'
   stats:
   - '&7&oStellt &b&o9.0 &7&oHunger wieder her'
   type:
@@ -156,70 +155,70 @@ BLUEBERRY:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&9Blaubeere'
+  name: 'Blaubeere'
   type:
   - '&7&oNahrung'
 BLUEBERRY_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&9Blaubeere Busch'
+  name: 'Blaubeere Busch'
   type:
   - '&7&oKomponente'
 BLUEBERRY_CHEESECAKE:
-  name: '&9Blaubeere Käsekuchen'
+  name: 'Blaubeere Käsekuchen'
   stats:
   - '&7&oStellt &b&o8.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BLUEBERRY_JELLY_SANDWICH:
-  name: '&9Blaubeere Marmeladenbrot'
+  name: 'Blaubeere Marmeladenbrot'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BLUEBERRY_JUICE:
-  name: '&9Blaubeere Saft'
+  name: 'Blaubeere Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BLUEBERRY_MUFFIN:
-  name: '&rBlaubeermuffin'
+  name: 'Blaubeermuffin'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BLUEBERRY_PANCAKES:
-  name: '&rBlaubeer-Pfannkuchen'
+  name: 'Blaubeer-Pfannkuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BLUEBERRY_PIE:
-  name: '&9Blaubeere Kuchen'
+  name: 'Blaubeere Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BLUEBERRY_SMOOTHIE:
-  name: '&9Blaubeere Smoothie'
+  name: 'Blaubeere Smoothie'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BOSTON_CREAM_PIE:
-  name: '&rBoston Cream Pie'
+  name: 'Boston Cream Pie'
   stats:
   - '&7&oStellt &b&o4.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 BROWN_SUGAR:
-  name: '&rBrauner Zucker'
+  name: 'Brauner Zucker'
   type:
   - '&7&oKomponente'
 BURRITO:
-  name: '&rBurrito'
+  name: 'Burrito'
   stats:
   - '&7&oStellt &b&o9.0 &7&oHunger wieder her'
   type:
@@ -228,30 +227,30 @@ CABBAGE:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&2Kohl'
+  name: 'Kohl'
   type:
   - '&7&oNahrung'
 CABBAGE_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&2Kohl Pflanze'
+  name: 'Kohl Pflanze'
   type:
   - '&7&oKomponente'
 CARROT_CAKE:
-  name: '&rKarottenkuchen'
+  name: 'Karottenkuchen'
   stats:
   - '&7&oStellt &b&o6.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHEESEBURGER:
-  name: '&rCheeseburger'
+  name: 'Cheeseburger'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHEESECAKE:
-  name: '&rKäsekuchen'
+  name: 'Käsekuchen'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
@@ -260,29 +259,29 @@ CHERRY:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&cKirsche'
+  name: 'Kirsche'
   type:
   - '&7&oNahrung'
 CHERRY_CHEESECAKE:
-  name: '&cKirsche Käsekuchen'
+  name: 'Kirsche Käsekuchen'
   stats:
   - '&7&oStellt &b&o8.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHERRY_ICED_TEA:
-  name: '&cKirsche Eistee'
+  name: 'Kirsche Eistee'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHERRY_JUICE:
-  name: '&cKirsche Saft'
+  name: 'Kirsche Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHERRY_PIE:
-  name: '&cKirsche Kuchen'
+  name: 'Kirsche Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
@@ -291,71 +290,71 @@ CHERRY_SAPLING:
   description:
   - '&7Auf Erde pflanzen, um einen Obstbaum zu züchten.'
   - '&7Schlage die Fruchtblöcke, die er trägt, zum Ernten.'
-  name: '&cKirsche Setzling'
+  name: 'Kirsche Setzling'
   type:
   - '&7&oKomponente'
 CHICKEN_BURGER:
-  name: '&rHähnchenburger'
+  name: 'Hähnchenburger'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHICKEN_BURRITO:
-  name: '&rHähnchen-Burrito'
+  name: 'Hähnchen-Burrito'
   stats:
   - '&7&oStellt &b&o9.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHICKEN_CHEESEBURGER:
-  name: '&rHähnchen-Cheeseburger'
+  name: 'Hähnchen-Cheeseburger'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHICKEN_CURRY:
-  name: '&rHähnchen-Curry'
+  name: 'Hähnchen-Curry'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHICKEN_POT_PIE:
-  name: '&rHähnchenpastete'
+  name: 'Hähnchenpastete'
   stats:
   - '&7&oStellt &b&o8.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHICKEN_SANDWICH:
-  name: '&rHähnchen-Sandwich'
+  name: 'Hähnchen-Sandwich'
   stats:
   - '&7&oStellt &b&o5.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHOCOLATE_BAR:
-  name: '&rSchokoriegel'
+  name: 'Schokoriegel'
   stats:
   - '&7&oStellt &b&o1.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHOCOLATE_CAKE:
-  name: '&rSchokoladenkuchen'
+  name: 'Schokoladenkuchen'
   stats:
   - '&7&oStellt &b&o8.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHOCOLATE_CHIP_MUFFIN:
-  name: '&rSchokoladenmuffin'
+  name: 'Schokoladenmuffin'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHOCOLATE_PEAR_CAKE:
-  name: '&rSchokoladen-Birnen-Kuchen'
+  name: 'Schokoladen-Birnen-Kuchen'
   stats:
   - '&7&oStellt &b&o9.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CHOCOLATE_STRAWBERRY:
-  name: '&cSchokoladenerdbeere'
+  name: 'Schokoladenerdbeere'
   stats:
   - '&7&oStellt &b&o2.5 &7&oHunger wieder her'
   type:
@@ -364,51 +363,50 @@ CILANTRO:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&aKoriander'
+  name: 'Koriander'
   type:
   - '&7&oNahrung'
 CILANTRO_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&aKoriander Pflanze'
+  name: 'Koriander Pflanze'
   type:
   - '&7&oKomponente'
 CLUB_SANDWICH:
-  name: '&rClub-Sandwich'
+  name: 'Club-Sandwich'
   stats:
   - '&7&oStellt &b&o9.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 COAL_ESSENCE:
   description:
-  - '&7Kohle'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Kohle)'
   type:
   - '&7&oMagisch'
 COAL_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rKohle Pflanze'
+  name: 'Kohle Pflanze'
   type:
   - '&7&oMagisch'
 COCONUT:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&6Kokosnuss'
+  name: 'Kokosnuss'
   type:
   - '&7&oNahrung'
 COCONUT_CHICKEN_CURRY:
-  name: '&rKokos-Hähnchen-Curry'
+  name: 'Kokos-Hähnchen-Curry'
   stats:
   - '&7&oStellt &b&o9.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 COCONUT_MILK:
-  name: '&6Kokosnuss Milch'
+  name: 'Kokosnuss Milch'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
@@ -417,85 +415,84 @@ COCONUT_SAPLING:
   description:
   - '&7Auf Erde pflanzen, um einen Obstbaum zu züchten.'
   - '&7Schlage die Fruchtblöcke, die er trägt, zum Ernten.'
-  name: '&6Kokosnuss Setzling'
+  name: 'Kokosnuss Setzling'
   type:
   - '&7&oKomponente'
 COPPER_ESSENCE:
   description:
-  - '&7Kupfer'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Kupfer)'
   type:
   - '&7&oMagisch'
 COPPER_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rKupfer Pflanze'
+  name: 'Kupfer Pflanze'
   type:
   - '&7&oMagisch'
 CORN:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&6Mais'
+  name: 'Mais'
   type:
   - '&7&oNahrung'
 CORNMEAL:
-  name: '&rMaismehl'
+  name: 'Maismehl'
   type:
   - '&7&oKomponente'
 CORN_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&6Mais Pflanze'
+  name: 'Mais Pflanze'
   type:
   - '&7&oKomponente'
 CORN_ON_THE_COB:
-  name: '&6Maiskolben'
+  name: 'Maiskolben'
   stats:
   - '&7&oStellt &b&o4.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 COUNTRY_GRAVY:
-  name: '&rLandsoße'
+  name: 'Landsoße'
   type:
   - '&7&oKomponente'
 COWBERRY:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&cMoosbeere'
+  name: 'Moosbeere'
   type:
   - '&7&oNahrung'
 COWBERRY_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&cMoosbeere Busch'
+  name: 'Moosbeere Busch'
   type:
   - '&7&oKomponente'
 COWBERRY_JELLY_SANDWICH:
-  name: '&cMoosbeere Marmeladenbrot'
+  name: 'Moosbeere Marmeladenbrot'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 COWBERRY_JUICE:
-  name: '&cMoosbeere Saft'
+  name: 'Moosbeere Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 COWBERRY_PIE:
-  name: '&cMoosbeere Kuchen'
+  name: 'Moosbeere Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 COWBERRY_SMOOTHIE:
-  name: '&cMoosbeere Smoothie'
+  name: 'Moosbeere Smoothie'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
@@ -504,48 +501,48 @@ CRANBERRY:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&cPreiselbeere'
+  name: 'Preiselbeere'
   type:
   - '&7&oNahrung'
 CRANBERRY_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&cPreiselbeere Busch'
+  name: 'Preiselbeere Busch'
   type:
   - '&7&oKomponente'
 CRANBERRY_JELLY_SANDWICH:
-  name: '&cPreiselbeere Marmeladenbrot'
+  name: 'Preiselbeere Marmeladenbrot'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CRANBERRY_JUICE:
-  name: '&cPreiselbeere Saft'
+  name: 'Preiselbeere Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CRANBERRY_PIE:
-  name: '&cPreiselbeere Kuchen'
+  name: 'Preiselbeere Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CRANBERRY_SMOOTHIE:
-  name: '&cPreiselbeere Smoothie'
+  name: 'Preiselbeere Smoothie'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CREAMED_CORN:
-  name: '&rRahmmais'
+  name: 'Rahmmais'
   stats:
   - '&7&oStellt &b&o4.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 CREAM_COOKIE:
-  name: '&rSahnekeks'
+  name: 'Sahnekeks'
   stats:
   - '&7&oStellt &b&o6.0 &7&oHunger wieder her'
   type:
@@ -553,7 +550,7 @@ CREAM_COOKIE:
 CROOK:
   description:
   - '&7Eine Holzhacke zum Ernten von Gartenpflanzen.'
-  name: '&rHirtenstab'
+  name: 'Hirtenstab'
   stats:
   - '&7+ &b25% &7Setzlings-Dropchance'
   type:
@@ -562,65 +559,63 @@ CURRY_LEAF:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&2Curryblatt'
+  name: 'Curryblatt'
   type:
   - '&7&oNahrung'
 CURRY_LEAF_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&2Curryblatt Pflanze'
+  name: 'Curryblatt Pflanze'
   type:
   - '&7&oKomponente'
 DELUXE_CHEESEBURGER:
-  name: '&rDeluxe-Cheeseburger'
+  name: 'Deluxe-Cheeseburger'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 DIAMOND_ESSENCE:
   description:
-  - '&7Diamant'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Diamant)'
   type:
   - '&7&oMagisch'
 DIAMOND_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rDiamant Pflanze'
+  name: 'Diamant Pflanze'
   type:
   - '&7&oMagisch'
 DIRT_ESSENCE:
   description:
-  - '&7Erde'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Erde)'
   type:
   - '&7&oMagisch'
 DIRT_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rErde Pflanze'
+  name: 'Erde Pflanze'
   type:
   - '&7&oMagisch'
 DRAGON_FRUIT:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&dDrachenfrucht'
+  name: 'Drachenfrucht'
   type:
   - '&7&oNahrung'
 DRAGON_FRUIT_JUICE:
-  name: '&dDrachenfrucht Saft'
+  name: 'Drachenfrucht Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 DRAGON_FRUIT_PIE:
-  name: '&dDrachenfrucht Kuchen'
+  name: 'Drachenfrucht Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
@@ -629,11 +624,11 @@ DRAGON_FRUIT_SAPLING:
   description:
   - '&7Auf Erde pflanzen, um einen Obstbaum zu züchten.'
   - '&7Schlage die Fruchtblöcke, die er trägt, zum Ernten.'
-  name: '&dDrachenfrucht Setzling'
+  name: 'Drachenfrucht Setzling'
   type:
   - '&7&oKomponente'
 EGG_SALAD:
-  name: '&rEiersalat'
+  name: 'Eiersalat'
   stats:
   - '&7&oStellt &b&o6.0 &7&oHunger wieder her'
   type:
@@ -642,82 +637,80 @@ ELDERBERRY:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&cHolunderbeere'
+  name: 'Holunderbeere'
   type:
   - '&7&oNahrung'
 ELDERBERRY_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&cHolunderbeere Busch'
+  name: 'Holunderbeere Busch'
   type:
   - '&7&oKomponente'
 ELDERBERRY_JELLY_SANDWICH:
-  name: '&cHolunderbeere Marmeladenbrot'
+  name: 'Holunderbeere Marmeladenbrot'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 ELDERBERRY_JUICE:
-  name: '&cHolunderbeere Saft'
+  name: 'Holunderbeere Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 ELDERBERRY_PIE:
-  name: '&cHolunderbeere Kuchen'
+  name: 'Holunderbeere Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 ELDERBERRY_SMOOTHIE:
-  name: '&cHolunderbeere Smoothie'
+  name: 'Holunderbeere Smoothie'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 EMERALD_ESSENCE:
   description:
-  - '&7Smaragd'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Smaragd)'
   type:
   - '&7&oMagisch'
 EMERALD_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rSmaragd Pflanze'
+  name: 'Smaragd Pflanze'
   type:
   - '&7&oMagisch'
 ENDER_ESSENCE:
   description:
-  - '&7Ender'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Ender)'
   type:
   - '&7&oMagisch'
 ENDER_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rEnder Pflanze'
+  name: 'Ender Pflanze'
   type:
   - '&7&oMagisch'
 FISH_SANDWICH:
-  name: '&rFisch-Sandwich'
+  name: 'Fisch-Sandwich'
   stats:
   - '&7&oStellt &b&o5.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 FISH_TACO:
-  name: '&rFisch-Taco'
+  name: 'Fisch-Taco'
   stats:
   - '&7&oStellt &b&o9.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 FRIES:
-  name: '&rPommes frites'
+  name: 'Pommes frites'
   stats:
   - '&7&oStellt &b&o6.0 &7&oHunger wieder her'
   type:
@@ -726,11 +719,11 @@ GARLIC:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&rKnoblauch'
+  name: 'Knoblauch'
   type:
   - '&7&oNahrung'
 GARLIC_BREAD:
-  name: '&rKnoblauchbrot'
+  name: 'Knoblauchbrot'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
@@ -739,83 +732,81 @@ GARLIC_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&rKnoblauch Pflanze'
+  name: 'Knoblauch Pflanze'
   type:
   - '&7&oKomponente'
 GARLIC_CHEESE_BREAD:
-  name: '&rKnoblauch-Käsebrot'
+  name: 'Knoblauch-Käsebrot'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 GLOWSTONE_ESSENCE:
   description:
-  - '&7Glowstone'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Glowstone)'
   type:
   - '&7&oMagisch'
 GLOWSTONE_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rLeuchtstein Pflanze'
+  name: 'Leuchtstein Pflanze'
   type:
   - '&7&oMagisch'
 GOLD_ESSENCE:
   description:
-  - '&7Gold'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Gold)'
   type:
   - '&7&oMagisch'
 GOLD_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rGold Pflanze'
+  name: 'Gold Pflanze'
   type:
   - '&7&oMagisch'
 GRAPE:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&cWeintraube'
+  name: 'Weintraube'
   type:
   - '&7&oNahrung'
 GRAPE_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&cWeintraube Busch'
+  name: 'Weintraube Busch'
   type:
   - '&7&oKomponente'
 GRAPE_JELLY_SANDWICH:
-  name: '&cWeintraube Marmeladenbrot'
+  name: 'Weintraube Marmeladenbrot'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 GRAPE_JUICE:
-  name: '&cWeintraube Saft'
+  name: 'Weintraube Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 GRAPE_PIE:
-  name: '&cWeintraube Kuchen'
+  name: 'Weintraube Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 GRAPE_SALAD:
-  name: '&cTraubensalat'
+  name: 'Traubensalat'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 GRAPE_SMOOTHIE:
-  name: '&cWeintraube Smoothie'
+  name: 'Weintraube Smoothie'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
@@ -823,61 +814,60 @@ GRAPE_SMOOTHIE:
 GRASS_SEEDS:
   description:
   - '&7Eine erneuerbare Quelle für hohes Gras - schneide es für Setzlinge und Buschsamen.'
-  name: '&rGrassamen'
+  name: 'Grassamen'
   type:
   - '&7&oGadget'
   usage:
   - '&7&oKann auf Erde gepflanzt werden'
 GRILLED_SANDWICH:
-  name: '&rGegrilltes Sandwich'
+  name: 'Gegrilltes Sandwich'
   stats:
   - '&7&oStellt &b&o5.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 HAMBURGER:
-  name: '&rHamburger'
+  name: 'Hamburger'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 HOT_CHOCOLATE:
-  name: '&6Heiße Schokolade'
+  name: 'Heiße Schokolade'
   stats:
   - '&7&oStellt &b&o4.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 HOT_DOG:
-  name: '&rHot Dog'
+  name: 'Hot Dog'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 ICE_CREAM:
-  name: '&rEiscreme'
+  name: 'Eiscreme'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 ICE_CUBE:
-  name: '&bEiswürfel'
+  name: 'Eiswürfel'
   type:
   - '&7&oKomponente'
 IRON_ESSENCE:
   description:
-  - '&7Eisen'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Eisen)'
   type:
   - '&7&oMagisch'
 IRON_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rEisen Pflanze'
+  name: 'Eisen Pflanze'
   type:
   - '&7&oMagisch'
 JAMMY_DODGER:
-  name: '&cJammy Dodger'
+  name: 'Jammy Dodger'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
@@ -885,59 +875,57 @@ JAMMY_DODGER:
 KITCHEN:
   description:
   - '&a&oHier kannst du allerlei Leckereien zubereiten!'
-  name: '&eKüche'
+  name: 'Küche'
   type:
   - '&7&oMultiblock'
   usage:
   - '&a&oDas Ergebnis landet im Ausgabefeld des Ofens'
 LAMINGTON:
-  name: '&rLamington'
+  name: 'Lamington'
   stats:
   - '&7&oStellt &b&o9.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 LAPIS_ESSENCE:
   description:
-  - '&7Lapis'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Lapis)'
   type:
   - '&7&oMagisch'
 LAPIS_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rLapislazuli Pflanze'
+  name: 'Lapislazuli Pflanze'
   type:
   - '&7&oMagisch'
 LASAGNA:
-  name: '&rLasagne'
+  name: 'Lasagne'
   stats:
   - '&7&oStellt &b&o8.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 LEAD_ESSENCE:
   description:
-  - '&7Blei'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Blei)'
   type:
   - '&7&oMagisch'
 LEAD_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rBlei Pflanze'
+  name: 'Blei Pflanze'
   type:
   - '&7&oMagisch'
 LEAFY_CHICKEN_SANDWICH:
-  name: '&rHähnchen-Sandwich mit Salat'
+  name: 'Hähnchen-Sandwich mit Salat'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 LEAFY_FISH_SANDWICH:
-  name: '&rFisch-Sandwich mit Salat'
+  name: 'Fisch-Sandwich mit Salat'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
@@ -946,29 +934,29 @@ LEMON:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&eZitrone'
+  name: 'Zitrone'
   type:
   - '&7&oNahrung'
 LEMONADE:
-  name: '&eLimonade'
+  name: 'Limonade'
   stats:
   - '&7&oStellt &b&o4.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 LEMON_ICED_TEA:
-  name: '&eZitrone Eistee'
+  name: 'Zitrone Eistee'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 LEMON_JUICE:
-  name: '&eZitrone Saft'
+  name: 'Zitrone Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 LEMON_PIE:
-  name: '&eZitrone Kuchen'
+  name: 'Zitrone Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
@@ -977,38 +965,38 @@ LEMON_SAPLING:
   description:
   - '&7Auf Erde pflanzen, um einen Obstbaum zu züchten.'
   - '&7Schlage die Fruchtblöcke, die er trägt, zum Ernten.'
-  name: '&eZitrone Setzling'
+  name: 'Zitrone Setzling'
   type:
   - '&7&oKomponente'
 LETTUCE:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&2Kopfsalat'
+  name: 'Kopfsalat'
   type:
   - '&7&oNahrung'
 LETTUCE_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&2Kopfsalat Pflanze'
+  name: 'Kopfsalat Pflanze'
   type:
   - '&7&oKomponente'
 LIME:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&aLimette'
+  name: 'Limette'
   type:
   - '&7&oNahrung'
 LIME_JUICE:
-  name: '&aLimette Saft'
+  name: 'Limette Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 LIME_PIE:
-  name: '&aLimette Kuchen'
+  name: 'Limette Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
@@ -1017,70 +1005,69 @@ LIME_SAPLING:
   description:
   - '&7Auf Erde pflanzen, um einen Obstbaum zu züchten.'
   - '&7Schlage die Fruchtblöcke, die er trägt, zum Ernten.'
-  name: '&aLimette Setzling'
+  name: 'Limette Setzling'
   type:
   - '&7&oKomponente'
 LIME_SMOOTHIE:
-  name: '&aLimette Smoothie'
+  name: 'Limette Smoothie'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 MAYO:
-  name: '&rMayonnaise'
+  name: 'Mayonnaise'
   type:
   - '&7&oKomponente'
 MOLASSES:
-  name: '&8Melasse'
+  name: 'Melasse'
   type:
   - '&7&oKomponente'
 MUSTARD:
-  name: '&eSenf'
+  name: 'Senf'
   type:
   - '&7&oKomponente'
 MUSTARD_SEED:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&eSenfkorn'
+  name: 'Senfkorn'
   type:
   - '&7&oNahrung'
 MUSTARD_SEED_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&eSenfkorn Pflanze'
+  name: 'Senfkorn Pflanze'
   type:
   - '&7&oKomponente'
 NETHERITE_ESSENCE:
   description:
-  - '&7Netherit'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Netherit)'
   type:
   - '&7&oMagisch'
 NETHERITE_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rNetherit Pflanze'
+  name: 'Netherit Pflanze'
   type:
   - '&7&oMagisch'
 OAK_APPLE:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&cEichenapfel'
+  name: 'Eichenapfel'
   type:
   - '&7&oNahrung'
 OAK_APPLE_JUICE:
-  name: '&cEichenapfel Saft'
+  name: 'Eichenapfel Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 OAK_APPLE_PIE:
-  name: '&cEichenapfel Kuchen'
+  name: 'Eichenapfel Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
@@ -1089,52 +1076,51 @@ OAK_APPLE_SAPLING:
   description:
   - '&7Auf Erde pflanzen, um einen Obstbaum zu züchten.'
   - '&7Schlage die Fruchtblöcke, die er trägt, zum Ernten.'
-  name: '&cEichenapfel Setzling'
+  name: 'Eichenapfel Setzling'
   type:
   - '&7&oKomponente'
 OBSIDIAN_ESSENCE:
   description:
-  - '&7Obsidian'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Obsidian)'
   type:
   - '&7&oMagisch'
 OBSIDIAN_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rObsidian Pflanze'
+  name: 'Obsidian Pflanze'
   type:
   - '&7&oMagisch'
 ONION:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&cZwiebel'
+  name: 'Zwiebel'
   type:
   - '&7&oNahrung'
 ONION_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&cZwiebel Pflanze'
+  name: 'Zwiebel Pflanze'
   type:
   - '&7&oKomponente'
 ORANGE:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&6Orange'
+  name: 'Orange'
   type:
   - '&7&oNahrung'
 ORANGE_JUICE:
-  name: '&6Orange Saft'
+  name: 'Orange Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 ORANGE_PIE:
-  name: '&6Orange Kuchen'
+  name: 'Orange Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
@@ -1143,17 +1129,17 @@ ORANGE_SAPLING:
   description:
   - '&7Auf Erde pflanzen, um einen Obstbaum zu züchten.'
   - '&7Schlage die Fruchtblöcke, die er trägt, zum Ernten.'
-  name: '&6Orange Setzling'
+  name: 'Orange Setzling'
   type:
   - '&7&oKomponente'
 PANCAKES:
-  name: '&rPfannkuchen'
+  name: 'Pfannkuchen'
   stats:
   - '&7&oStellt &b&o6.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 PAVLOVA:
-  name: '&rPavlova'
+  name: 'Pavlova'
   stats:
   - '&7&oStellt &b&o9.0 &7&oHunger wieder her'
   type:
@@ -1162,23 +1148,23 @@ PEACH:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&5Pfirsich'
+  name: 'Pfirsich'
   type:
   - '&7&oNahrung'
 PEACH_ICED_TEA:
-  name: '&dPfirsich Eistee'
+  name: 'Pfirsich Eistee'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 PEACH_JUICE:
-  name: '&5Pfirsich Saft'
+  name: 'Pfirsich Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 PEACH_PIE:
-  name: '&5Pfirsich Kuchen'
+  name: 'Pfirsich Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
@@ -1187,24 +1173,24 @@ PEACH_SAPLING:
   description:
   - '&7Auf Erde pflanzen, um einen Obstbaum zu züchten.'
   - '&7Schlage die Fruchtblöcke, die er trägt, zum Ernten.'
-  name: '&5Pfirsich Setzling'
+  name: 'Pfirsich Setzling'
   type:
   - '&7&oKomponente'
 PEAR:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&aBirne'
+  name: 'Birne'
   type:
   - '&7&oNahrung'
 PEAR_JUICE:
-  name: '&aBirne Saft'
+  name: 'Birne Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 PEAR_PIE:
-  name: '&aBirne Kuchen'
+  name: 'Birne Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
@@ -1213,11 +1199,11 @@ PEAR_SAPLING:
   description:
   - '&7Auf Erde pflanzen, um einen Obstbaum zu züchten.'
   - '&7Schlage die Fruchtblöcke, die er trägt, zum Ernten.'
-  name: '&aBirne Setzling'
+  name: 'Birne Setzling'
   type:
   - '&7&oKomponente'
 PINACOLADA:
-  name: '&6Piña Colada'
+  name: 'Piña Colada'
   stats:
   - '&7&oStellt &b&o7.0 &7&oHunger wieder her'
   type:
@@ -1226,24 +1212,24 @@ PINEAPPLE:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&6Ananas'
+  name: 'Ananas'
   type:
   - '&7&oNahrung'
 PINEAPPLE_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&6Ananas Pflanze'
+  name: 'Ananas Pflanze'
   type:
   - '&7&oKomponente'
 PINEAPPLE_JUICE:
-  name: '&6Ananas Saft'
+  name: 'Ananas Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 PINEAPPLE_SMOOTHIE:
-  name: '&6Ananas Smoothie'
+  name: 'Ananas Smoothie'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
@@ -1252,17 +1238,17 @@ PLUM:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&5Pflaume'
+  name: 'Pflaume'
   type:
   - '&7&oNahrung'
 PLUM_JUICE:
-  name: '&5Pflaume Saft'
+  name: 'Pflaume Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 PLUM_PIE:
-  name: '&5Pflaume Kuchen'
+  name: 'Pflaume Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
@@ -1271,24 +1257,24 @@ PLUM_SAPLING:
   description:
   - '&7Auf Erde pflanzen, um einen Obstbaum zu züchten.'
   - '&7Schlage die Fruchtblöcke, die er trägt, zum Ernten.'
-  name: '&5Pflaume Setzling'
+  name: 'Pflaume Setzling'
   type:
   - '&7&oKomponente'
 POMEGRANATE:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&4Granatapfel'
+  name: 'Granatapfel'
   type:
   - '&7&oNahrung'
 POMEGRANATE_JUICE:
-  name: '&4Granatapfel Saft'
+  name: 'Granatapfel Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 POMEGRANATE_PIE:
-  name: '&4Granatapfel Kuchen'
+  name: 'Granatapfel Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
@@ -1297,253 +1283,249 @@ POMEGRANATE_SAPLING:
   description:
   - '&7Auf Erde pflanzen, um einen Obstbaum zu züchten.'
   - '&7Schlage die Fruchtblöcke, die er trägt, zum Ernten.'
-  name: '&4Granatapfel Setzling'
+  name: 'Granatapfel Setzling'
   type:
   - '&7&oKomponente'
 POPCORN:
-  name: '&rPopcorn'
+  name: 'Popcorn'
   stats:
   - '&7&oStellt &b&o4.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 POTATO_SALAD:
-  name: '&rKartoffelsalat'
+  name: 'Kartoffelsalat'
   stats:
   - '&7&oStellt &b&o6.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 PUMPKIN_BREAD:
-  name: '&rKürbisbrot'
+  name: 'Kürbisbrot'
   stats:
   - '&7&oStellt &b&o4.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 PUMPKIN_CHEESECAKE:
-  name: '&6Kürbis-Käsekuchen'
+  name: 'Kürbis-Käsekuchen'
   stats:
   - '&7&oStellt &b&o8.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 PUMPKIN_MUFFIN:
-  name: '&rKürbismuffin'
+  name: 'Kürbismuffin'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 QUARTZ_ESSENCE:
   description:
-  - '&7Quarz'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Quarz)'
   type:
   - '&7&oMagisch'
 QUARTZ_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rQuarz Pflanze'
+  name: 'Quarz Pflanze'
   type:
   - '&7&oMagisch'
 RASPBERRY:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&dHimbeere'
+  name: 'Himbeere'
   type:
   - '&7&oNahrung'
 RASPBERRY_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&dHimbeere Busch'
+  name: 'Himbeere Busch'
   type:
   - '&7&oKomponente'
 RASPBERRY_ICED_TEA:
-  name: '&dHimbeere Eistee'
+  name: 'Himbeere Eistee'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 RASPBERRY_JELLY_SANDWICH:
-  name: '&dHimbeere Marmeladenbrot'
+  name: 'Himbeere Marmeladenbrot'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 RASPBERRY_JUICE:
-  name: '&dHimbeere Saft'
+  name: 'Himbeere Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 RASPBERRY_PIE:
-  name: '&dHimbeere Kuchen'
+  name: 'Himbeere Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 RASPBERRY_SMOOTHIE:
-  name: '&dHimbeere Smoothie'
+  name: 'Himbeere Smoothie'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 REDSTONE_ESSENCE:
   description:
-  - '&7Redstone'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Redstone)'
   type:
   - '&7&oMagisch'
 REDSTONE_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rRedstone Pflanze'
+  name: 'Redstone Pflanze'
   type:
   - '&7&oMagisch'
 RED_BELL_PEPPER:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&cRote Paprika'
+  name: 'Rote Paprika'
   type:
   - '&7&oNahrung'
 RED_BELL_PEPPER_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&cRote Paprika Pflanze'
+  name: 'Rote Paprika Pflanze'
   type:
   - '&7&oKomponente'
 SALTY_POPCORN:
-  name: '&rPopcorn &7(Salzig)'
+  name: 'Popcorn (Salzig)'
   stats:
   - '&7&oStellt &b&o6.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 SANDWICH:
-  name: '&rSandwich'
+  name: 'Sandwich'
   stats:
   - '&7&oStellt &b&o9.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 SHEPARDS_PIE:
-  name: '&rShepherd''s Pie'
+  name: 'Shepherd''s Pie'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 SILVER_ESSENCE:
   description:
-  - '&7Silber'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Silber)'
   type:
   - '&7&oMagisch'
 SILVER_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rSilber Pflanze'
+  name: 'Silber Pflanze'
   type:
   - '&7&oMagisch'
 SLIME_ESSENCE:
   description:
-  - '&7Schleim'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Schleim)'
   type:
   - '&7&oMagisch'
 SLIME_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rSchleim Pflanze'
+  name: 'Schleim Pflanze'
   type:
   - '&7&oMagisch'
 STRAWBERRY:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&4Erdbeere'
+  name: 'Erdbeere'
   type:
   - '&7&oNahrung'
 STRAWBERRY_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&4Erdbeere Busch'
+  name: 'Erdbeere Busch'
   type:
   - '&7&oKomponente'
 STRAWBERRY_ICED_TEA:
-  name: '&4Erdbeere Eistee'
+  name: 'Erdbeere Eistee'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 STRAWBERRY_JELLY_SANDWICH:
-  name: '&4Erdbeere Marmeladenbrot'
+  name: 'Erdbeere Marmeladenbrot'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 STRAWBERRY_JUICE:
-  name: '&4Erdbeere Saft'
+  name: 'Erdbeere Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 STRAWBERRY_PIE:
-  name: '&4Erdbeere Kuchen'
+  name: 'Erdbeere Kuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 STRAWBERRY_SALAD:
-  name: '&cErdbeersalat'
+  name: 'Erdbeersalat'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 STRAWBERRY_SMOOTHIE:
-  name: '&4Erdbeere Smoothie'
+  name: 'Erdbeere Smoothie'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 STREET_TACO:
-  name: '&rStraßen-Taco'
+  name: 'Straßen-Taco'
   stats:
   - '&7&oStellt &b&o9.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 STUFFED_RED_BELL_PEPPER:
-  name: '&cGefüllte rote Paprika'
+  name: 'Gefüllte rote Paprika'
   stats:
   - '&7&oStellt &b&o7.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 SWEETENED_PEAR_CHEESECAKE:
-  name: '&6Gesüßter Birnen-Käsekuchen'
+  name: 'Gesüßter Birnen-Käsekuchen'
   stats:
   - '&7&oStellt &b&o9.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 SWEETENED_TEA:
-  name: '&aGesüßter Tee'
+  name: 'Gesüßter Tee'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 SWEET_BERRY_PANCAKES:
-  name: '&rSüßbeeren-Pfannkuchen'
+  name: 'Süßbeeren-Pfannkuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 SWEET_POPCORN:
-  name: '&rPopcorn &7(Süß)'
+  name: 'Popcorn (Süß)'
   stats:
   - '&7&oStellt &b&o6.0 &7&oHunger wieder her'
   type:
@@ -1552,24 +1534,24 @@ SWEET_POTATO:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&6Süßkartoffel'
+  name: 'Süßkartoffel'
   type:
   - '&7&oNahrung'
 SWEET_POTATO_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&6Süßkartoffel Pflanze'
+  name: 'Süßkartoffel Pflanze'
   type:
   - '&7&oKomponente'
 SWEET_POTATO_PIE:
-  name: '&rSüßkartoffelkuchen'
+  name: 'Süßkartoffelkuchen'
   stats:
   - '&7&oStellt &b&o6.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 TACO:
-  name: '&rTaco'
+  name: 'Taco'
   stats:
   - '&7&oStellt &b&o9.0 &7&oHunger wieder her'
   type:
@@ -1578,56 +1560,55 @@ TEA_LEAF:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&aTeeblatt'
+  name: 'Teeblatt'
   type:
   - '&7&oNahrung'
 TEA_LEAF_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&aTeeblatt Pflanze'
+  name: 'Teeblatt Pflanze'
   type:
   - '&7&oKomponente'
 THAI_TEA:
-  name: '&6Thai-Tee'
+  name: 'Thai-Tee'
   stats:
   - '&7&oStellt &b&o7.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 TIN_ESSENCE:
   description:
-  - '&7Zinn'
   - '&7Stelle daraus die passende Pflanze her, um die Ressource zu züchten.'
-  name: '&rMagische Essenz'
+  name: 'Magische Essenz (Zinn)'
   type:
   - '&7&oMagisch'
 TIN_PLANT:
   description:
   - '&7Eine magische Nutzpflanze. Auf Erde pflanzen, wachsen lassen und dann für ihre Ressource ernten.'
   - '&7Höhere Stufen benötigen die Pflanze der vorherigen Stufe im Rezept.'
-  name: '&rZinn Pflanze'
+  name: 'Zinn Pflanze'
   type:
   - '&7&oMagisch'
 TIRAMISU:
-  name: '&rTiramisu'
+  name: 'Tiramisu'
   stats:
   - '&7&oStellt &b&o8.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 TIRAMISU_WITH_BLACKBERRIES:
-  name: '&rTiramisu mit Brombeeren'
+  name: 'Tiramisu mit Brombeeren'
   stats:
   - '&7&oStellt &b&o9.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 TIRAMISU_WITH_RASPBERRIES:
-  name: '&rTiramisu mit Himbeeren'
+  name: 'Tiramisu mit Himbeeren'
   stats:
   - '&7&oStellt &b&o9.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 TIRAMISU_WITH_STRAWBERRIES:
-  name: '&rTiramisu mit Erdbeeren'
+  name: 'Tiramisu mit Erdbeeren'
   stats:
   - '&7&oStellt &b&o9.0 &7&oHunger wieder her'
   type:
@@ -1636,45 +1617,45 @@ TOMATO:
   description:
   - '&7Eine frische Ernte aus dem Exotischen Garten.'
   - '&7Iss sie roh, presse Saft daraus oder koche ein Gericht daraus.'
-  name: '&4Tomate'
+  name: 'Tomate'
   type:
   - '&7&oNahrung'
 TOMATO_BUSH:
   description:
   - '&7Auf Erde pflanzen, dann reift er langsam.'
   - '&7Rechtsklick, wenn er reif ist, um zu ernten, ohne ihn zu zerstören.'
-  name: '&4Tomate Pflanze'
+  name: 'Tomate Pflanze'
   type:
   - '&7&oKomponente'
 TOMATO_JUICE:
-  name: '&4Tomate Saft'
+  name: 'Tomate Saft'
   stats:
   - '&7&oStellt &b&o3.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 TOMATO_SOUP:
-  name: '&4Tomatensuppe'
+  name: 'Tomatensuppe'
   stats:
   - '&7&oStellt &b&o5.5 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 VEGETABLE_OIL:
-  name: '&rPflanzenöl'
+  name: 'Pflanzenöl'
   type:
   - '&7&oKomponente'
 WAFFLES:
-  name: '&rWaffeln'
+  name: 'Waffeln'
   stats:
   - '&7&oStellt &b&o6.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 WINE:
-  name: '&cWein'
+  name: 'Wein'
   stats:
   - '&7&oStellt &b&o5.0 &7&oHunger wieder her'
   type:
   - '&7&oNahrung'
 YEAST:
-  name: '&rHefe'
+  name: 'Hefe'
   type:
   - '&7&oKomponente'

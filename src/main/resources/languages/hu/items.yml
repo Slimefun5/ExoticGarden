@@ -1,43 +1,42 @@
 ALUMINUM_ESSENCE:
   description:
-  - '&7Alumínium'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Alumínium)'
   type:
   - '&7&oVarázslatos'
 ALUMINUM_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rAlumíniumnövény'
+  name: 'Alumíniumnövény'
   type:
   - '&7&oVarázslatos'
 APPLE_PEAR_CAKE:
-  name: '&cAlmás Körtetorta'
+  name: 'Almás Körtetorta'
   stats:
   - '&7&oHelyreállít &b&o9.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BACON:
-  name: '&rSzalonna'
+  name: 'Szalonna'
   stats:
   - '&7&oHelyreállít &b&o1.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BACON_BURGER:
-  name: '&rSzalonnás Burger'
+  name: 'Szalonnás Burger'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BACON_CHEESEBURGER:
-  name: '&rSzalonnás Sajtburger'
+  name: 'Szalonnás Sajtburger'
   stats:
   - '&7&oHelyreállít &b&o8.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BACON_SANDWICH:
-  name: '&rSzalonnás Szendvics'
+  name: 'Szalonnás Szendvics'
   stats:
   - '&7&oHelyreállít &b&o9.5 &7&oÉhséget'
   type:
@@ -45,13 +44,13 @@ BACON_SANDWICH:
 BACON_WRAPPED_CHEESE_FILLED_HOT_DOG:
   description:
   - '&7&o"Amikor szakácsolok" - @Eyamaz'
-  name: '&rSzalonnába csomagolt, sajttal töltött Hotdog'
+  name: 'Szalonnába csomagolt, sajttal töltött Hotdog'
   stats:
   - '&7&oHelyreállít &b&o8.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BAGEL:
-  name: '&rBagel'
+  name: 'Bagel'
   stats:
   - '&7&oHelyreállít &b&o2.0 &7&oÉhséget'
   type:
@@ -59,7 +58,7 @@ BAGEL:
 BBQ_BACON_WRAPPED_HOT_DOG:
   description:
   - '&7&o"beszéljünk a hotdogokról?" - @Pahimar'
-  name: '&rBBQ-s szalonnába csomagolt Hotdog'
+  name: 'BBQ-s szalonnába csomagolt Hotdog'
   stats:
   - '&7&oHelyreállít &b&o8.5 &7&oÉhséget'
   type:
@@ -67,23 +66,23 @@ BBQ_BACON_WRAPPED_HOT_DOG:
 BBQ_DOUBLE_BACON_WRAPPED_HOT_DOG_IN_A_TORTILLA_WITH_CHEESE:
   description:
   - '&7&o"Amikor szakácsolok" - @Eyamaz'
-  name: '&rBBQ-s dupla szalonnába csomagolt Hotdog tortillában sajttal'
+  name: 'BBQ-s dupla szalonnába csomagolt Hotdog tortillában sajttal'
   stats:
   - '&7&oHelyreállít &b&o10.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BBQ_SAUCE:
-  name: '&cBBQ Szósz'
+  name: 'BBQ Szósz'
   type:
   - '&7&oAlkatrész'
 BISCUIT:
-  name: '&6Pogácsa'
+  name: 'Pogácsa'
   stats:
   - '&7&oHelyreállít &b&o2.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BISCUITS_GRAVY:
-  name: '&rPogácsa Falusi Szafttal'
+  name: 'Pogácsa Falusi Szafttal'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
@@ -92,42 +91,42 @@ BLACKBERRY:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&8Szeder'
+  name: 'Szeder'
   type:
   - '&7&oÉtel'
 BLACKBERRY_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&8Szederbokor'
+  name: 'Szederbokor'
   type:
   - '&7&oAlkatrész'
 BLACKBERRY_COBBLER:
-  name: '&8Szederes Morzsapite'
+  name: 'Szederes Morzsapite'
   stats:
   - '&7&oHelyreállít &b&o6.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BLACKBERRY_JELLY_SANDWICH:
-  name: '&8Szederzselés Szendvics'
+  name: 'Szederzselés Szendvics'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BLACKBERRY_JUICE:
-  name: '&8Szederlé'
+  name: 'Szederlé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BLACKBERRY_PIE:
-  name: '&8Szederpite'
+  name: 'Szederpite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BLACKBERRY_SMOOTHIE:
-  name: '&8Szeder Smoothie'
+  name: 'Szeder Smoothie'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
@@ -136,18 +135,18 @@ BLACK_PEPPER:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&8Fekete bors'
+  name: 'Fekete bors'
   type:
   - '&7&oÉtel'
 BLACK_PEPPER_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&8Feketebors-növény'
+  name: 'Feketebors-növény'
   type:
   - '&7&oAlkatrész'
 BLT:
-  name: '&rBLT szendvics'
+  name: 'BLT szendvics'
   stats:
   - '&7&oHelyreállít &b&o9.0 &7&oÉhséget'
   type:
@@ -156,70 +155,70 @@ BLUEBERRY:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&9Áfonya'
+  name: 'Áfonya'
   type:
   - '&7&oÉtel'
 BLUEBERRY_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&9Áfonyabokor'
+  name: 'Áfonyabokor'
   type:
   - '&7&oAlkatrész'
 BLUEBERRY_CHEESECAKE:
-  name: '&9Áfonyás Sajttorta'
+  name: 'Áfonyás Sajttorta'
   stats:
   - '&7&oHelyreállít &b&o8.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BLUEBERRY_JELLY_SANDWICH:
-  name: '&9Áfonyazselés Szendvics'
+  name: 'Áfonyazselés Szendvics'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BLUEBERRY_JUICE:
-  name: '&9Áfonyalé'
+  name: 'Áfonyalé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BLUEBERRY_MUFFIN:
-  name: '&rÁfonyás Muffin'
+  name: 'Áfonyás Muffin'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BLUEBERRY_PANCAKES:
-  name: '&rÁfonyás Palacsinta'
+  name: 'Áfonyás Palacsinta'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BLUEBERRY_PIE:
-  name: '&9Áfonyapite'
+  name: 'Áfonyapite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BLUEBERRY_SMOOTHIE:
-  name: '&9Áfonya Smoothie'
+  name: 'Áfonya Smoothie'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BOSTON_CREAM_PIE:
-  name: '&rBostoni Krémes Torta'
+  name: 'Bostoni Krémes Torta'
   stats:
   - '&7&oHelyreállít &b&o4.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 BROWN_SUGAR:
-  name: '&rBarna Cukor'
+  name: 'Barna Cukor'
   type:
   - '&7&oAlkatrész'
 BURRITO:
-  name: '&rBurrito'
+  name: 'Burrito'
   stats:
   - '&7&oHelyreállít &b&o9.0 &7&oÉhséget'
   type:
@@ -228,30 +227,30 @@ CABBAGE:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&2Káposzta'
+  name: 'Káposzta'
   type:
   - '&7&oÉtel'
 CABBAGE_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&2Káposztanövény'
+  name: 'Káposztanövény'
   type:
   - '&7&oAlkatrész'
 CARROT_CAKE:
-  name: '&rRépatorta'
+  name: 'Répatorta'
   stats:
   - '&7&oHelyreállít &b&o6.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHEESEBURGER:
-  name: '&rSajtburger'
+  name: 'Sajtburger'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHEESECAKE:
-  name: '&rSajttorta'
+  name: 'Sajttorta'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
@@ -260,29 +259,29 @@ CHERRY:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&cCseresznye'
+  name: 'Cseresznye'
   type:
   - '&7&oÉtel'
 CHERRY_CHEESECAKE:
-  name: '&cCseresznyés Sajttorta'
+  name: 'Cseresznyés Sajttorta'
   stats:
   - '&7&oHelyreállít &b&o8.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHERRY_ICED_TEA:
-  name: '&cCseresznyés Jeges Tea'
+  name: 'Cseresznyés Jeges Tea'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHERRY_JUICE:
-  name: '&cCseresznyelé'
+  name: 'Cseresznyelé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHERRY_PIE:
-  name: '&cCseresznyepite'
+  name: 'Cseresznyepite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
@@ -291,71 +290,71 @@ CHERRY_SAPLING:
   description:
   - '&7Ültesd földre, hogy gyümölcsfát növessz.'
   - '&7Üsd meg a termő gyümölcsblokkokat a betakarításhoz.'
-  name: '&cCseresznye Csemete'
+  name: 'Cseresznye Csemete'
   type:
   - '&7&oAlkatrész'
 CHICKEN_BURGER:
-  name: '&rCsirkeburger'
+  name: 'Csirkeburger'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHICKEN_BURRITO:
-  name: '&rCsirkés Burrito'
+  name: 'Csirkés Burrito'
   stats:
   - '&7&oHelyreállít &b&o9.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHICKEN_CHEESEBURGER:
-  name: '&rCsirkés Sajtburger'
+  name: 'Csirkés Sajtburger'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHICKEN_CURRY:
-  name: '&rCsirkecurry'
+  name: 'Csirkecurry'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHICKEN_POT_PIE:
-  name: '&rCsirkés Rakott Pite'
+  name: 'Csirkés Rakott Pite'
   stats:
   - '&7&oHelyreállít &b&o8.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHICKEN_SANDWICH:
-  name: '&rCsirkés Szendvics'
+  name: 'Csirkés Szendvics'
   stats:
   - '&7&oHelyreállít &b&o5.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHOCOLATE_BAR:
-  name: '&rCsokoládészelet'
+  name: 'Csokoládészelet'
   stats:
   - '&7&oHelyreállít &b&o1.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHOCOLATE_CAKE:
-  name: '&rCsokoládétorta'
+  name: 'Csokoládétorta'
   stats:
   - '&7&oHelyreállít &b&o8.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHOCOLATE_CHIP_MUFFIN:
-  name: '&rCsokidarabos Muffin'
+  name: 'Csokidarabos Muffin'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHOCOLATE_PEAR_CAKE:
-  name: '&rCsokoládés Körtetorta'
+  name: 'Csokoládés Körtetorta'
   stats:
   - '&7&oHelyreállít &b&o9.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CHOCOLATE_STRAWBERRY:
-  name: '&cCsokoládés Eper'
+  name: 'Csokoládés Eper'
   stats:
   - '&7&oHelyreállít &b&o2.5 &7&oÉhséget'
   type:
@@ -364,51 +363,50 @@ CILANTRO:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&aKoriander'
+  name: 'Koriander'
   type:
   - '&7&oÉtel'
 CILANTRO_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&aKoriandernövény'
+  name: 'Koriandernövény'
   type:
   - '&7&oAlkatrész'
 CLUB_SANDWICH:
-  name: '&rKlubszendvics'
+  name: 'Klubszendvics'
   stats:
   - '&7&oHelyreállít &b&o9.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 COAL_ESSENCE:
   description:
-  - '&7Szén'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Szén)'
   type:
   - '&7&oVarázslatos'
 COAL_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rSzénnövény'
+  name: 'Szénnövény'
   type:
   - '&7&oVarázslatos'
 COCONUT:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&6Kókusz'
+  name: 'Kókusz'
   type:
   - '&7&oÉtel'
 COCONUT_CHICKEN_CURRY:
-  name: '&rKókuszos Csirkecurry'
+  name: 'Kókuszos Csirkecurry'
   stats:
   - '&7&oHelyreállít &b&o9.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 COCONUT_MILK:
-  name: '&6Kókusztej'
+  name: 'Kókusztej'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
@@ -417,85 +415,84 @@ COCONUT_SAPLING:
   description:
   - '&7Ültesd földre, hogy gyümölcsfát növessz.'
   - '&7Üsd meg a termő gyümölcsblokkokat a betakarításhoz.'
-  name: '&6Kókusz Csemete'
+  name: 'Kókusz Csemete'
   type:
   - '&7&oAlkatrész'
 COPPER_ESSENCE:
   description:
-  - '&7Réz'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Réz)'
   type:
   - '&7&oVarázslatos'
 COPPER_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rRéznövény'
+  name: 'Réznövény'
   type:
   - '&7&oVarázslatos'
 CORN:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&6Kukorica'
+  name: 'Kukorica'
   type:
   - '&7&oÉtel'
 CORNMEAL:
-  name: '&rKukoricadara'
+  name: 'Kukoricadara'
   type:
   - '&7&oAlkatrész'
 CORN_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&6Kukoricanövény'
+  name: 'Kukoricanövény'
   type:
   - '&7&oAlkatrész'
 CORN_ON_THE_COB:
-  name: '&6Kukoricacső'
+  name: 'Kukoricacső'
   stats:
   - '&7&oHelyreállít &b&o4.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 COUNTRY_GRAVY:
-  name: '&rFalusi Szaft'
+  name: 'Falusi Szaft'
   type:
   - '&7&oAlkatrész'
 COWBERRY:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&cVörös áfonya'
+  name: 'Vörös áfonya'
   type:
   - '&7&oÉtel'
 COWBERRY_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&cVörösáfonya-bokor'
+  name: 'Vörösáfonya-bokor'
   type:
   - '&7&oAlkatrész'
 COWBERRY_JELLY_SANDWICH:
-  name: '&cVörösáfonyazselés Szendvics'
+  name: 'Vörösáfonyazselés Szendvics'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 COWBERRY_JUICE:
-  name: '&cVörösáfonyalé'
+  name: 'Vörösáfonyalé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 COWBERRY_PIE:
-  name: '&cVörösáfonyapite'
+  name: 'Vörösáfonyapite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 COWBERRY_SMOOTHIE:
-  name: '&cVörös áfonya Smoothie'
+  name: 'Vörös áfonya Smoothie'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
@@ -504,48 +501,48 @@ CRANBERRY:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&cTőzegáfonya'
+  name: 'Tőzegáfonya'
   type:
   - '&7&oÉtel'
 CRANBERRY_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&cTőzegáfonya-bokor'
+  name: 'Tőzegáfonya-bokor'
   type:
   - '&7&oAlkatrész'
 CRANBERRY_JELLY_SANDWICH:
-  name: '&cTőzegáfonyazselés Szendvics'
+  name: 'Tőzegáfonyazselés Szendvics'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CRANBERRY_JUICE:
-  name: '&cTőzegáfonyalé'
+  name: 'Tőzegáfonyalé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CRANBERRY_PIE:
-  name: '&cTőzegáfonyapite'
+  name: 'Tőzegáfonyapite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CRANBERRY_SMOOTHIE:
-  name: '&cTőzegáfonya Smoothie'
+  name: 'Tőzegáfonya Smoothie'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CREAMED_CORN:
-  name: '&rTejszínes Kukorica'
+  name: 'Tejszínes Kukorica'
   stats:
   - '&7&oHelyreállít &b&o4.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 CREAM_COOKIE:
-  name: '&rKrémes Keksz'
+  name: 'Krémes Keksz'
   stats:
   - '&7&oHelyreállít &b&o6.0 &7&oÉhséget'
   type:
@@ -553,7 +550,7 @@ CREAM_COOKIE:
 CROOK:
   description:
   - '&7Kerti növények betakarítására használt fa kapa.'
-  name: '&rHorog'
+  name: 'Horog'
   stats:
   - '&7+ &b25% &7Csemete Ejtési Arány'
   type:
@@ -562,65 +559,63 @@ CURRY_LEAF:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&2Currylevél'
+  name: 'Currylevél'
   type:
   - '&7&oÉtel'
 CURRY_LEAF_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&2Currylevélnövény'
+  name: 'Currylevélnövény'
   type:
   - '&7&oAlkatrész'
 DELUXE_CHEESEBURGER:
-  name: '&rKülönleges Sajtburger'
+  name: 'Különleges Sajtburger'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 DIAMOND_ESSENCE:
   description:
-  - '&7Gyémánt'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Gyémánt)'
   type:
   - '&7&oVarázslatos'
 DIAMOND_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rGyémántnövény'
+  name: 'Gyémántnövény'
   type:
   - '&7&oVarázslatos'
 DIRT_ESSENCE:
   description:
-  - '&7Föld'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Föld)'
   type:
   - '&7&oVarázslatos'
 DIRT_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rFöldnövény'
+  name: 'Földnövény'
   type:
   - '&7&oVarázslatos'
 DRAGON_FRUIT:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&dSárkánygyümölcs'
+  name: 'Sárkánygyümölcs'
   type:
   - '&7&oÉtel'
 DRAGON_FRUIT_JUICE:
-  name: '&dSárkánygyümölcslé'
+  name: 'Sárkánygyümölcslé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 DRAGON_FRUIT_PIE:
-  name: '&dSárkánygyümölcspite'
+  name: 'Sárkánygyümölcspite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
@@ -629,11 +624,11 @@ DRAGON_FRUIT_SAPLING:
   description:
   - '&7Ültesd földre, hogy gyümölcsfát növessz.'
   - '&7Üsd meg a termő gyümölcsblokkokat a betakarításhoz.'
-  name: '&dSárkánygyümölcs Csemete'
+  name: 'Sárkánygyümölcs Csemete'
   type:
   - '&7&oAlkatrész'
 EGG_SALAD:
-  name: '&rTojássaláta'
+  name: 'Tojássaláta'
   stats:
   - '&7&oHelyreállít &b&o6.0 &7&oÉhséget'
   type:
@@ -642,82 +637,80 @@ ELDERBERRY:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&cBodza'
+  name: 'Bodza'
   type:
   - '&7&oÉtel'
 ELDERBERRY_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&cBodzabokor'
+  name: 'Bodzabokor'
   type:
   - '&7&oAlkatrész'
 ELDERBERRY_JELLY_SANDWICH:
-  name: '&cBodzazselés Szendvics'
+  name: 'Bodzazselés Szendvics'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 ELDERBERRY_JUICE:
-  name: '&cBodzalé'
+  name: 'Bodzalé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 ELDERBERRY_PIE:
-  name: '&cBodzapite'
+  name: 'Bodzapite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 ELDERBERRY_SMOOTHIE:
-  name: '&cBodza Smoothie'
+  name: 'Bodza Smoothie'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 EMERALD_ESSENCE:
   description:
-  - '&7Smaragd'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Smaragd)'
   type:
   - '&7&oVarázslatos'
 EMERALD_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rSmaragdnövény'
+  name: 'Smaragdnövény'
   type:
   - '&7&oVarázslatos'
 ENDER_ESSENCE:
   description:
-  - '&7Ender'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Ender)'
   type:
   - '&7&oVarázslatos'
 ENDER_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rEnder-növény'
+  name: 'Ender-növény'
   type:
   - '&7&oVarázslatos'
 FISH_SANDWICH:
-  name: '&rHalas Szendvics'
+  name: 'Halas Szendvics'
   stats:
   - '&7&oHelyreállít &b&o5.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 FISH_TACO:
-  name: '&rHalas Taco'
+  name: 'Halas Taco'
   stats:
   - '&7&oHelyreállít &b&o9.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 FRIES:
-  name: '&rHasábburgonya'
+  name: 'Hasábburgonya'
   stats:
   - '&7&oHelyreállít &b&o6.0 &7&oÉhséget'
   type:
@@ -726,11 +719,11 @@ GARLIC:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&rFokhagyma'
+  name: 'Fokhagyma'
   type:
   - '&7&oÉtel'
 GARLIC_BREAD:
-  name: '&rFokhagymás Kenyér'
+  name: 'Fokhagymás Kenyér'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
@@ -739,83 +732,81 @@ GARLIC_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&rFokhagymanövény'
+  name: 'Fokhagymanövény'
   type:
   - '&7&oAlkatrész'
 GARLIC_CHEESE_BREAD:
-  name: '&rFokhagymás Sajtos Kenyér'
+  name: 'Fokhagymás Sajtos Kenyér'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 GLOWSTONE_ESSENCE:
   description:
-  - '&7Fénykő'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Fénykő)'
   type:
   - '&7&oVarázslatos'
 GLOWSTONE_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rFénykőnövény'
+  name: 'Fénykőnövény'
   type:
   - '&7&oVarázslatos'
 GOLD_ESSENCE:
   description:
-  - '&7Arany'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Arany)'
   type:
   - '&7&oVarázslatos'
 GOLD_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rAranynövény'
+  name: 'Aranynövény'
   type:
   - '&7&oVarázslatos'
 GRAPE:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&cSzőlő'
+  name: 'Szőlő'
   type:
   - '&7&oÉtel'
 GRAPE_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&cSzőlőbokor'
+  name: 'Szőlőbokor'
   type:
   - '&7&oAlkatrész'
 GRAPE_JELLY_SANDWICH:
-  name: '&cSzőlőzselés Szendvics'
+  name: 'Szőlőzselés Szendvics'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 GRAPE_JUICE:
-  name: '&cSzőlőlé'
+  name: 'Szőlőlé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 GRAPE_PIE:
-  name: '&cSzőlőpite'
+  name: 'Szőlőpite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 GRAPE_SALAD:
-  name: '&cSzőlősaláta'
+  name: 'Szőlősaláta'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 GRAPE_SMOOTHIE:
-  name: '&cSzőlő Smoothie'
+  name: 'Szőlő Smoothie'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
@@ -823,61 +814,60 @@ GRAPE_SMOOTHIE:
 GRASS_SEEDS:
   description:
   - '&7Magas fű megújuló forrása - vágd le csemetékért és bokormagokért.'
-  name: '&rFűmagok'
+  name: 'Fűmagok'
   type:
   - '&7&oKütyü'
   usage:
   - '&7&oFöldre ültethető'
 GRILLED_SANDWICH:
-  name: '&rMelegszendvics'
+  name: 'Melegszendvics'
   stats:
   - '&7&oHelyreállít &b&o5.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 HAMBURGER:
-  name: '&rHamburger'
+  name: 'Hamburger'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 HOT_CHOCOLATE:
-  name: '&6Forró Csokoládé'
+  name: 'Forró Csokoládé'
   stats:
   - '&7&oHelyreállít &b&o4.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 HOT_DOG:
-  name: '&rHotdog'
+  name: 'Hotdog'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 ICE_CREAM:
-  name: '&rFagylalt'
+  name: 'Fagylalt'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 ICE_CUBE:
-  name: '&bJégkocka'
+  name: 'Jégkocka'
   type:
   - '&7&oAlkatrész'
 IRON_ESSENCE:
   description:
-  - '&7Vas'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Vas)'
   type:
   - '&7&oVarázslatos'
 IRON_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rVasnövény'
+  name: 'Vasnövény'
   type:
   - '&7&oVarázslatos'
 JAMMY_DODGER:
-  name: '&cLekváros Keksz'
+  name: 'Lekváros Keksz'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
@@ -885,59 +875,57 @@ JAMMY_DODGER:
 KITCHEN:
   description:
   - '&a&oItt sokféle finomságot készíthetsz!'
-  name: '&eKonyha'
+  name: 'Konyha'
   type:
   - '&7&oMultiblock'
   usage:
   - '&a&oAz eredmény a Kemence kimeneti rekeszébe kerül'
 LAMINGTON:
-  name: '&rLamington'
+  name: 'Lamington'
   stats:
   - '&7&oHelyreállít &b&o9.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 LAPIS_ESSENCE:
   description:
-  - '&7Lazurit'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Lazurit)'
   type:
   - '&7&oVarázslatos'
 LAPIS_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rLazuritnövény'
+  name: 'Lazuritnövény'
   type:
   - '&7&oVarázslatos'
 LASAGNA:
-  name: '&rLasagne'
+  name: 'Lasagne'
   stats:
   - '&7&oHelyreállít &b&o8.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 LEAD_ESSENCE:
   description:
-  - '&7Ólom'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Ólom)'
   type:
   - '&7&oVarázslatos'
 LEAD_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rÓlomnövény'
+  name: 'Ólomnövény'
   type:
   - '&7&oVarázslatos'
 LEAFY_CHICKEN_SANDWICH:
-  name: '&rSalátás Csirkés Szendvics'
+  name: 'Salátás Csirkés Szendvics'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 LEAFY_FISH_SANDWICH:
-  name: '&rSalátás Halas Szendvics'
+  name: 'Salátás Halas Szendvics'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
@@ -946,29 +934,29 @@ LEMON:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&eCitrom'
+  name: 'Citrom'
   type:
   - '&7&oÉtel'
 LEMONADE:
-  name: '&eLimonádé'
+  name: 'Limonádé'
   stats:
   - '&7&oHelyreállít &b&o4.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 LEMON_ICED_TEA:
-  name: '&eCitromos Jeges Tea'
+  name: 'Citromos Jeges Tea'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 LEMON_JUICE:
-  name: '&eCitromlé'
+  name: 'Citromlé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 LEMON_PIE:
-  name: '&eCitrompite'
+  name: 'Citrompite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
@@ -977,38 +965,38 @@ LEMON_SAPLING:
   description:
   - '&7Ültesd földre, hogy gyümölcsfát növessz.'
   - '&7Üsd meg a termő gyümölcsblokkokat a betakarításhoz.'
-  name: '&eCitrom Csemete'
+  name: 'Citrom Csemete'
   type:
   - '&7&oAlkatrész'
 LETTUCE:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&2Fejes saláta'
+  name: 'Fejes saláta'
   type:
   - '&7&oÉtel'
 LETTUCE_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&2Salátanövény'
+  name: 'Salátanövény'
   type:
   - '&7&oAlkatrész'
 LIME:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&aZöldcitrom'
+  name: 'Zöldcitrom'
   type:
   - '&7&oÉtel'
 LIME_JUICE:
-  name: '&aZöldcitromlé'
+  name: 'Zöldcitromlé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 LIME_PIE:
-  name: '&aZöldcitrompite'
+  name: 'Zöldcitrompite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
@@ -1017,70 +1005,69 @@ LIME_SAPLING:
   description:
   - '&7Ültesd földre, hogy gyümölcsfát növessz.'
   - '&7Üsd meg a termő gyümölcsblokkokat a betakarításhoz.'
-  name: '&aZöldcitrom Csemete'
+  name: 'Zöldcitrom Csemete'
   type:
   - '&7&oAlkatrész'
 LIME_SMOOTHIE:
-  name: '&aZöldcitrom Smoothie'
+  name: 'Zöldcitrom Smoothie'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 MAYO:
-  name: '&rMajonéz'
+  name: 'Majonéz'
   type:
   - '&7&oAlkatrész'
 MOLASSES:
-  name: '&8Melasz'
+  name: 'Melasz'
   type:
   - '&7&oAlkatrész'
 MUSTARD:
-  name: '&eMustár'
+  name: 'Mustár'
   type:
   - '&7&oAlkatrész'
 MUSTARD_SEED:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&eMustármag'
+  name: 'Mustármag'
   type:
   - '&7&oÉtel'
 MUSTARD_SEED_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&eMustármagnövény'
+  name: 'Mustármagnövény'
   type:
   - '&7&oAlkatrész'
 NETHERITE_ESSENCE:
   description:
-  - '&7Netherit'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Netherit)'
   type:
   - '&7&oVarázslatos'
 NETHERITE_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rNetheritnövény'
+  name: 'Netheritnövény'
   type:
   - '&7&oVarázslatos'
 OAK_APPLE:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&cTölgyalma'
+  name: 'Tölgyalma'
   type:
   - '&7&oÉtel'
 OAK_APPLE_JUICE:
-  name: '&cTölgyalmalé'
+  name: 'Tölgyalmalé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 OAK_APPLE_PIE:
-  name: '&cTölgyalmapite'
+  name: 'Tölgyalmapite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
@@ -1089,52 +1076,51 @@ OAK_APPLE_SAPLING:
   description:
   - '&7Ültesd földre, hogy gyümölcsfát növessz.'
   - '&7Üsd meg a termő gyümölcsblokkokat a betakarításhoz.'
-  name: '&cTölgyalma Csemete'
+  name: 'Tölgyalma Csemete'
   type:
   - '&7&oAlkatrész'
 OBSIDIAN_ESSENCE:
   description:
-  - '&7Obszidián'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Obszidián)'
   type:
   - '&7&oVarázslatos'
 OBSIDIAN_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rObszidiánnövény'
+  name: 'Obszidiánnövény'
   type:
   - '&7&oVarázslatos'
 ONION:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&cHagyma'
+  name: 'Hagyma'
   type:
   - '&7&oÉtel'
 ONION_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&cHagymanövény'
+  name: 'Hagymanövény'
   type:
   - '&7&oAlkatrész'
 ORANGE:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&6Narancs'
+  name: 'Narancs'
   type:
   - '&7&oÉtel'
 ORANGE_JUICE:
-  name: '&6Narancslé'
+  name: 'Narancslé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 ORANGE_PIE:
-  name: '&6Narancspite'
+  name: 'Narancspite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
@@ -1143,17 +1129,17 @@ ORANGE_SAPLING:
   description:
   - '&7Ültesd földre, hogy gyümölcsfát növessz.'
   - '&7Üsd meg a termő gyümölcsblokkokat a betakarításhoz.'
-  name: '&6Narancs Csemete'
+  name: 'Narancs Csemete'
   type:
   - '&7&oAlkatrész'
 PANCAKES:
-  name: '&rPalacsinta'
+  name: 'Palacsinta'
   stats:
   - '&7&oHelyreállít &b&o6.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 PAVLOVA:
-  name: '&rPavlova'
+  name: 'Pavlova'
   stats:
   - '&7&oHelyreállít &b&o9.0 &7&oÉhséget'
   type:
@@ -1162,23 +1148,23 @@ PEACH:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&5Őszibarack'
+  name: 'Őszibarack'
   type:
   - '&7&oÉtel'
 PEACH_ICED_TEA:
-  name: '&dŐszibarackos Jeges Tea'
+  name: 'Őszibarackos Jeges Tea'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 PEACH_JUICE:
-  name: '&5Őszibaracklé'
+  name: 'Őszibaracklé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 PEACH_PIE:
-  name: '&5Őszibarackpite'
+  name: 'Őszibarackpite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
@@ -1187,24 +1173,24 @@ PEACH_SAPLING:
   description:
   - '&7Ültesd földre, hogy gyümölcsfát növessz.'
   - '&7Üsd meg a termő gyümölcsblokkokat a betakarításhoz.'
-  name: '&5Őszibarack Csemete'
+  name: 'Őszibarack Csemete'
   type:
   - '&7&oAlkatrész'
 PEAR:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&aKörte'
+  name: 'Körte'
   type:
   - '&7&oÉtel'
 PEAR_JUICE:
-  name: '&aKörtelé'
+  name: 'Körtelé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 PEAR_PIE:
-  name: '&aKörtepite'
+  name: 'Körtepite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
@@ -1213,11 +1199,11 @@ PEAR_SAPLING:
   description:
   - '&7Ültesd földre, hogy gyümölcsfát növessz.'
   - '&7Üsd meg a termő gyümölcsblokkokat a betakarításhoz.'
-  name: '&aKörte Csemete'
+  name: 'Körte Csemete'
   type:
   - '&7&oAlkatrész'
 PINACOLADA:
-  name: '&6Pina Colada'
+  name: 'Pina Colada'
   stats:
   - '&7&oHelyreállít &b&o7.0 &7&oÉhséget'
   type:
@@ -1226,24 +1212,24 @@ PINEAPPLE:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&6Ananász'
+  name: 'Ananász'
   type:
   - '&7&oÉtel'
 PINEAPPLE_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&6Ananásznövény'
+  name: 'Ananásznövény'
   type:
   - '&7&oAlkatrész'
 PINEAPPLE_JUICE:
-  name: '&6Ananászlé'
+  name: 'Ananászlé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 PINEAPPLE_SMOOTHIE:
-  name: '&6Ananász Smoothie'
+  name: 'Ananász Smoothie'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
@@ -1252,17 +1238,17 @@ PLUM:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&5Szilva'
+  name: 'Szilva'
   type:
   - '&7&oÉtel'
 PLUM_JUICE:
-  name: '&5Szilvalé'
+  name: 'Szilvalé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 PLUM_PIE:
-  name: '&5Szilvapite'
+  name: 'Szilvapite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
@@ -1271,24 +1257,24 @@ PLUM_SAPLING:
   description:
   - '&7Ültesd földre, hogy gyümölcsfát növessz.'
   - '&7Üsd meg a termő gyümölcsblokkokat a betakarításhoz.'
-  name: '&5Szilva Csemete'
+  name: 'Szilva Csemete'
   type:
   - '&7&oAlkatrész'
 POMEGRANATE:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&4Gránátalma'
+  name: 'Gránátalma'
   type:
   - '&7&oÉtel'
 POMEGRANATE_JUICE:
-  name: '&4Gránátalmalé'
+  name: 'Gránátalmalé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 POMEGRANATE_PIE:
-  name: '&4Gránátalmapite'
+  name: 'Gránátalmapite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
@@ -1297,253 +1283,249 @@ POMEGRANATE_SAPLING:
   description:
   - '&7Ültesd földre, hogy gyümölcsfát növessz.'
   - '&7Üsd meg a termő gyümölcsblokkokat a betakarításhoz.'
-  name: '&4Gránátalma Csemete'
+  name: 'Gránátalma Csemete'
   type:
   - '&7&oAlkatrész'
 POPCORN:
-  name: '&rPattogatott Kukorica'
+  name: 'Pattogatott Kukorica'
   stats:
   - '&7&oHelyreállít &b&o4.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 POTATO_SALAD:
-  name: '&rBurgonyasaláta'
+  name: 'Burgonyasaláta'
   stats:
   - '&7&oHelyreállít &b&o6.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 PUMPKIN_BREAD:
-  name: '&rSütőtökös Kenyér'
+  name: 'Sütőtökös Kenyér'
   stats:
   - '&7&oHelyreállít &b&o4.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 PUMPKIN_CHEESECAKE:
-  name: '&6Sütőtökös Sajttorta'
+  name: 'Sütőtökös Sajttorta'
   stats:
   - '&7&oHelyreállít &b&o8.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 PUMPKIN_MUFFIN:
-  name: '&rSütőtökös Muffin'
+  name: 'Sütőtökös Muffin'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 QUARTZ_ESSENCE:
   description:
-  - '&7Kvarc'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Kvarc)'
   type:
   - '&7&oVarázslatos'
 QUARTZ_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rKvarcnövény'
+  name: 'Kvarcnövény'
   type:
   - '&7&oVarázslatos'
 RASPBERRY:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&dMálna'
+  name: 'Málna'
   type:
   - '&7&oÉtel'
 RASPBERRY_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&dMálnabokor'
+  name: 'Málnabokor'
   type:
   - '&7&oAlkatrész'
 RASPBERRY_ICED_TEA:
-  name: '&dMálnás Jeges Tea'
+  name: 'Málnás Jeges Tea'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 RASPBERRY_JELLY_SANDWICH:
-  name: '&dMálnazselés Szendvics'
+  name: 'Málnazselés Szendvics'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 RASPBERRY_JUICE:
-  name: '&dMálnalé'
+  name: 'Málnalé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 RASPBERRY_PIE:
-  name: '&dMálnapite'
+  name: 'Málnapite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 RASPBERRY_SMOOTHIE:
-  name: '&dMálna Smoothie'
+  name: 'Málna Smoothie'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 REDSTONE_ESSENCE:
   description:
-  - '&7Redstone'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Redstone)'
   type:
   - '&7&oVarázslatos'
 REDSTONE_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rRedstone-növény'
+  name: 'Redstone-növény'
   type:
   - '&7&oVarázslatos'
 RED_BELL_PEPPER:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&cPiros Paprika'
+  name: 'Piros Paprika'
   type:
   - '&7&oÉtel'
 RED_BELL_PEPPER_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&cPirospaprika-növény'
+  name: 'Pirospaprika-növény'
   type:
   - '&7&oAlkatrész'
 SALTY_POPCORN:
-  name: '&rPattogatott Kukorica &7(Sós)'
+  name: 'Pattogatott Kukorica (Sós)'
   stats:
   - '&7&oHelyreállít &b&o6.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 SANDWICH:
-  name: '&rSzendvics'
+  name: 'Szendvics'
   stats:
   - '&7&oHelyreállít &b&o9.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 SHEPARDS_PIE:
-  name: '&rPásztorpite'
+  name: 'Pásztorpite'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 SILVER_ESSENCE:
   description:
-  - '&7Ezüst'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Ezüst)'
   type:
   - '&7&oVarázslatos'
 SILVER_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rEzüstnövény'
+  name: 'Ezüstnövény'
   type:
   - '&7&oVarázslatos'
 SLIME_ESSENCE:
   description:
-  - '&7Nyálka'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Nyálka)'
   type:
   - '&7&oVarázslatos'
 SLIME_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rNyálkanövény'
+  name: 'Nyálkanövény'
   type:
   - '&7&oVarázslatos'
 STRAWBERRY:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&4Eper'
+  name: 'Eper'
   type:
   - '&7&oÉtel'
 STRAWBERRY_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&4Eperbokor'
+  name: 'Eperbokor'
   type:
   - '&7&oAlkatrész'
 STRAWBERRY_ICED_TEA:
-  name: '&4Epres Jeges Tea'
+  name: 'Epres Jeges Tea'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 STRAWBERRY_JELLY_SANDWICH:
-  name: '&4Eperzselés Szendvics'
+  name: 'Eperzselés Szendvics'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 STRAWBERRY_JUICE:
-  name: '&4Eperlé'
+  name: 'Eperlé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 STRAWBERRY_PIE:
-  name: '&4Eperpite'
+  name: 'Eperpite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 STRAWBERRY_SALAD:
-  name: '&cEpersaláta'
+  name: 'Epersaláta'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 STRAWBERRY_SMOOTHIE:
-  name: '&4Eper Smoothie'
+  name: 'Eper Smoothie'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 STREET_TACO:
-  name: '&rUtcai Taco'
+  name: 'Utcai Taco'
   stats:
   - '&7&oHelyreállít &b&o9.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 STUFFED_RED_BELL_PEPPER:
-  name: '&cTöltött Piros Paprika'
+  name: 'Töltött Piros Paprika'
   stats:
   - '&7&oHelyreállít &b&o7.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 SWEETENED_PEAR_CHEESECAKE:
-  name: '&6Édesített Körtés Sajttorta'
+  name: 'Édesített Körtés Sajttorta'
   stats:
   - '&7&oHelyreállít &b&o9.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 SWEETENED_TEA:
-  name: '&aÉdesített Tea'
+  name: 'Édesített Tea'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 SWEET_BERRY_PANCAKES:
-  name: '&rÉdesbogyós Palacsinta'
+  name: 'Édesbogyós Palacsinta'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 SWEET_POPCORN:
-  name: '&rPattogatott Kukorica &7(Édes)'
+  name: 'Pattogatott Kukorica (Édes)'
   stats:
   - '&7&oHelyreállít &b&o6.0 &7&oÉhséget'
   type:
@@ -1552,24 +1534,24 @@ SWEET_POTATO:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&6Édes burgonya'
+  name: 'Édes burgonya'
   type:
   - '&7&oÉtel'
 SWEET_POTATO_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&6Édesburgonya-növény'
+  name: 'Édesburgonya-növény'
   type:
   - '&7&oAlkatrész'
 SWEET_POTATO_PIE:
-  name: '&rÉdesburgonyás Pite'
+  name: 'Édesburgonyás Pite'
   stats:
   - '&7&oHelyreállít &b&o6.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 TACO:
-  name: '&rTaco'
+  name: 'Taco'
   stats:
   - '&7&oHelyreállít &b&o9.0 &7&oÉhséget'
   type:
@@ -1578,56 +1560,55 @@ TEA_LEAF:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&aTealevél'
+  name: 'Tealevél'
   type:
   - '&7&oÉtel'
 TEA_LEAF_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&aTealevélnövény'
+  name: 'Tealevélnövény'
   type:
   - '&7&oAlkatrész'
 THAI_TEA:
-  name: '&6Thai Tea'
+  name: 'Thai Tea'
   stats:
   - '&7&oHelyreállít &b&o7.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 TIN_ESSENCE:
   description:
-  - '&7Ón'
   - '&7Barkácsold a megfelelő Növénnyé a nyersanyag növesztéséhez.'
-  name: '&rMágikus Eszencia'
+  name: 'Mágikus Eszencia (Ón)'
   type:
   - '&7&oVarázslatos'
 TIN_PLANT:
   description:
   - '&7Mágikus termény. Ültesd földre, hagyd növekedni, majd takarítsd be a nyersanyagáért.'
   - '&7A magasabb szintek az előző szint növényét igénylik a receptben.'
-  name: '&rÓnnövény'
+  name: 'Ónnövény'
   type:
   - '&7&oVarázslatos'
 TIRAMISU:
-  name: '&rTiramisu'
+  name: 'Tiramisu'
   stats:
   - '&7&oHelyreállít &b&o8.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 TIRAMISU_WITH_BLACKBERRIES:
-  name: '&rTiramisu Szederrel'
+  name: 'Tiramisu Szederrel'
   stats:
   - '&7&oHelyreállít &b&o9.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 TIRAMISU_WITH_RASPBERRIES:
-  name: '&rTiramisu Málnával'
+  name: 'Tiramisu Málnával'
   stats:
   - '&7&oHelyreállít &b&o9.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 TIRAMISU_WITH_STRAWBERRIES:
-  name: '&rTiramisu Eperrel'
+  name: 'Tiramisu Eperrel'
   stats:
   - '&7&oHelyreállít &b&o9.0 &7&oÉhséget'
   type:
@@ -1636,45 +1617,45 @@ TOMATO:
   description:
   - '&7Friss egzotikus kerti betakarítás.'
   - '&7Edd meg nyersen, csinálj belőle levet, vagy főzz belőle ételt.'
-  name: '&4Paradicsom'
+  name: 'Paradicsom'
   type:
   - '&7&oÉtel'
 TOMATO_BUSH:
   description:
   - '&7Ültesd földre, és lassan beérik.'
   - '&7Jobb klikk éretten a betakarításhoz, elpusztítás nélkül.'
-  name: '&4Paradicsomnövény'
+  name: 'Paradicsomnövény'
   type:
   - '&7&oAlkatrész'
 TOMATO_JUICE:
-  name: '&4Paradicsomlé'
+  name: 'Paradicsomlé'
   stats:
   - '&7&oHelyreállít &b&o3.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 TOMATO_SOUP:
-  name: '&4Paradicsomleves'
+  name: 'Paradicsomleves'
   stats:
   - '&7&oHelyreállít &b&o5.5 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 VEGETABLE_OIL:
-  name: '&rNövényi Olaj'
+  name: 'Növényi Olaj'
   type:
   - '&7&oAlkatrész'
 WAFFLES:
-  name: '&rGofri'
+  name: 'Gofri'
   stats:
   - '&7&oHelyreállít &b&o6.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 WINE:
-  name: '&cBor'
+  name: 'Bor'
   stats:
   - '&7&oHelyreállít &b&o5.0 &7&oÉhséget'
   type:
   - '&7&oÉtel'
 YEAST:
-  name: '&rÉlesztő'
+  name: 'Élesztő'
   type:
   - '&7&oAlkatrész'

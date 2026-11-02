@@ -205,7 +205,7 @@ public class ExoticGarden extends JavaPlugin implements SlimefunAddon {
                 return Arrays.asList(
                     "&7Thirsty work, gardening. Turn fruit into", "&7refreshing drinks that restore saturation.", "",
                     "&7Squeeze a single fruit in the &eJuicer &7for a", "&7basic &aJuice&7. Combine that juice with an", "&b&oIce Cube &7in an Enhanced Crafting Table for", "&7a chilled &aSmoothie&7.", "",
-                    "&7Tea Leaves brew &aIced Teas&7; coconuts and", "&7pineapple make tropical cocktails like the", "&aPinacolada&7. Lemons become &aLemonade&7.", "",
+                    "&7Tea Leaves brew &aIced Teas&7; coconuts and", "&7pineapple make tropical cocktails like the", "&aPiña Colada&7. Lemons become &aLemonade&7.", "",
                     "&7Drinks leave an empty bottle behind.", "&7Click a drink for its recipe.");
             case "magical_crops":
                 return Arrays.asList(

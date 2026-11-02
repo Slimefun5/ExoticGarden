@@ -1,43 +1,42 @@
 ALUMINUM_ESSENCE:
   description:
-  - '&7Aluminium'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Aluminium)'
   type:
   - '&7&oSihir'
 ALUMINUM_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Aluminium'
+  name: 'Tanaman Aluminium'
   type:
   - '&7&oSihir'
 APPLE_PEAR_CAKE:
-  name: '&cKue Apel Pir'
+  name: 'Kue Apel Pir'
   stats:
   - '&7&oMemulihkan &b&o9.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 BACON:
-  name: '&rBacon'
+  name: 'Bacon'
   stats:
   - '&7&oMemulihkan &b&o1.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 BACON_BURGER:
-  name: '&rBurger Bacon'
+  name: 'Burger Bacon'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 BACON_CHEESEBURGER:
-  name: '&rBurger Keju Bacon'
+  name: 'Burger Keju Bacon'
   stats:
   - '&7&oMemulihkan &b&o8.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 BACON_SANDWICH:
-  name: '&rRoti Lapis Bacon'
+  name: 'Roti Lapis Bacon'
   stats:
   - '&7&oMemulihkan &b&o9.5 &7&oLapar'
   type:
@@ -45,13 +44,13 @@ BACON_SANDWICH:
 BACON_WRAPPED_CHEESE_FILLED_HOT_DOG:
   description:
   - '&7&o"Saat aku memasak" - @Eyamaz'
-  name: '&rRoti Sosis Isi Keju Berbalut Bacon'
+  name: 'Roti Sosis Isi Keju Berbalut Bacon'
   stats:
   - '&7&oMemulihkan &b&o8.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 BAGEL:
-  name: '&rRoti Bagel'
+  name: 'Roti Bagel'
   stats:
   - '&7&oMemulihkan &b&o2.0 &7&oLapar'
   type:
@@ -59,7 +58,7 @@ BAGEL:
 BBQ_BACON_WRAPPED_HOT_DOG:
   description:
   - '&7&o"mau bicara soal roti sosis?" - @Pahimar'
-  name: '&rRoti Sosis Berbalut Bacon BBQ'
+  name: 'Roti Sosis Berbalut Bacon BBQ'
   stats:
   - '&7&oMemulihkan &b&o8.5 &7&oLapar'
   type:
@@ -67,23 +66,23 @@ BBQ_BACON_WRAPPED_HOT_DOG:
 BBQ_DOUBLE_BACON_WRAPPED_HOT_DOG_IN_A_TORTILLA_WITH_CHEESE:
   description:
   - '&7&o"Saat aku memasak" - @Eyamaz'
-  name: '&rRoti Sosis Berbalut Bacon Ganda BBQ dalam Tortilla dengan Keju'
+  name: 'Roti Sosis Berbalut Bacon Ganda BBQ dalam Tortilla dengan Keju'
   stats:
   - '&7&oMemulihkan &b&o10.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 BBQ_SAUCE:
-  name: '&cSaus BBQ'
+  name: 'Saus BBQ'
   type:
   - '&7&oKomponen'
 BISCUIT:
-  name: '&6Biskuit'
+  name: 'Biskuit'
   stats:
   - '&7&oMemulihkan &b&o2.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 BISCUITS_GRAVY:
-  name: '&rBiskuit dan Kuah Kental Desa'
+  name: 'Biskuit dan Kuah Kental Desa'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
@@ -92,42 +91,42 @@ BLACKBERRY:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&8Blackberi'
+  name: 'Blackberi'
   type:
   - '&7&oMakanan'
 BLACKBERRY_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&8Semak Blackberi'
+  name: 'Semak Blackberi'
   type:
   - '&7&oKomponen'
 BLACKBERRY_COBBLER:
-  name: '&8Pai Remah Blackberi'
+  name: 'Pai Remah Blackberi'
   stats:
   - '&7&oMemulihkan &b&o6.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 BLACKBERRY_JELLY_SANDWICH:
-  name: '&8Roti Lapis Jeli Blackberi'
+  name: 'Roti Lapis Jeli Blackberi'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 BLACKBERRY_JUICE:
-  name: '&8Jus Blackberi'
+  name: 'Jus Blackberi'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 BLACKBERRY_PIE:
-  name: '&8Pai Blackberi'
+  name: 'Pai Blackberi'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 BLACKBERRY_SMOOTHIE:
-  name: '&8Smoothie Blackberi'
+  name: 'Smoothie Blackberi'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
@@ -136,18 +135,18 @@ BLACK_PEPPER:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&8Lada Hitam'
+  name: 'Lada Hitam'
   type:
   - '&7&oMakanan'
 BLACK_PEPPER_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&8Tanaman Lada Hitam'
+  name: 'Tanaman Lada Hitam'
   type:
   - '&7&oKomponen'
 BLT:
-  name: '&rRoti Lapis BLT'
+  name: 'Roti Lapis BLT'
   stats:
   - '&7&oMemulihkan &b&o9.0 &7&oLapar'
   type:
@@ -156,70 +155,70 @@ BLUEBERRY:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&9Blueberry'
+  name: 'Blueberry'
   type:
   - '&7&oMakanan'
 BLUEBERRY_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&9Semak Blueberry'
+  name: 'Semak Blueberry'
   type:
   - '&7&oKomponen'
 BLUEBERRY_CHEESECAKE:
-  name: '&9Kue Keju Blueberry'
+  name: 'Kue Keju Blueberry'
   stats:
   - '&7&oMemulihkan &b&o8.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 BLUEBERRY_JELLY_SANDWICH:
-  name: '&9Roti Lapis Jeli Blueberry'
+  name: 'Roti Lapis Jeli Blueberry'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 BLUEBERRY_JUICE:
-  name: '&9Jus Blueberry'
+  name: 'Jus Blueberry'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 BLUEBERRY_MUFFIN:
-  name: '&rMuffin Blueberry'
+  name: 'Muffin Blueberry'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 BLUEBERRY_PANCAKES:
-  name: '&rPanekuk Blueberry'
+  name: 'Panekuk Blueberry'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 BLUEBERRY_PIE:
-  name: '&9Pai Blueberry'
+  name: 'Pai Blueberry'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 BLUEBERRY_SMOOTHIE:
-  name: '&9Smoothie Blueberry'
+  name: 'Smoothie Blueberry'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 BOSTON_CREAM_PIE:
-  name: '&rPai Krim Boston'
+  name: 'Pai Krim Boston'
   stats:
   - '&7&oMemulihkan &b&o4.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 BROWN_SUGAR:
-  name: '&rGula Merah'
+  name: 'Gula Merah'
   type:
   - '&7&oKomponen'
 BURRITO:
-  name: '&rBurrito'
+  name: 'Burrito'
   stats:
   - '&7&oMemulihkan &b&o9.0 &7&oLapar'
   type:
@@ -228,30 +227,30 @@ CABBAGE:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&2Kubis'
+  name: 'Kubis'
   type:
   - '&7&oMakanan'
 CABBAGE_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&2Tanaman Kubis'
+  name: 'Tanaman Kubis'
   type:
   - '&7&oKomponen'
 CARROT_CAKE:
-  name: '&rKue Wortel'
+  name: 'Kue Wortel'
   stats:
   - '&7&oMemulihkan &b&o6.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHEESEBURGER:
-  name: '&rBurger Keju'
+  name: 'Burger Keju'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHEESECAKE:
-  name: '&rKue Keju'
+  name: 'Kue Keju'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
@@ -260,29 +259,29 @@ CHERRY:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&cCeri'
+  name: 'Ceri'
   type:
   - '&7&oMakanan'
 CHERRY_CHEESECAKE:
-  name: '&cKue Keju Ceri'
+  name: 'Kue Keju Ceri'
   stats:
   - '&7&oMemulihkan &b&o8.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHERRY_ICED_TEA:
-  name: '&cEs Teh Ceri'
+  name: 'Es Teh Ceri'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHERRY_JUICE:
-  name: '&cJus Ceri'
+  name: 'Jus Ceri'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHERRY_PIE:
-  name: '&cPai Ceri'
+  name: 'Pai Ceri'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
@@ -291,71 +290,71 @@ CHERRY_SAPLING:
   description:
   - '&7Tanam di tanah untuk menumbuhkan pohon buah.'
   - '&7Pukul blok buah yang dihasilkannya untuk memanen.'
-  name: '&cBibit Ceri'
+  name: 'Bibit Ceri'
   type:
   - '&7&oKomponen'
 CHICKEN_BURGER:
-  name: '&rBurger Ayam'
+  name: 'Burger Ayam'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHICKEN_BURRITO:
-  name: '&rBurrito Ayam'
+  name: 'Burrito Ayam'
   stats:
   - '&7&oMemulihkan &b&o9.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHICKEN_CHEESEBURGER:
-  name: '&rBurger Keju Ayam'
+  name: 'Burger Keju Ayam'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHICKEN_CURRY:
-  name: '&rKari Ayam'
+  name: 'Kari Ayam'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHICKEN_POT_PIE:
-  name: '&rPai Ayam'
+  name: 'Pai Ayam'
   stats:
   - '&7&oMemulihkan &b&o8.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHICKEN_SANDWICH:
-  name: '&rRoti Lapis Ayam'
+  name: 'Roti Lapis Ayam'
   stats:
   - '&7&oMemulihkan &b&o5.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHOCOLATE_BAR:
-  name: '&rBatang Cokelat'
+  name: 'Batang Cokelat'
   stats:
   - '&7&oMemulihkan &b&o1.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHOCOLATE_CAKE:
-  name: '&rKue Cokelat'
+  name: 'Kue Cokelat'
   stats:
   - '&7&oMemulihkan &b&o8.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHOCOLATE_CHIP_MUFFIN:
-  name: '&rMuffin Keping Cokelat'
+  name: 'Muffin Keping Cokelat'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHOCOLATE_PEAR_CAKE:
-  name: '&rKue Cokelat Pir'
+  name: 'Kue Cokelat Pir'
   stats:
   - '&7&oMemulihkan &b&o9.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 CHOCOLATE_STRAWBERRY:
-  name: '&cStroberi Cokelat'
+  name: 'Stroberi Cokelat'
   stats:
   - '&7&oMemulihkan &b&o2.5 &7&oLapar'
   type:
@@ -364,51 +363,50 @@ CILANTRO:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&aDaun Ketumbar'
+  name: 'Daun Ketumbar'
   type:
   - '&7&oMakanan'
 CILANTRO_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&aTanaman Daun Ketumbar'
+  name: 'Tanaman Daun Ketumbar'
   type:
   - '&7&oKomponen'
 CLUB_SANDWICH:
-  name: '&rRoti Lapis Klub'
+  name: 'Roti Lapis Klub'
   stats:
   - '&7&oMemulihkan &b&o9.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 COAL_ESSENCE:
   description:
-  - '&7Batu Bara'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Batu Bara)'
   type:
   - '&7&oSihir'
 COAL_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Batu Bara'
+  name: 'Tanaman Batu Bara'
   type:
   - '&7&oSihir'
 COCONUT:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&6Kelapa'
+  name: 'Kelapa'
   type:
   - '&7&oMakanan'
 COCONUT_CHICKEN_CURRY:
-  name: '&rKari Ayam Santan'
+  name: 'Kari Ayam Santan'
   stats:
   - '&7&oMemulihkan &b&o9.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 COCONUT_MILK:
-  name: '&6Santan'
+  name: 'Santan'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
@@ -417,85 +415,84 @@ COCONUT_SAPLING:
   description:
   - '&7Tanam di tanah untuk menumbuhkan pohon buah.'
   - '&7Pukul blok buah yang dihasilkannya untuk memanen.'
-  name: '&6Bibit Kelapa'
+  name: 'Bibit Kelapa'
   type:
   - '&7&oKomponen'
 COPPER_ESSENCE:
   description:
-  - '&7Tembaga'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Tembaga)'
   type:
   - '&7&oSihir'
 COPPER_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Tembaga'
+  name: 'Tanaman Tembaga'
   type:
   - '&7&oSihir'
 CORN:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&6Jagung'
+  name: 'Jagung'
   type:
   - '&7&oMakanan'
 CORNMEAL:
-  name: '&rTepung Jagung'
+  name: 'Tepung Jagung'
   type:
   - '&7&oKomponen'
 CORN_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&6Tanaman Jagung'
+  name: 'Tanaman Jagung'
   type:
   - '&7&oKomponen'
 CORN_ON_THE_COB:
-  name: '&6Jagung Rebus'
+  name: 'Jagung Rebus'
   stats:
   - '&7&oMemulihkan &b&o4.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 COUNTRY_GRAVY:
-  name: '&rKuah Kental Desa'
+  name: 'Kuah Kental Desa'
   type:
   - '&7&oKomponen'
 COWBERRY:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&cCowberi'
+  name: 'Cowberi'
   type:
   - '&7&oMakanan'
 COWBERRY_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&cSemak Cowberi'
+  name: 'Semak Cowberi'
   type:
   - '&7&oKomponen'
 COWBERRY_JELLY_SANDWICH:
-  name: '&cRoti Lapis Jeli Cowberi'
+  name: 'Roti Lapis Jeli Cowberi'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 COWBERRY_JUICE:
-  name: '&cJus Cowberi'
+  name: 'Jus Cowberi'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 COWBERRY_PIE:
-  name: '&cPai Cowberi'
+  name: 'Pai Cowberi'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 COWBERRY_SMOOTHIE:
-  name: '&cSmoothie Cowberi'
+  name: 'Smoothie Cowberi'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
@@ -504,48 +501,48 @@ CRANBERRY:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&cCranberi'
+  name: 'Cranberi'
   type:
   - '&7&oMakanan'
 CRANBERRY_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&cSemak Cranberi'
+  name: 'Semak Cranberi'
   type:
   - '&7&oKomponen'
 CRANBERRY_JELLY_SANDWICH:
-  name: '&cRoti Lapis Jeli Cranberi'
+  name: 'Roti Lapis Jeli Cranberi'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 CRANBERRY_JUICE:
-  name: '&cJus Cranberi'
+  name: 'Jus Cranberi'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 CRANBERRY_PIE:
-  name: '&cPai Cranberi'
+  name: 'Pai Cranberi'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 CRANBERRY_SMOOTHIE:
-  name: '&cSmoothie Cranberi'
+  name: 'Smoothie Cranberi'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 CREAMED_CORN:
-  name: '&rJagung Krim'
+  name: 'Jagung Krim'
   stats:
   - '&7&oMemulihkan &b&o4.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 CREAM_COOKIE:
-  name: '&rKue Kering Krim'
+  name: 'Kue Kering Krim'
   stats:
   - '&7&oMemulihkan &b&o6.0 &7&oLapar'
   type:
@@ -553,7 +550,7 @@ CREAM_COOKIE:
 CROOK:
   description:
   - '&7Cangkul kayu untuk memanen tanaman taman.'
-  name: '&rPengait'
+  name: 'Pengait'
   stats:
   - '&7+ &b25% &7Laju Jatuh Bibit'
   type:
@@ -562,65 +559,63 @@ CURRY_LEAF:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&2Daun Kari'
+  name: 'Daun Kari'
   type:
   - '&7&oMakanan'
 CURRY_LEAF_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&2Tanaman Daun Kari'
+  name: 'Tanaman Daun Kari'
   type:
   - '&7&oKomponen'
 DELUXE_CHEESEBURGER:
-  name: '&rBurger Keju Mewah'
+  name: 'Burger Keju Mewah'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 DIAMOND_ESSENCE:
   description:
-  - '&7Berlian'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Berlian)'
   type:
   - '&7&oSihir'
 DIAMOND_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Berlian'
+  name: 'Tanaman Berlian'
   type:
   - '&7&oSihir'
 DIRT_ESSENCE:
   description:
-  - '&7Tanah'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Tanah)'
   type:
   - '&7&oSihir'
 DIRT_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Tanah'
+  name: 'Tanaman Tanah'
   type:
   - '&7&oSihir'
 DRAGON_FRUIT:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&dBuah Naga'
+  name: 'Buah Naga'
   type:
   - '&7&oMakanan'
 DRAGON_FRUIT_JUICE:
-  name: '&dJus Buah Naga'
+  name: 'Jus Buah Naga'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 DRAGON_FRUIT_PIE:
-  name: '&dPai Buah Naga'
+  name: 'Pai Buah Naga'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
@@ -629,11 +624,11 @@ DRAGON_FRUIT_SAPLING:
   description:
   - '&7Tanam di tanah untuk menumbuhkan pohon buah.'
   - '&7Pukul blok buah yang dihasilkannya untuk memanen.'
-  name: '&dBibit Buah Naga'
+  name: 'Bibit Buah Naga'
   type:
   - '&7&oKomponen'
 EGG_SALAD:
-  name: '&rSalad Telur'
+  name: 'Salad Telur'
   stats:
   - '&7&oMemulihkan &b&o6.0 &7&oLapar'
   type:
@@ -642,82 +637,80 @@ ELDERBERRY:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&cElderberi'
+  name: 'Elderberi'
   type:
   - '&7&oMakanan'
 ELDERBERRY_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&cSemak Elderberi'
+  name: 'Semak Elderberi'
   type:
   - '&7&oKomponen'
 ELDERBERRY_JELLY_SANDWICH:
-  name: '&cRoti Lapis Jeli Elderberi'
+  name: 'Roti Lapis Jeli Elderberi'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 ELDERBERRY_JUICE:
-  name: '&cJus Elderberi'
+  name: 'Jus Elderberi'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 ELDERBERRY_PIE:
-  name: '&cPai Elderberi'
+  name: 'Pai Elderberi'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 ELDERBERRY_SMOOTHIE:
-  name: '&cSmoothie Elderberi'
+  name: 'Smoothie Elderberi'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 EMERALD_ESSENCE:
   description:
-  - '&7Zamrud'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Zamrud)'
   type:
   - '&7&oSihir'
 EMERALD_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Zamrud'
+  name: 'Tanaman Zamrud'
   type:
   - '&7&oSihir'
 ENDER_ESSENCE:
   description:
-  - '&7Ender'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Ender)'
   type:
   - '&7&oSihir'
 ENDER_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Ender'
+  name: 'Tanaman Ender'
   type:
   - '&7&oSihir'
 FISH_SANDWICH:
-  name: '&rRoti Lapis Ikan'
+  name: 'Roti Lapis Ikan'
   stats:
   - '&7&oMemulihkan &b&o5.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 FISH_TACO:
-  name: '&rTaco Ikan'
+  name: 'Taco Ikan'
   stats:
   - '&7&oMemulihkan &b&o9.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 FRIES:
-  name: '&rKentang Goreng'
+  name: 'Kentang Goreng'
   stats:
   - '&7&oMemulihkan &b&o6.0 &7&oLapar'
   type:
@@ -726,11 +719,11 @@ GARLIC:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&rBawang Putih'
+  name: 'Bawang Putih'
   type:
   - '&7&oMakanan'
 GARLIC_BREAD:
-  name: '&rRoti Bawang Putih'
+  name: 'Roti Bawang Putih'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
@@ -739,83 +732,81 @@ GARLIC_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&rTanaman Bawang Putih'
+  name: 'Tanaman Bawang Putih'
   type:
   - '&7&oKomponen'
 GARLIC_CHEESE_BREAD:
-  name: '&rRoti Keju Bawang Putih'
+  name: 'Roti Keju Bawang Putih'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 GLOWSTONE_ESSENCE:
   description:
-  - '&7Batu Cahaya'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Batu Cahaya)'
   type:
   - '&7&oSihir'
 GLOWSTONE_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Batu Cahaya'
+  name: 'Tanaman Batu Cahaya'
   type:
   - '&7&oSihir'
 GOLD_ESSENCE:
   description:
-  - '&7Emas'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Emas)'
   type:
   - '&7&oSihir'
 GOLD_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Emas'
+  name: 'Tanaman Emas'
   type:
   - '&7&oSihir'
 GRAPE:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&cAnggur'
+  name: 'Anggur'
   type:
   - '&7&oMakanan'
 GRAPE_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&cSemak Anggur'
+  name: 'Semak Anggur'
   type:
   - '&7&oKomponen'
 GRAPE_JELLY_SANDWICH:
-  name: '&cRoti Lapis Jeli Anggur'
+  name: 'Roti Lapis Jeli Anggur'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 GRAPE_JUICE:
-  name: '&cJus Anggur'
+  name: 'Jus Anggur'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 GRAPE_PIE:
-  name: '&cPai Anggur'
+  name: 'Pai Anggur'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 GRAPE_SALAD:
-  name: '&cSalad Anggur'
+  name: 'Salad Anggur'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 GRAPE_SMOOTHIE:
-  name: '&cSmoothie Anggur'
+  name: 'Smoothie Anggur'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
@@ -823,61 +814,60 @@ GRAPE_SMOOTHIE:
 GRASS_SEEDS:
   description:
   - '&7Sumber rumput tinggi yang terbarukan - potong untuk bibit dan benih semak.'
-  name: '&rBenih Rumput'
+  name: 'Benih Rumput'
   type:
   - '&7&oGadget'
   usage:
   - '&7&oDapat ditanam di tanah'
 GRILLED_SANDWICH:
-  name: '&rRoti Lapis Panggang'
+  name: 'Roti Lapis Panggang'
   stats:
   - '&7&oMemulihkan &b&o5.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 HAMBURGER:
-  name: '&rHamburger'
+  name: 'Hamburger'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 HOT_CHOCOLATE:
-  name: '&6Cokelat Panas'
+  name: 'Cokelat Panas'
   stats:
   - '&7&oMemulihkan &b&o4.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 HOT_DOG:
-  name: '&rRoti Sosis'
+  name: 'Roti Sosis'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 ICE_CREAM:
-  name: '&rEs Krim'
+  name: 'Es Krim'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 ICE_CUBE:
-  name: '&bKubus Es'
+  name: 'Kubus Es'
   type:
   - '&7&oKomponen'
 IRON_ESSENCE:
   description:
-  - '&7Besi'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Besi)'
   type:
   - '&7&oSihir'
 IRON_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Besi'
+  name: 'Tanaman Besi'
   type:
   - '&7&oSihir'
 JAMMY_DODGER:
-  name: '&cBiskuit Selai'
+  name: 'Biskuit Selai'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
@@ -885,59 +875,57 @@ JAMMY_DODGER:
 KITCHEN:
   description:
   - '&a&oKamu bisa membuat berbagai makanan lezat di sini!'
-  name: '&eDapur'
+  name: 'Dapur'
   type:
   - '&7&oMultiblock'
   usage:
   - '&a&oHasilnya muncul di slot keluaran Tungku'
 LAMINGTON:
-  name: '&rLamington'
+  name: 'Lamington'
   stats:
   - '&7&oMemulihkan &b&o9.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 LAPIS_ESSENCE:
   description:
-  - '&7Lapis'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Lapis)'
   type:
   - '&7&oSihir'
 LAPIS_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Lapis'
+  name: 'Tanaman Lapis'
   type:
   - '&7&oSihir'
 LASAGNA:
-  name: '&rLasagna'
+  name: 'Lasagna'
   stats:
   - '&7&oMemulihkan &b&o8.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 LEAD_ESSENCE:
   description:
-  - '&7Timbal'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Timbal)'
   type:
   - '&7&oSihir'
 LEAD_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Timbal'
+  name: 'Tanaman Timbal'
   type:
   - '&7&oSihir'
 LEAFY_CHICKEN_SANDWICH:
-  name: '&rRoti Lapis Ayam Sayur'
+  name: 'Roti Lapis Ayam Sayur'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 LEAFY_FISH_SANDWICH:
-  name: '&rRoti Lapis Ikan Sayur'
+  name: 'Roti Lapis Ikan Sayur'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
@@ -946,29 +934,29 @@ LEMON:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&eLemon'
+  name: 'Lemon'
   type:
   - '&7&oMakanan'
 LEMONADE:
-  name: '&eLimun'
+  name: 'Limun'
   stats:
   - '&7&oMemulihkan &b&o4.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 LEMON_ICED_TEA:
-  name: '&eEs Teh Lemon'
+  name: 'Es Teh Lemon'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 LEMON_JUICE:
-  name: '&eJus Lemon'
+  name: 'Jus Lemon'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 LEMON_PIE:
-  name: '&ePai Lemon'
+  name: 'Pai Lemon'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
@@ -977,38 +965,38 @@ LEMON_SAPLING:
   description:
   - '&7Tanam di tanah untuk menumbuhkan pohon buah.'
   - '&7Pukul blok buah yang dihasilkannya untuk memanen.'
-  name: '&eBibit Lemon'
+  name: 'Bibit Lemon'
   type:
   - '&7&oKomponen'
 LETTUCE:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&2Selada'
+  name: 'Selada'
   type:
   - '&7&oMakanan'
 LETTUCE_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&2Tanaman Selada'
+  name: 'Tanaman Selada'
   type:
   - '&7&oKomponen'
 LIME:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&aJeruk Nipis'
+  name: 'Jeruk Nipis'
   type:
   - '&7&oMakanan'
 LIME_JUICE:
-  name: '&aJus Jeruk Nipis'
+  name: 'Jus Jeruk Nipis'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 LIME_PIE:
-  name: '&aPai Jeruk Nipis'
+  name: 'Pai Jeruk Nipis'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
@@ -1017,70 +1005,69 @@ LIME_SAPLING:
   description:
   - '&7Tanam di tanah untuk menumbuhkan pohon buah.'
   - '&7Pukul blok buah yang dihasilkannya untuk memanen.'
-  name: '&aBibit Jeruk Nipis'
+  name: 'Bibit Jeruk Nipis'
   type:
   - '&7&oKomponen'
 LIME_SMOOTHIE:
-  name: '&aSmoothie Jeruk Nipis'
+  name: 'Smoothie Jeruk Nipis'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 MAYO:
-  name: '&rMayones'
+  name: 'Mayones'
   type:
   - '&7&oKomponen'
 MOLASSES:
-  name: '&8Tetes Tebu'
+  name: 'Tetes Tebu'
   type:
   - '&7&oKomponen'
 MUSTARD:
-  name: '&eMustar'
+  name: 'Mustar'
   type:
   - '&7&oKomponen'
 MUSTARD_SEED:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&eBiji Mustar'
+  name: 'Biji Mustar'
   type:
   - '&7&oMakanan'
 MUSTARD_SEED_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&eTanaman Biji Mustar'
+  name: 'Tanaman Biji Mustar'
   type:
   - '&7&oKomponen'
 NETHERITE_ESSENCE:
   description:
-  - '&7Netherite'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Netherite)'
   type:
   - '&7&oSihir'
 NETHERITE_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Netherite'
+  name: 'Tanaman Netherite'
   type:
   - '&7&oSihir'
 OAK_APPLE:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&cApel Ek'
+  name: 'Apel Ek'
   type:
   - '&7&oMakanan'
 OAK_APPLE_JUICE:
-  name: '&cJus Apel Ek'
+  name: 'Jus Apel Ek'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 OAK_APPLE_PIE:
-  name: '&cPai Apel Ek'
+  name: 'Pai Apel Ek'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
@@ -1089,52 +1076,51 @@ OAK_APPLE_SAPLING:
   description:
   - '&7Tanam di tanah untuk menumbuhkan pohon buah.'
   - '&7Pukul blok buah yang dihasilkannya untuk memanen.'
-  name: '&cBibit Apel Ek'
+  name: 'Bibit Apel Ek'
   type:
   - '&7&oKomponen'
 OBSIDIAN_ESSENCE:
   description:
-  - '&7Obsidian'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Obsidian)'
   type:
   - '&7&oSihir'
 OBSIDIAN_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Obsidian'
+  name: 'Tanaman Obsidian'
   type:
   - '&7&oSihir'
 ONION:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&cBawang Bombai'
+  name: 'Bawang Bombai'
   type:
   - '&7&oMakanan'
 ONION_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&cTanaman Bawang Bombai'
+  name: 'Tanaman Bawang Bombai'
   type:
   - '&7&oKomponen'
 ORANGE:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&6Jeruk'
+  name: 'Jeruk'
   type:
   - '&7&oMakanan'
 ORANGE_JUICE:
-  name: '&6Jus Jeruk'
+  name: 'Jus Jeruk'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 ORANGE_PIE:
-  name: '&6Pai Jeruk'
+  name: 'Pai Jeruk'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
@@ -1143,17 +1129,17 @@ ORANGE_SAPLING:
   description:
   - '&7Tanam di tanah untuk menumbuhkan pohon buah.'
   - '&7Pukul blok buah yang dihasilkannya untuk memanen.'
-  name: '&6Bibit Jeruk'
+  name: 'Bibit Jeruk'
   type:
   - '&7&oKomponen'
 PANCAKES:
-  name: '&rPanekuk'
+  name: 'Panekuk'
   stats:
   - '&7&oMemulihkan &b&o6.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 PAVLOVA:
-  name: '&rPavlova'
+  name: 'Pavlova'
   stats:
   - '&7&oMemulihkan &b&o9.0 &7&oLapar'
   type:
@@ -1162,23 +1148,23 @@ PEACH:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&5Persik'
+  name: 'Persik'
   type:
   - '&7&oMakanan'
 PEACH_ICED_TEA:
-  name: '&dEs Teh Persik'
+  name: 'Es Teh Persik'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 PEACH_JUICE:
-  name: '&5Jus Persik'
+  name: 'Jus Persik'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 PEACH_PIE:
-  name: '&5Pai Persik'
+  name: 'Pai Persik'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
@@ -1187,24 +1173,24 @@ PEACH_SAPLING:
   description:
   - '&7Tanam di tanah untuk menumbuhkan pohon buah.'
   - '&7Pukul blok buah yang dihasilkannya untuk memanen.'
-  name: '&5Bibit Persik'
+  name: 'Bibit Persik'
   type:
   - '&7&oKomponen'
 PEAR:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&aPir'
+  name: 'Pir'
   type:
   - '&7&oMakanan'
 PEAR_JUICE:
-  name: '&aJus Pir'
+  name: 'Jus Pir'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 PEAR_PIE:
-  name: '&aPai Pir'
+  name: 'Pai Pir'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
@@ -1213,11 +1199,11 @@ PEAR_SAPLING:
   description:
   - '&7Tanam di tanah untuk menumbuhkan pohon buah.'
   - '&7Pukul blok buah yang dihasilkannya untuk memanen.'
-  name: '&aBibit Pir'
+  name: 'Bibit Pir'
   type:
   - '&7&oKomponen'
 PINACOLADA:
-  name: '&6Pina Colada'
+  name: 'Pina Colada'
   stats:
   - '&7&oMemulihkan &b&o7.0 &7&oLapar'
   type:
@@ -1226,24 +1212,24 @@ PINEAPPLE:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&6Nanas'
+  name: 'Nanas'
   type:
   - '&7&oMakanan'
 PINEAPPLE_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&6Tanaman Nanas'
+  name: 'Tanaman Nanas'
   type:
   - '&7&oKomponen'
 PINEAPPLE_JUICE:
-  name: '&6Jus Nanas'
+  name: 'Jus Nanas'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 PINEAPPLE_SMOOTHIE:
-  name: '&6Smoothie Nanas'
+  name: 'Smoothie Nanas'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
@@ -1252,17 +1238,17 @@ PLUM:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&5Prem'
+  name: 'Prem'
   type:
   - '&7&oMakanan'
 PLUM_JUICE:
-  name: '&5Jus Prem'
+  name: 'Jus Prem'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 PLUM_PIE:
-  name: '&5Pai Prem'
+  name: 'Pai Prem'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
@@ -1271,24 +1257,24 @@ PLUM_SAPLING:
   description:
   - '&7Tanam di tanah untuk menumbuhkan pohon buah.'
   - '&7Pukul blok buah yang dihasilkannya untuk memanen.'
-  name: '&5Bibit Prem'
+  name: 'Bibit Prem'
   type:
   - '&7&oKomponen'
 POMEGRANATE:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&4Delima'
+  name: 'Delima'
   type:
   - '&7&oMakanan'
 POMEGRANATE_JUICE:
-  name: '&4Jus Delima'
+  name: 'Jus Delima'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 POMEGRANATE_PIE:
-  name: '&4Pai Delima'
+  name: 'Pai Delima'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
@@ -1297,253 +1283,249 @@ POMEGRANATE_SAPLING:
   description:
   - '&7Tanam di tanah untuk menumbuhkan pohon buah.'
   - '&7Pukul blok buah yang dihasilkannya untuk memanen.'
-  name: '&4Bibit Delima'
+  name: 'Bibit Delima'
   type:
   - '&7&oKomponen'
 POPCORN:
-  name: '&rBerondong Jagung'
+  name: 'Berondong Jagung'
   stats:
   - '&7&oMemulihkan &b&o4.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 POTATO_SALAD:
-  name: '&rSalad Kentang'
+  name: 'Salad Kentang'
   stats:
   - '&7&oMemulihkan &b&o6.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 PUMPKIN_BREAD:
-  name: '&rRoti Labu'
+  name: 'Roti Labu'
   stats:
   - '&7&oMemulihkan &b&o4.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 PUMPKIN_CHEESECAKE:
-  name: '&6Kue Keju Labu'
+  name: 'Kue Keju Labu'
   stats:
   - '&7&oMemulihkan &b&o8.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 PUMPKIN_MUFFIN:
-  name: '&rMuffin Labu'
+  name: 'Muffin Labu'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 QUARTZ_ESSENCE:
   description:
-  - '&7Kuarsa'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Kuarsa)'
   type:
   - '&7&oSihir'
 QUARTZ_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Kuarsa'
+  name: 'Tanaman Kuarsa'
   type:
   - '&7&oSihir'
 RASPBERRY:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&dRaspberi'
+  name: 'Raspberi'
   type:
   - '&7&oMakanan'
 RASPBERRY_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&dSemak Raspberi'
+  name: 'Semak Raspberi'
   type:
   - '&7&oKomponen'
 RASPBERRY_ICED_TEA:
-  name: '&dEs Teh Raspberi'
+  name: 'Es Teh Raspberi'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 RASPBERRY_JELLY_SANDWICH:
-  name: '&dRoti Lapis Jeli Raspberi'
+  name: 'Roti Lapis Jeli Raspberi'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 RASPBERRY_JUICE:
-  name: '&dJus Raspberi'
+  name: 'Jus Raspberi'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 RASPBERRY_PIE:
-  name: '&dPai Raspberi'
+  name: 'Pai Raspberi'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 RASPBERRY_SMOOTHIE:
-  name: '&dSmoothie Raspberi'
+  name: 'Smoothie Raspberi'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 REDSTONE_ESSENCE:
   description:
-  - '&7Redstone'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Redstone)'
   type:
   - '&7&oSihir'
 REDSTONE_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Redstone'
+  name: 'Tanaman Redstone'
   type:
   - '&7&oSihir'
 RED_BELL_PEPPER:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&cPaprika Merah'
+  name: 'Paprika Merah'
   type:
   - '&7&oMakanan'
 RED_BELL_PEPPER_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&cTanaman Paprika Merah'
+  name: 'Tanaman Paprika Merah'
   type:
   - '&7&oKomponen'
 SALTY_POPCORN:
-  name: '&rBerondong Jagung &7(Asin)'
+  name: 'Berondong Jagung (Asin)'
   stats:
   - '&7&oMemulihkan &b&o6.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 SANDWICH:
-  name: '&rRoti Lapis'
+  name: 'Roti Lapis'
   stats:
   - '&7&oMemulihkan &b&o9.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 SHEPARDS_PIE:
-  name: '&rPai Gembala'
+  name: 'Pai Gembala'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 SILVER_ESSENCE:
   description:
-  - '&7Perak'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Perak)'
   type:
   - '&7&oSihir'
 SILVER_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Perak'
+  name: 'Tanaman Perak'
   type:
   - '&7&oSihir'
 SLIME_ESSENCE:
   description:
-  - '&7Lendir'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Lendir)'
   type:
   - '&7&oSihir'
 SLIME_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Lendir'
+  name: 'Tanaman Lendir'
   type:
   - '&7&oSihir'
 STRAWBERRY:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&4Stroberi'
+  name: 'Stroberi'
   type:
   - '&7&oMakanan'
 STRAWBERRY_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&4Semak Stroberi'
+  name: 'Semak Stroberi'
   type:
   - '&7&oKomponen'
 STRAWBERRY_ICED_TEA:
-  name: '&4Es Teh Stroberi'
+  name: 'Es Teh Stroberi'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 STRAWBERRY_JELLY_SANDWICH:
-  name: '&4Roti Lapis Jeli Stroberi'
+  name: 'Roti Lapis Jeli Stroberi'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 STRAWBERRY_JUICE:
-  name: '&4Jus Stroberi'
+  name: 'Jus Stroberi'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 STRAWBERRY_PIE:
-  name: '&4Pai Stroberi'
+  name: 'Pai Stroberi'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 STRAWBERRY_SALAD:
-  name: '&cSalad Stroberi'
+  name: 'Salad Stroberi'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 STRAWBERRY_SMOOTHIE:
-  name: '&4Smoothie Stroberi'
+  name: 'Smoothie Stroberi'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 STREET_TACO:
-  name: '&rTaco Jalanan'
+  name: 'Taco Jalanan'
   stats:
   - '&7&oMemulihkan &b&o9.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 STUFFED_RED_BELL_PEPPER:
-  name: '&cPaprika Merah Isi'
+  name: 'Paprika Merah Isi'
   stats:
   - '&7&oMemulihkan &b&o7.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 SWEETENED_PEAR_CHEESECAKE:
-  name: '&6Kue Keju Pir Manis'
+  name: 'Kue Keju Pir Manis'
   stats:
   - '&7&oMemulihkan &b&o9.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 SWEETENED_TEA:
-  name: '&aTeh Manis'
+  name: 'Teh Manis'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 SWEET_BERRY_PANCAKES:
-  name: '&rPanekuk Beri Manis'
+  name: 'Panekuk Beri Manis'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 SWEET_POPCORN:
-  name: '&rBerondong Jagung &7(Manis)'
+  name: 'Berondong Jagung (Manis)'
   stats:
   - '&7&oMemulihkan &b&o6.0 &7&oLapar'
   type:
@@ -1552,24 +1534,24 @@ SWEET_POTATO:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&6Ubi Jalar'
+  name: 'Ubi Jalar'
   type:
   - '&7&oMakanan'
 SWEET_POTATO_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&6Tanaman Ubi Jalar'
+  name: 'Tanaman Ubi Jalar'
   type:
   - '&7&oKomponen'
 SWEET_POTATO_PIE:
-  name: '&rPai Ubi Jalar'
+  name: 'Pai Ubi Jalar'
   stats:
   - '&7&oMemulihkan &b&o6.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 TACO:
-  name: '&rTaco'
+  name: 'Taco'
   stats:
   - '&7&oMemulihkan &b&o9.0 &7&oLapar'
   type:
@@ -1578,56 +1560,55 @@ TEA_LEAF:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&aDaun Teh'
+  name: 'Daun Teh'
   type:
   - '&7&oMakanan'
 TEA_LEAF_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&aTanaman Daun Teh'
+  name: 'Tanaman Daun Teh'
   type:
   - '&7&oKomponen'
 THAI_TEA:
-  name: '&6Teh Thailand'
+  name: 'Teh Thailand'
   stats:
   - '&7&oMemulihkan &b&o7.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 TIN_ESSENCE:
   description:
-  - '&7Timah'
   - '&7Buat menjadi Tanaman yang cocok untuk menumbuhkan sumber daya.'
-  name: '&rEsensi Ajaib'
+  name: 'Esensi Ajaib (Timah)'
   type:
   - '&7&oSihir'
 TIN_PLANT:
   description:
   - '&7Tanaman panen ajaib. Tanam di tanah dan biarkan tumbuh, lalu panen sumber dayanya.'
   - '&7Tingkat lebih tinggi memerlukan Tanaman tingkat sebelumnya dalam resep.'
-  name: '&rTanaman Timah'
+  name: 'Tanaman Timah'
   type:
   - '&7&oSihir'
 TIRAMISU:
-  name: '&rTiramisu'
+  name: 'Tiramisu'
   stats:
   - '&7&oMemulihkan &b&o8.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 TIRAMISU_WITH_BLACKBERRIES:
-  name: '&rTiramisu dengan Blackberi'
+  name: 'Tiramisu dengan Blackberi'
   stats:
   - '&7&oMemulihkan &b&o9.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 TIRAMISU_WITH_RASPBERRIES:
-  name: '&rTiramisu dengan Raspberi'
+  name: 'Tiramisu dengan Raspberi'
   stats:
   - '&7&oMemulihkan &b&o9.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 TIRAMISU_WITH_STRAWBERRIES:
-  name: '&rTiramisu dengan Stroberi'
+  name: 'Tiramisu dengan Stroberi'
   stats:
   - '&7&oMemulihkan &b&o9.0 &7&oLapar'
   type:
@@ -1636,45 +1617,45 @@ TOMATO:
   description:
   - '&7Panen Taman Eksotis yang segar.'
   - '&7Makan mentah, jadikan jus, atau masak menjadi hidangan.'
-  name: '&4Tomat'
+  name: 'Tomat'
   type:
   - '&7&oMakanan'
 TOMATO_BUSH:
   description:
   - '&7Tanam di tanah dan perlahan menjadi matang.'
   - '&7Klik kanan saat matang untuk panen tanpa menghancurkannya.'
-  name: '&4Tanaman Tomat'
+  name: 'Tanaman Tomat'
   type:
   - '&7&oKomponen'
 TOMATO_JUICE:
-  name: '&4Jus Tomat'
+  name: 'Jus Tomat'
   stats:
   - '&7&oMemulihkan &b&o3.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 TOMATO_SOUP:
-  name: '&4Sup Tomat'
+  name: 'Sup Tomat'
   stats:
   - '&7&oMemulihkan &b&o5.5 &7&oLapar'
   type:
   - '&7&oMakanan'
 VEGETABLE_OIL:
-  name: '&rMinyak Sayur'
+  name: 'Minyak Sayur'
   type:
   - '&7&oKomponen'
 WAFFLES:
-  name: '&rWafel'
+  name: 'Wafel'
   stats:
   - '&7&oMemulihkan &b&o6.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 WINE:
-  name: '&cAnggur Merah'
+  name: 'Anggur Merah'
   stats:
   - '&7&oMemulihkan &b&o5.0 &7&oLapar'
   type:
   - '&7&oMakanan'
 YEAST:
-  name: '&rRagi'
+  name: 'Ragi'
   type:
   - '&7&oKomponen'

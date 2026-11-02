@@ -1,43 +1,42 @@
 ALUMINUM_ESSENCE:
   description:
-  - '&7Alumīnijs'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Alumīnijs)'
   type:
   - '&7&oMaģisks'
 ALUMINUM_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rAlumīnija augs'
+  name: 'Alumīnija augs'
   type:
   - '&7&oMaģisks'
 APPLE_PEAR_CAKE:
-  name: '&cĀbolu bumbieru kūka'
+  name: 'Ābolu bumbieru kūka'
   stats:
   - '&7&oAtjauno &b&o9.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BACON:
-  name: '&rBekons'
+  name: 'Bekons'
   stats:
   - '&7&oAtjauno &b&o1.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BACON_BURGER:
-  name: '&rBekona burgers'
+  name: 'Bekona burgers'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BACON_CHEESEBURGER:
-  name: '&rBekona siera burgers'
+  name: 'Bekona siera burgers'
   stats:
   - '&7&oAtjauno &b&o8.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BACON_SANDWICH:
-  name: '&rBekona sviestmaize'
+  name: 'Bekona sviestmaize'
   stats:
   - '&7&oAtjauno &b&o9.5 &7&obada punktu'
   type:
@@ -45,13 +44,13 @@ BACON_SANDWICH:
 BACON_WRAPPED_CHEESE_FILLED_HOT_DOG:
   description:
   - '&7&o"Kad es gatavoju" - @Eyamaz'
-  name: '&rBekonā tīts hotdogs ar siera pildījumu'
+  name: 'Bekonā tīts hotdogs ar siera pildījumu'
   stats:
   - '&7&oAtjauno &b&o8.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BAGEL:
-  name: '&rBeigelis'
+  name: 'Beigelis'
   stats:
   - '&7&oAtjauno &b&o2.0 &7&obada punktu'
   type:
@@ -59,7 +58,7 @@ BAGEL:
 BBQ_BACON_WRAPPED_HOT_DOG:
   description:
   - '&7&o"gribi parunāt par hotdogiem?" - @Pahimar'
-  name: '&rGrila mērces bekonā tīts hotdogs'
+  name: 'Grila mērces bekonā tīts hotdogs'
   stats:
   - '&7&oAtjauno &b&o8.5 &7&obada punktu'
   type:
@@ -67,23 +66,23 @@ BBQ_BACON_WRAPPED_HOT_DOG:
 BBQ_DOUBLE_BACON_WRAPPED_HOT_DOG_IN_A_TORTILLA_WITH_CHEESE:
   description:
   - '&7&o"Kad es gatavoju" - @Eyamaz'
-  name: '&rDubultā bekonā tīts hotdogs ar grila mērci tortiljā ar sieru'
+  name: 'Dubultā bekonā tīts hotdogs ar grila mērci tortiljā ar sieru'
   stats:
   - '&7&oAtjauno &b&o10.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BBQ_SAUCE:
-  name: '&cGrila mērce'
+  name: 'Grila mērce'
   type:
   - '&7&oSastāvdaļa'
 BISCUIT:
-  name: '&6Cepums'
+  name: 'Cepums'
   stats:
   - '&7&oAtjauno &b&o2.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BISCUITS_GRAVY:
-  name: '&rCepumi ar lauku mērci'
+  name: 'Cepumi ar lauku mērci'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
@@ -92,42 +91,42 @@ BLACKBERRY:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&8Kazene'
+  name: 'Kazene'
   type:
   - '&7&oĒdiens'
 BLACKBERRY_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&8Kazeņu krūms'
+  name: 'Kazeņu krūms'
   type:
   - '&7&oSastāvdaļa'
 BLACKBERRY_COBBLER:
-  name: '&8Kazeņu drupatu kūka'
+  name: 'Kazeņu drupatu kūka'
   stats:
   - '&7&oAtjauno &b&o6.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BLACKBERRY_JELLY_SANDWICH:
-  name: '&8Kazeņu ievārījuma sviestmaize'
+  name: 'Kazeņu ievārījuma sviestmaize'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BLACKBERRY_JUICE:
-  name: '&8Kazeņu sula'
+  name: 'Kazeņu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BLACKBERRY_PIE:
-  name: '&8Kazeņu pīrāgs'
+  name: 'Kazeņu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BLACKBERRY_SMOOTHIE:
-  name: '&8Kazeņu smūtijs'
+  name: 'Kazeņu smūtijs'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
@@ -136,18 +135,18 @@ BLACK_PEPPER:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&8Melnie pipari'
+  name: 'Melnie pipari'
   type:
   - '&7&oĒdiens'
 BLACK_PEPPER_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&8Melno piparu augs'
+  name: 'Melno piparu augs'
   type:
   - '&7&oSastāvdaļa'
 BLT:
-  name: '&rBekona, salātu un tomātu sviestmaize'
+  name: 'Bekona, salātu un tomātu sviestmaize'
   stats:
   - '&7&oAtjauno &b&o9.0 &7&obada punktu'
   type:
@@ -156,70 +155,70 @@ BLUEBERRY:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&9Mellene'
+  name: 'Mellene'
   type:
   - '&7&oĒdiens'
 BLUEBERRY_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&9Melleņu krūms'
+  name: 'Melleņu krūms'
   type:
   - '&7&oSastāvdaļa'
 BLUEBERRY_CHEESECAKE:
-  name: '&9Melleņu siera kūka'
+  name: 'Melleņu siera kūka'
   stats:
   - '&7&oAtjauno &b&o8.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BLUEBERRY_JELLY_SANDWICH:
-  name: '&9Melleņu ievārījuma sviestmaize'
+  name: 'Melleņu ievārījuma sviestmaize'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BLUEBERRY_JUICE:
-  name: '&9Melleņu sula'
+  name: 'Melleņu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BLUEBERRY_MUFFIN:
-  name: '&rMelleņu mafins'
+  name: 'Melleņu mafins'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BLUEBERRY_PANCAKES:
-  name: '&rMelleņu pankūkas'
+  name: 'Melleņu pankūkas'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BLUEBERRY_PIE:
-  name: '&9Melleņu pīrāgs'
+  name: 'Melleņu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BLUEBERRY_SMOOTHIE:
-  name: '&9Melleņu smūtijs'
+  name: 'Melleņu smūtijs'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BOSTON_CREAM_PIE:
-  name: '&rBostonas krēma kūka'
+  name: 'Bostonas krēma kūka'
   stats:
   - '&7&oAtjauno &b&o4.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 BROWN_SUGAR:
-  name: '&rBrūnais cukurs'
+  name: 'Brūnais cukurs'
   type:
   - '&7&oSastāvdaļa'
 BURRITO:
-  name: '&rBurito'
+  name: 'Burito'
   stats:
   - '&7&oAtjauno &b&o9.0 &7&obada punktu'
   type:
@@ -228,30 +227,30 @@ CABBAGE:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&2Kāposts'
+  name: 'Kāposts'
   type:
   - '&7&oĒdiens'
 CABBAGE_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&2Kāpostu augs'
+  name: 'Kāpostu augs'
   type:
   - '&7&oSastāvdaļa'
 CARROT_CAKE:
-  name: '&rBurkānu kūka'
+  name: 'Burkānu kūka'
   stats:
   - '&7&oAtjauno &b&o6.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHEESEBURGER:
-  name: '&rSiera burgers'
+  name: 'Siera burgers'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHEESECAKE:
-  name: '&rSiera kūka'
+  name: 'Siera kūka'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
@@ -260,29 +259,29 @@ CHERRY:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&cĶirsis'
+  name: 'Ķirsis'
   type:
   - '&7&oĒdiens'
 CHERRY_CHEESECAKE:
-  name: '&cĶiršu siera kūka'
+  name: 'Ķiršu siera kūka'
   stats:
   - '&7&oAtjauno &b&o8.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHERRY_ICED_TEA:
-  name: '&cĶiršu ledus tēja'
+  name: 'Ķiršu ledus tēja'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHERRY_JUICE:
-  name: '&cĶiršu sula'
+  name: 'Ķiršu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHERRY_PIE:
-  name: '&cĶiršu pīrāgs'
+  name: 'Ķiršu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
@@ -291,71 +290,71 @@ CHERRY_SAPLING:
   description:
   - '&7Iestādi uz zemes, lai izaudzētu augļu koku.'
   - '&7Sit pa augļu blokiem, ko tas nes, lai novāktu.'
-  name: '&cĶirša stāds'
+  name: 'Ķirša stāds'
   type:
   - '&7&oSastāvdaļa'
 CHICKEN_BURGER:
-  name: '&rVistas burgers'
+  name: 'Vistas burgers'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHICKEN_BURRITO:
-  name: '&rVistas burito'
+  name: 'Vistas burito'
   stats:
   - '&7&oAtjauno &b&o9.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHICKEN_CHEESEBURGER:
-  name: '&rVistas siera burgers'
+  name: 'Vistas siera burgers'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHICKEN_CURRY:
-  name: '&rVistas karijs'
+  name: 'Vistas karijs'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHICKEN_POT_PIE:
-  name: '&rVistas pīrāgs'
+  name: 'Vistas pīrāgs'
   stats:
   - '&7&oAtjauno &b&o8.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHICKEN_SANDWICH:
-  name: '&rVistas sviestmaize'
+  name: 'Vistas sviestmaize'
   stats:
   - '&7&oAtjauno &b&o5.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHOCOLATE_BAR:
-  name: '&rŠokolādes tāfelīte'
+  name: 'Šokolādes tāfelīte'
   stats:
   - '&7&oAtjauno &b&o1.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHOCOLATE_CAKE:
-  name: '&rŠokolādes kūka'
+  name: 'Šokolādes kūka'
   stats:
   - '&7&oAtjauno &b&o8.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHOCOLATE_CHIP_MUFFIN:
-  name: '&rŠokolādes gabaliņu mafins'
+  name: 'Šokolādes gabaliņu mafins'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHOCOLATE_PEAR_CAKE:
-  name: '&rŠokolādes bumbieru kūka'
+  name: 'Šokolādes bumbieru kūka'
   stats:
   - '&7&oAtjauno &b&o9.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CHOCOLATE_STRAWBERRY:
-  name: '&cŠokolādes zemene'
+  name: 'Šokolādes zemene'
   stats:
   - '&7&oAtjauno &b&o2.5 &7&obada punktu'
   type:
@@ -364,51 +363,50 @@ CILANTRO:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&aKoriandrs'
+  name: 'Koriandrs'
   type:
   - '&7&oĒdiens'
 CILANTRO_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&aKoriandra augs'
+  name: 'Koriandra augs'
   type:
   - '&7&oSastāvdaļa'
 CLUB_SANDWICH:
-  name: '&rKluba sviestmaize'
+  name: 'Kluba sviestmaize'
   stats:
   - '&7&oAtjauno &b&o9.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 COAL_ESSENCE:
   description:
-  - '&7Ogles'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Ogles)'
   type:
   - '&7&oMaģisks'
 COAL_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rOgļu augs'
+  name: 'Ogļu augs'
   type:
   - '&7&oMaģisks'
 COCONUT:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&6Kokosrieksts'
+  name: 'Kokosrieksts'
   type:
   - '&7&oĒdiens'
 COCONUT_CHICKEN_CURRY:
-  name: '&rKokosriekstu vistas karijs'
+  name: 'Kokosriekstu vistas karijs'
   stats:
   - '&7&oAtjauno &b&o9.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 COCONUT_MILK:
-  name: '&6Kokosriekstu piens'
+  name: 'Kokosriekstu piens'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
@@ -417,85 +415,84 @@ COCONUT_SAPLING:
   description:
   - '&7Iestādi uz zemes, lai izaudzētu augļu koku.'
   - '&7Sit pa augļu blokiem, ko tas nes, lai novāktu.'
-  name: '&6Kokosrieksta stāds'
+  name: 'Kokosrieksta stāds'
   type:
   - '&7&oSastāvdaļa'
 COPPER_ESSENCE:
   description:
-  - '&7Varš'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Varš)'
   type:
   - '&7&oMaģisks'
 COPPER_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rVara augs'
+  name: 'Vara augs'
   type:
   - '&7&oMaģisks'
 CORN:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&6Kukurūza'
+  name: 'Kukurūza'
   type:
   - '&7&oĒdiens'
 CORNMEAL:
-  name: '&rKukurūzas milti'
+  name: 'Kukurūzas milti'
   type:
   - '&7&oSastāvdaļa'
 CORN_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&6Kukurūzas augs'
+  name: 'Kukurūzas augs'
   type:
   - '&7&oSastāvdaļa'
 CORN_ON_THE_COB:
-  name: '&6Kukurūzas vālīte'
+  name: 'Kukurūzas vālīte'
   stats:
   - '&7&oAtjauno &b&o4.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 COUNTRY_GRAVY:
-  name: '&rLauku mērce'
+  name: 'Lauku mērce'
   type:
   - '&7&oSastāvdaļa'
 COWBERRY:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&cBrūklene'
+  name: 'Brūklene'
   type:
   - '&7&oĒdiens'
 COWBERRY_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&cBrūkleņu krūms'
+  name: 'Brūkleņu krūms'
   type:
   - '&7&oSastāvdaļa'
 COWBERRY_JELLY_SANDWICH:
-  name: '&cBrūkleņu ievārījuma sviestmaize'
+  name: 'Brūkleņu ievārījuma sviestmaize'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 COWBERRY_JUICE:
-  name: '&cBrūkleņu sula'
+  name: 'Brūkleņu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 COWBERRY_PIE:
-  name: '&cBrūkleņu pīrāgs'
+  name: 'Brūkleņu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 COWBERRY_SMOOTHIE:
-  name: '&cBrūkleņu smūtijs'
+  name: 'Brūkleņu smūtijs'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
@@ -504,48 +501,48 @@ CRANBERRY:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&cDzērvene'
+  name: 'Dzērvene'
   type:
   - '&7&oĒdiens'
 CRANBERRY_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&cDzērveņu krūms'
+  name: 'Dzērveņu krūms'
   type:
   - '&7&oSastāvdaļa'
 CRANBERRY_JELLY_SANDWICH:
-  name: '&cDzērveņu ievārījuma sviestmaize'
+  name: 'Dzērveņu ievārījuma sviestmaize'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CRANBERRY_JUICE:
-  name: '&cDzērveņu sula'
+  name: 'Dzērveņu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CRANBERRY_PIE:
-  name: '&cDzērveņu pīrāgs'
+  name: 'Dzērveņu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CRANBERRY_SMOOTHIE:
-  name: '&cDzērveņu smūtijs'
+  name: 'Dzērveņu smūtijs'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CREAMED_CORN:
-  name: '&rKukurūza krējuma mērcē'
+  name: 'Kukurūza krējuma mērcē'
   stats:
   - '&7&oAtjauno &b&o4.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 CREAM_COOKIE:
-  name: '&rKrēma cepums'
+  name: 'Krēma cepums'
   stats:
   - '&7&oAtjauno &b&o6.0 &7&obada punktu'
   type:
@@ -553,7 +550,7 @@ CREAM_COOKIE:
 CROOK:
   description:
   - '&7Koka kaplis dārza augu novākšanai.'
-  name: '&rKāsis'
+  name: 'Kāsis'
   stats:
   - '&7+ &b25% &7stādu izkrišanas iespēja'
   type:
@@ -562,65 +559,63 @@ CURRY_LEAF:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&2Karija lapa'
+  name: 'Karija lapa'
   type:
   - '&7&oĒdiens'
 CURRY_LEAF_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&2Karija lapu augs'
+  name: 'Karija lapu augs'
   type:
   - '&7&oSastāvdaļa'
 DELUXE_CHEESEBURGER:
-  name: '&rGreznais siera burgers'
+  name: 'Greznais siera burgers'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 DIAMOND_ESSENCE:
   description:
-  - '&7Dimants'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Dimants)'
   type:
   - '&7&oMaģisks'
 DIAMOND_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rDimanta augs'
+  name: 'Dimanta augs'
   type:
   - '&7&oMaģisks'
 DIRT_ESSENCE:
   description:
-  - '&7Zeme'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Zeme)'
   type:
   - '&7&oMaģisks'
 DIRT_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rZemes augs'
+  name: 'Zemes augs'
   type:
   - '&7&oMaģisks'
 DRAGON_FRUIT:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&dPūķauglis'
+  name: 'Pūķauglis'
   type:
   - '&7&oĒdiens'
 DRAGON_FRUIT_JUICE:
-  name: '&dPūķaugļu sula'
+  name: 'Pūķaugļu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 DRAGON_FRUIT_PIE:
-  name: '&dPūķaugļu pīrāgs'
+  name: 'Pūķaugļu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
@@ -629,11 +624,11 @@ DRAGON_FRUIT_SAPLING:
   description:
   - '&7Iestādi uz zemes, lai izaudzētu augļu koku.'
   - '&7Sit pa augļu blokiem, ko tas nes, lai novāktu.'
-  name: '&dPūķauglja stāds'
+  name: 'Pūķauglja stāds'
   type:
   - '&7&oSastāvdaļa'
 EGG_SALAD:
-  name: '&rOlu salāti'
+  name: 'Olu salāti'
   stats:
   - '&7&oAtjauno &b&o6.0 &7&obada punktu'
   type:
@@ -642,82 +637,80 @@ ELDERBERRY:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&cPlūškoka oga'
+  name: 'Plūškoka oga'
   type:
   - '&7&oĒdiens'
 ELDERBERRY_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&cPlūškoka krūms'
+  name: 'Plūškoka krūms'
   type:
   - '&7&oSastāvdaļa'
 ELDERBERRY_JELLY_SANDWICH:
-  name: '&cPlūškoka ogu ievārījuma sviestmaize'
+  name: 'Plūškoka ogu ievārījuma sviestmaize'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 ELDERBERRY_JUICE:
-  name: '&cPlūškoka ogu sula'
+  name: 'Plūškoka ogu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 ELDERBERRY_PIE:
-  name: '&cPlūškoka ogu pīrāgs'
+  name: 'Plūškoka ogu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 ELDERBERRY_SMOOTHIE:
-  name: '&cPlūškoka ogu smūtijs'
+  name: 'Plūškoka ogu smūtijs'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 EMERALD_ESSENCE:
   description:
-  - '&7Smaragds'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Smaragds)'
   type:
   - '&7&oMaģisks'
 EMERALD_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rSmaragda augs'
+  name: 'Smaragda augs'
   type:
   - '&7&oMaģisks'
 ENDER_ESSENCE:
   description:
-  - '&7Ender'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Ender)'
   type:
   - '&7&oMaģisks'
 ENDER_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rEnder augs'
+  name: 'Ender augs'
   type:
   - '&7&oMaģisks'
 FISH_SANDWICH:
-  name: '&rZivs sviestmaize'
+  name: 'Zivs sviestmaize'
   stats:
   - '&7&oAtjauno &b&o5.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 FISH_TACO:
-  name: '&rZivs tako'
+  name: 'Zivs tako'
   stats:
   - '&7&oAtjauno &b&o9.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 FRIES:
-  name: '&rFritēti kartupeļi'
+  name: 'Fritēti kartupeļi'
   stats:
   - '&7&oAtjauno &b&o6.0 &7&obada punktu'
   type:
@@ -726,11 +719,11 @@ GARLIC:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&rĶiploks'
+  name: 'Ķiploks'
   type:
   - '&7&oĒdiens'
 GARLIC_BREAD:
-  name: '&rĶiploku maize'
+  name: 'Ķiploku maize'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
@@ -739,83 +732,81 @@ GARLIC_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&rĶiploku augs'
+  name: 'Ķiploku augs'
   type:
   - '&7&oSastāvdaļa'
 GARLIC_CHEESE_BREAD:
-  name: '&rĶiploku siera maize'
+  name: 'Ķiploku siera maize'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 GLOWSTONE_ESSENCE:
   description:
-  - '&7Gaismakmens'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Gaismakmens)'
   type:
   - '&7&oMaģisks'
 GLOWSTONE_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rGaismakmens augs'
+  name: 'Gaismakmens augs'
   type:
   - '&7&oMaģisks'
 GOLD_ESSENCE:
   description:
-  - '&7Zelts'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Zelts)'
   type:
   - '&7&oMaģisks'
 GOLD_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rZelta augs'
+  name: 'Zelta augs'
   type:
   - '&7&oMaģisks'
 GRAPE:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&cVīnoga'
+  name: 'Vīnoga'
   type:
   - '&7&oĒdiens'
 GRAPE_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&cVīnogu krūms'
+  name: 'Vīnogu krūms'
   type:
   - '&7&oSastāvdaļa'
 GRAPE_JELLY_SANDWICH:
-  name: '&cVīnogu ievārījuma sviestmaize'
+  name: 'Vīnogu ievārījuma sviestmaize'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 GRAPE_JUICE:
-  name: '&cVīnogu sula'
+  name: 'Vīnogu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 GRAPE_PIE:
-  name: '&cVīnogu pīrāgs'
+  name: 'Vīnogu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 GRAPE_SALAD:
-  name: '&cVīnogu salāti'
+  name: 'Vīnogu salāti'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 GRAPE_SMOOTHIE:
-  name: '&cVīnogu smūtijs'
+  name: 'Vīnogu smūtijs'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
@@ -823,61 +814,60 @@ GRAPE_SMOOTHIE:
 GRASS_SEEDS:
   description:
   - '&7Atjaunojams garās zāles avots - nopļauj to, lai iegūtu stādus un krūmu sēklas.'
-  name: '&rZāles sēklas'
+  name: 'Zāles sēklas'
   type:
   - '&7&oIerīce'
   usage:
   - '&7&oVar iestādīt uz zemes'
 GRILLED_SANDWICH:
-  name: '&rGrilēta sviestmaize'
+  name: 'Grilēta sviestmaize'
   stats:
   - '&7&oAtjauno &b&o5.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 HAMBURGER:
-  name: '&rHamburgers'
+  name: 'Hamburgers'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 HOT_CHOCOLATE:
-  name: '&6Karstā šokolāde'
+  name: 'Karstā šokolāde'
   stats:
   - '&7&oAtjauno &b&o4.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 HOT_DOG:
-  name: '&rHotdogs'
+  name: 'Hotdogs'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 ICE_CREAM:
-  name: '&rSaldējums'
+  name: 'Saldējums'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 ICE_CUBE:
-  name: '&bLedus kubiks'
+  name: 'Ledus kubiks'
   type:
   - '&7&oSastāvdaļa'
 IRON_ESSENCE:
   description:
-  - '&7Dzelzs'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Dzelzs)'
   type:
   - '&7&oMaģisks'
 IRON_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rDzelzs augs'
+  name: 'Dzelzs augs'
   type:
   - '&7&oMaģisks'
 JAMMY_DODGER:
-  name: '&cIevārījuma cepums'
+  name: 'Ievārījuma cepums'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
@@ -885,59 +875,57 @@ JAMMY_DODGER:
 KITCHEN:
   description:
   - '&a&oŠeit var pagatavot daudz dažādu gardumu!'
-  name: '&eVirtuve'
+  name: 'Virtuve'
   type:
   - '&7&oDaudzbloks'
   usage:
   - '&a&oRezultāts nonāk krāsns izvades slotā'
 LAMINGTON:
-  name: '&rLamingtons'
+  name: 'Lamingtons'
   stats:
   - '&7&oAtjauno &b&o9.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 LAPIS_ESSENCE:
   description:
-  - '&7Lazurīts'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Lazurīts)'
   type:
   - '&7&oMaģisks'
 LAPIS_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rLazurīta augs'
+  name: 'Lazurīta augs'
   type:
   - '&7&oMaģisks'
 LASAGNA:
-  name: '&rLazanja'
+  name: 'Lazanja'
   stats:
   - '&7&oAtjauno &b&o8.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 LEAD_ESSENCE:
   description:
-  - '&7Svins'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Svins)'
   type:
   - '&7&oMaģisks'
 LEAD_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rSvina augs'
+  name: 'Svina augs'
   type:
   - '&7&oMaģisks'
 LEAFY_CHICKEN_SANDWICH:
-  name: '&rVistas sviestmaize ar salātiem'
+  name: 'Vistas sviestmaize ar salātiem'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 LEAFY_FISH_SANDWICH:
-  name: '&rZivs sviestmaize ar salātiem'
+  name: 'Zivs sviestmaize ar salātiem'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
@@ -946,29 +934,29 @@ LEMON:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&eCitrons'
+  name: 'Citrons'
   type:
   - '&7&oĒdiens'
 LEMONADE:
-  name: '&eLimonāde'
+  name: 'Limonāde'
   stats:
   - '&7&oAtjauno &b&o4.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 LEMON_ICED_TEA:
-  name: '&eCitronu ledus tēja'
+  name: 'Citronu ledus tēja'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 LEMON_JUICE:
-  name: '&eCitronu sula'
+  name: 'Citronu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 LEMON_PIE:
-  name: '&eCitronu pīrāgs'
+  name: 'Citronu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
@@ -977,38 +965,38 @@ LEMON_SAPLING:
   description:
   - '&7Iestādi uz zemes, lai izaudzētu augļu koku.'
   - '&7Sit pa augļu blokiem, ko tas nes, lai novāktu.'
-  name: '&eCitrona stāds'
+  name: 'Citrona stāds'
   type:
   - '&7&oSastāvdaļa'
 LETTUCE:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&2Salāti'
+  name: 'Salāti'
   type:
   - '&7&oĒdiens'
 LETTUCE_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&2Salātu augs'
+  name: 'Salātu augs'
   type:
   - '&7&oSastāvdaļa'
 LIME:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&aLaims'
+  name: 'Laims'
   type:
   - '&7&oĒdiens'
 LIME_JUICE:
-  name: '&aLaimu sula'
+  name: 'Laimu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 LIME_PIE:
-  name: '&aLaimu pīrāgs'
+  name: 'Laimu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
@@ -1017,70 +1005,69 @@ LIME_SAPLING:
   description:
   - '&7Iestādi uz zemes, lai izaudzētu augļu koku.'
   - '&7Sit pa augļu blokiem, ko tas nes, lai novāktu.'
-  name: '&aLaima stāds'
+  name: 'Laima stāds'
   type:
   - '&7&oSastāvdaļa'
 LIME_SMOOTHIE:
-  name: '&aLaimu smūtijs'
+  name: 'Laimu smūtijs'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 MAYO:
-  name: '&rMajonēze'
+  name: 'Majonēze'
   type:
   - '&7&oSastāvdaļa'
 MOLASSES:
-  name: '&8Melase'
+  name: 'Melase'
   type:
   - '&7&oSastāvdaļa'
 MUSTARD:
-  name: '&eSinepes'
+  name: 'Sinepes'
   type:
   - '&7&oSastāvdaļa'
 MUSTARD_SEED:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&eSinepju sēkla'
+  name: 'Sinepju sēkla'
   type:
   - '&7&oĒdiens'
 MUSTARD_SEED_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&eSinepju augs'
+  name: 'Sinepju augs'
   type:
   - '&7&oSastāvdaļa'
 NETHERITE_ESSENCE:
   description:
-  - '&7Netherīts'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Netherīts)'
   type:
   - '&7&oMaģisks'
 NETHERITE_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rNetherīta augs'
+  name: 'Netherīta augs'
   type:
   - '&7&oMaģisks'
 OAK_APPLE:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&cOzola ābols'
+  name: 'Ozola ābols'
   type:
   - '&7&oĒdiens'
 OAK_APPLE_JUICE:
-  name: '&cOzola ābolu sula'
+  name: 'Ozola ābolu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 OAK_APPLE_PIE:
-  name: '&cOzola ābolu pīrāgs'
+  name: 'Ozola ābolu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
@@ -1089,52 +1076,51 @@ OAK_APPLE_SAPLING:
   description:
   - '&7Iestādi uz zemes, lai izaudzētu augļu koku.'
   - '&7Sit pa augļu blokiem, ko tas nes, lai novāktu.'
-  name: '&cOzola ābola stāds'
+  name: 'Ozola ābola stāds'
   type:
   - '&7&oSastāvdaļa'
 OBSIDIAN_ESSENCE:
   description:
-  - '&7Obsidiāns'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Obsidiāns)'
   type:
   - '&7&oMaģisks'
 OBSIDIAN_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rObsidiāna augs'
+  name: 'Obsidiāna augs'
   type:
   - '&7&oMaģisks'
 ONION:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&cSīpols'
+  name: 'Sīpols'
   type:
   - '&7&oĒdiens'
 ONION_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&cSīpolu augs'
+  name: 'Sīpolu augs'
   type:
   - '&7&oSastāvdaļa'
 ORANGE:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&6Apelsīns'
+  name: 'Apelsīns'
   type:
   - '&7&oĒdiens'
 ORANGE_JUICE:
-  name: '&6Apelsīnu sula'
+  name: 'Apelsīnu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 ORANGE_PIE:
-  name: '&6Apelsīnu pīrāgs'
+  name: 'Apelsīnu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
@@ -1143,17 +1129,17 @@ ORANGE_SAPLING:
   description:
   - '&7Iestādi uz zemes, lai izaudzētu augļu koku.'
   - '&7Sit pa augļu blokiem, ko tas nes, lai novāktu.'
-  name: '&6Apelsīna stāds'
+  name: 'Apelsīna stāds'
   type:
   - '&7&oSastāvdaļa'
 PANCAKES:
-  name: '&rPankūkas'
+  name: 'Pankūkas'
   stats:
   - '&7&oAtjauno &b&o6.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 PAVLOVA:
-  name: '&rPavlova'
+  name: 'Pavlova'
   stats:
   - '&7&oAtjauno &b&o9.0 &7&obada punktu'
   type:
@@ -1162,23 +1148,23 @@ PEACH:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&5Persiks'
+  name: 'Persiks'
   type:
   - '&7&oĒdiens'
 PEACH_ICED_TEA:
-  name: '&dPersiku ledus tēja'
+  name: 'Persiku ledus tēja'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 PEACH_JUICE:
-  name: '&5Persiku sula'
+  name: 'Persiku sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 PEACH_PIE:
-  name: '&5Persiku pīrāgs'
+  name: 'Persiku pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
@@ -1187,24 +1173,24 @@ PEACH_SAPLING:
   description:
   - '&7Iestādi uz zemes, lai izaudzētu augļu koku.'
   - '&7Sit pa augļu blokiem, ko tas nes, lai novāktu.'
-  name: '&5Persika stāds'
+  name: 'Persika stāds'
   type:
   - '&7&oSastāvdaļa'
 PEAR:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&aBumbieris'
+  name: 'Bumbieris'
   type:
   - '&7&oĒdiens'
 PEAR_JUICE:
-  name: '&aBumbieru sula'
+  name: 'Bumbieru sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 PEAR_PIE:
-  name: '&aBumbieru pīrāgs'
+  name: 'Bumbieru pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
@@ -1213,11 +1199,11 @@ PEAR_SAPLING:
   description:
   - '&7Iestādi uz zemes, lai izaudzētu augļu koku.'
   - '&7Sit pa augļu blokiem, ko tas nes, lai novāktu.'
-  name: '&aBumbiera stāds'
+  name: 'Bumbiera stāds'
   type:
   - '&7&oSastāvdaļa'
 PINACOLADA:
-  name: '&6Pinakolada'
+  name: 'Pinakolada'
   stats:
   - '&7&oAtjauno &b&o7.0 &7&obada punktu'
   type:
@@ -1226,24 +1212,24 @@ PINEAPPLE:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&6Ananass'
+  name: 'Ananass'
   type:
   - '&7&oĒdiens'
 PINEAPPLE_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&6Ananasu augs'
+  name: 'Ananasu augs'
   type:
   - '&7&oSastāvdaļa'
 PINEAPPLE_JUICE:
-  name: '&6Ananasu sula'
+  name: 'Ananasu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 PINEAPPLE_SMOOTHIE:
-  name: '&6Ananasu smūtijs'
+  name: 'Ananasu smūtijs'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
@@ -1252,17 +1238,17 @@ PLUM:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&5Plūme'
+  name: 'Plūme'
   type:
   - '&7&oĒdiens'
 PLUM_JUICE:
-  name: '&5Plūmju sula'
+  name: 'Plūmju sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 PLUM_PIE:
-  name: '&5Plūmju pīrāgs'
+  name: 'Plūmju pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
@@ -1271,24 +1257,24 @@ PLUM_SAPLING:
   description:
   - '&7Iestādi uz zemes, lai izaudzētu augļu koku.'
   - '&7Sit pa augļu blokiem, ko tas nes, lai novāktu.'
-  name: '&5Plūmes stāds'
+  name: 'Plūmes stāds'
   type:
   - '&7&oSastāvdaļa'
 POMEGRANATE:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&4Granātābols'
+  name: 'Granātābols'
   type:
   - '&7&oĒdiens'
 POMEGRANATE_JUICE:
-  name: '&4Granātābolu sula'
+  name: 'Granātābolu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 POMEGRANATE_PIE:
-  name: '&4Granātābolu pīrāgs'
+  name: 'Granātābolu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
@@ -1297,253 +1283,249 @@ POMEGRANATE_SAPLING:
   description:
   - '&7Iestādi uz zemes, lai izaudzētu augļu koku.'
   - '&7Sit pa augļu blokiem, ko tas nes, lai novāktu.'
-  name: '&4Granātābola stāds'
+  name: 'Granātābola stāds'
   type:
   - '&7&oSastāvdaļa'
 POPCORN:
-  name: '&rPopkorns'
+  name: 'Popkorns'
   stats:
   - '&7&oAtjauno &b&o4.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 POTATO_SALAD:
-  name: '&rKartupeļu salāti'
+  name: 'Kartupeļu salāti'
   stats:
   - '&7&oAtjauno &b&o6.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 PUMPKIN_BREAD:
-  name: '&rĶirbju maize'
+  name: 'Ķirbju maize'
   stats:
   - '&7&oAtjauno &b&o4.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 PUMPKIN_CHEESECAKE:
-  name: '&6Ķirbju siera kūka'
+  name: 'Ķirbju siera kūka'
   stats:
   - '&7&oAtjauno &b&o8.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 PUMPKIN_MUFFIN:
-  name: '&rĶirbju mafins'
+  name: 'Ķirbju mafins'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 QUARTZ_ESSENCE:
   description:
-  - '&7Kvarcs'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Kvarcs)'
   type:
   - '&7&oMaģisks'
 QUARTZ_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rKvarca augs'
+  name: 'Kvarca augs'
   type:
   - '&7&oMaģisks'
 RASPBERRY:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&dAvene'
+  name: 'Avene'
   type:
   - '&7&oĒdiens'
 RASPBERRY_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&dAveņu krūms'
+  name: 'Aveņu krūms'
   type:
   - '&7&oSastāvdaļa'
 RASPBERRY_ICED_TEA:
-  name: '&dAveņu ledus tēja'
+  name: 'Aveņu ledus tēja'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 RASPBERRY_JELLY_SANDWICH:
-  name: '&dAveņu ievārījuma sviestmaize'
+  name: 'Aveņu ievārījuma sviestmaize'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 RASPBERRY_JUICE:
-  name: '&dAveņu sula'
+  name: 'Aveņu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 RASPBERRY_PIE:
-  name: '&dAveņu pīrāgs'
+  name: 'Aveņu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 RASPBERRY_SMOOTHIE:
-  name: '&dAveņu smūtijs'
+  name: 'Aveņu smūtijs'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 REDSTONE_ESSENCE:
   description:
-  - '&7Sarkanakmens'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Sarkanakmens)'
   type:
   - '&7&oMaģisks'
 REDSTONE_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rSarkanakmens augs'
+  name: 'Sarkanakmens augs'
   type:
   - '&7&oMaģisks'
 RED_BELL_PEPPER:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&cSarkanā paprika'
+  name: 'Sarkanā paprika'
   type:
   - '&7&oĒdiens'
 RED_BELL_PEPPER_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&cSarkanās paprikas augs'
+  name: 'Sarkanās paprikas augs'
   type:
   - '&7&oSastāvdaļa'
 SALTY_POPCORN:
-  name: '&rPopkorns &7(sāļš)'
+  name: 'Popkorns (sāļš)'
   stats:
   - '&7&oAtjauno &b&o6.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 SANDWICH:
-  name: '&rSviestmaize'
+  name: 'Sviestmaize'
   stats:
   - '&7&oAtjauno &b&o9.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 SHEPARDS_PIE:
-  name: '&rGanu pīrāgs'
+  name: 'Ganu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 SILVER_ESSENCE:
   description:
-  - '&7Sudrabs'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Sudrabs)'
   type:
   - '&7&oMaģisks'
 SILVER_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rSudraba augs'
+  name: 'Sudraba augs'
   type:
   - '&7&oMaģisks'
 SLIME_ESSENCE:
   description:
-  - '&7Gļotas'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Gļotas)'
   type:
   - '&7&oMaģisks'
 SLIME_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rGļotu augs'
+  name: 'Gļotu augs'
   type:
   - '&7&oMaģisks'
 STRAWBERRY:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&4Zemene'
+  name: 'Zemene'
   type:
   - '&7&oĒdiens'
 STRAWBERRY_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&4Zemeņu krūms'
+  name: 'Zemeņu krūms'
   type:
   - '&7&oSastāvdaļa'
 STRAWBERRY_ICED_TEA:
-  name: '&4Zemeņu ledus tēja'
+  name: 'Zemeņu ledus tēja'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 STRAWBERRY_JELLY_SANDWICH:
-  name: '&4Zemeņu ievārījuma sviestmaize'
+  name: 'Zemeņu ievārījuma sviestmaize'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 STRAWBERRY_JUICE:
-  name: '&4Zemeņu sula'
+  name: 'Zemeņu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 STRAWBERRY_PIE:
-  name: '&4Zemeņu pīrāgs'
+  name: 'Zemeņu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 STRAWBERRY_SALAD:
-  name: '&cZemeņu salāti'
+  name: 'Zemeņu salāti'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 STRAWBERRY_SMOOTHIE:
-  name: '&4Zemeņu smūtijs'
+  name: 'Zemeņu smūtijs'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 STREET_TACO:
-  name: '&rIelas tako'
+  name: 'Ielas tako'
   stats:
   - '&7&oAtjauno &b&o9.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 STUFFED_RED_BELL_PEPPER:
-  name: '&cPildīta sarkanā paprika'
+  name: 'Pildīta sarkanā paprika'
   stats:
   - '&7&oAtjauno &b&o7.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 SWEETENED_PEAR_CHEESECAKE:
-  name: '&6Saldināta bumbieru siera kūka'
+  name: 'Saldināta bumbieru siera kūka'
   stats:
   - '&7&oAtjauno &b&o9.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 SWEETENED_TEA:
-  name: '&aSaldināta tēja'
+  name: 'Saldināta tēja'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 SWEET_BERRY_PANCAKES:
-  name: '&rSaldo ogu pankūkas'
+  name: 'Saldo ogu pankūkas'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 SWEET_POPCORN:
-  name: '&rPopkorns &7(salds)'
+  name: 'Popkorns (salds)'
   stats:
   - '&7&oAtjauno &b&o6.0 &7&obada punktu'
   type:
@@ -1552,24 +1534,24 @@ SWEET_POTATO:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&6Saldais kartupelis'
+  name: 'Saldais kartupelis'
   type:
   - '&7&oĒdiens'
 SWEET_POTATO_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&6Saldo kartupeļu augs'
+  name: 'Saldo kartupeļu augs'
   type:
   - '&7&oSastāvdaļa'
 SWEET_POTATO_PIE:
-  name: '&rSaldo kartupeļu pīrāgs'
+  name: 'Saldo kartupeļu pīrāgs'
   stats:
   - '&7&oAtjauno &b&o6.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 TACO:
-  name: '&rTako'
+  name: 'Tako'
   stats:
   - '&7&oAtjauno &b&o9.0 &7&obada punktu'
   type:
@@ -1578,56 +1560,55 @@ TEA_LEAF:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&aTējas lapa'
+  name: 'Tējas lapa'
   type:
   - '&7&oĒdiens'
 TEA_LEAF_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&aTējas lapu augs'
+  name: 'Tējas lapu augs'
   type:
   - '&7&oSastāvdaļa'
 THAI_TEA:
-  name: '&6Taju tēja'
+  name: 'Taju tēja'
   stats:
   - '&7&oAtjauno &b&o7.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 TIN_ESSENCE:
   description:
-  - '&7Alva'
   - '&7Izgatavo no tās atbilstošo augu, lai izaudzētu resursu.'
-  name: '&rMaģiskā esence'
+  name: 'Maģiskā esence (Alva)'
   type:
   - '&7&oMaģisks'
 TIN_PLANT:
   description:
   - '&7Maģisks kultūraugs. Iestādi uz zemes un ļauj tam augt, tad novāc tā resursu.'
   - '&7Augstākiem līmeņiem receptē nepieciešams iepriekšējā līmeņa augs.'
-  name: '&rAlvas augs'
+  name: 'Alvas augs'
   type:
   - '&7&oMaģisks'
 TIRAMISU:
-  name: '&rTiramisu'
+  name: 'Tiramisu'
   stats:
   - '&7&oAtjauno &b&o8.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 TIRAMISU_WITH_BLACKBERRIES:
-  name: '&rTiramisu ar kazenēm'
+  name: 'Tiramisu ar kazenēm'
   stats:
   - '&7&oAtjauno &b&o9.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 TIRAMISU_WITH_RASPBERRIES:
-  name: '&rTiramisu ar avenēm'
+  name: 'Tiramisu ar avenēm'
   stats:
   - '&7&oAtjauno &b&o9.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 TIRAMISU_WITH_STRAWBERRIES:
-  name: '&rTiramisu ar zemenēm'
+  name: 'Tiramisu ar zemenēm'
   stats:
   - '&7&oAtjauno &b&o9.0 &7&obada punktu'
   type:
@@ -1636,45 +1617,45 @@ TOMATO:
   description:
   - '&7Svaiga Eksotiskā dārza raža.'
   - '&7Ēd to jēlu, spied no tā sulu vai pagatavo ēdienu.'
-  name: '&4Tomāts'
+  name: 'Tomāts'
   type:
   - '&7&oĒdiens'
 TOMATO_BUSH:
   description:
   - '&7Iestādi uz zemes, un tas lēni nogatavojas.'
   - '&7Labais klikšķis, kad gatavs, lai novāktu bez iznīcināšanas.'
-  name: '&4Tomātu augs'
+  name: 'Tomātu augs'
   type:
   - '&7&oSastāvdaļa'
 TOMATO_JUICE:
-  name: '&4Tomātu sula'
+  name: 'Tomātu sula'
   stats:
   - '&7&oAtjauno &b&o3.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 TOMATO_SOUP:
-  name: '&4Tomātu zupa'
+  name: 'Tomātu zupa'
   stats:
   - '&7&oAtjauno &b&o5.5 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 VEGETABLE_OIL:
-  name: '&rAugu eļļa'
+  name: 'Augu eļļa'
   type:
   - '&7&oSastāvdaļa'
 WAFFLES:
-  name: '&rVafeles'
+  name: 'Vafeles'
   stats:
   - '&7&oAtjauno &b&o6.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 WINE:
-  name: '&cVīns'
+  name: 'Vīns'
   stats:
   - '&7&oAtjauno &b&o5.0 &7&obada punktu'
   type:
   - '&7&oĒdiens'
 YEAST:
-  name: '&rRaugs'
+  name: 'Raugs'
   type:
   - '&7&oSastāvdaļa'
