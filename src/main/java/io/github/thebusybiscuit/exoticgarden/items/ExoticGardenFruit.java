@@ -15,7 +15,7 @@ import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.core.handlers.ItemUseHandler;
 import io.github.thebusybiscuit.slimefun5.implementation.items.SimpleSlimefunItem;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import io.github.thebusybiscuit.slimefun5.utils.compatibility.SoundCategory;
 import io.github.thebusybiscuit.slimefun5.utils.compatibility.SoundCompat;
 
@@ -65,7 +65,7 @@ public class ExoticGardenFruit extends SimpleSlimefunItem<ItemUseHandler> {
 
             if (edible && e.getPlayer().getFoodLevel() < 20) {
                 restoreHunger(e.getPlayer());
-                ItemUtils.consumeItem(e.getItem(), false);
+                InventoryCompat.consumeHeldItem(e.getPlayer(), e.getHand(), 1, false);
             }
         };
     }

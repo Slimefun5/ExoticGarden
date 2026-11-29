@@ -8,6 +8,7 @@ import javax.annotation.ParametersAreNonnullByDefault;
 import org.bukkit.Bukkit;
 import io.github.thebusybiscuit.exoticgarden.MaterialCompat;
 import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import io.github.thebusybiscuit.slimefun5.utils.compatibility.SoundCategory;
 import io.github.thebusybiscuit.slimefun5.utils.compatibility.SoundCompat;
 import org.bukkit.block.Block;
@@ -27,7 +28,6 @@ import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.core.multiblocks.MultiBlockMachine;
 import io.github.thebusybiscuit.slimefun5.implementation.Slimefun;
 import io.github.thebusybiscuit.slimefun5.libraries.dough.items.CustomItemStack;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
 import io.github.thebusybiscuit.slimefun5.libraries.paperlib.PaperLib;
 import io.github.thebusybiscuit.slimefun5.utils.SlimefunUtils;
 
@@ -80,7 +80,7 @@ public class Kitchen extends MultiBlockMachine {
                     ItemStack item = inv.getItem(i);
 
                     if (item != null) {
-                        ItemUtils.consumeItem(item, item.getType() == MaterialCompat.safe(XMaterial.MILK_BUCKET));
+                        InventoryCompat.consumeSlot(inv, i, 1, item.getType() == MaterialCompat.safe(XMaterial.MILK_BUCKET));
                     }
                 }
 

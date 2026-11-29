@@ -15,7 +15,7 @@ import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
 import io.github.thebusybiscuit.slimefun5.api.recipes.RecipeType;
 import io.github.thebusybiscuit.slimefun5.core.handlers.ItemUseHandler;
 import io.github.thebusybiscuit.slimefun5.implementation.items.SimpleSlimefunItem;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 
 /**
  * Grass Seeds can be planted on dirt to grow grass.
@@ -38,7 +38,7 @@ public class GrassSeeds extends SimpleSlimefunItem<ItemUseHandler> {
 
                 if (b.getType() == MaterialCompat.safe(XMaterial.DIRT)) {
                     if (e.getPlayer().getGameMode() != GameMode.CREATIVE) {
-                        ItemUtils.consumeItem(e.getItem(), false);
+                        InventoryCompat.consumeHeldItem(e.getPlayer(), e.getHand(), 1, false);
                     }
 
                     b.setType(MaterialCompat.safe(XMaterial.GRASS_BLOCK));
